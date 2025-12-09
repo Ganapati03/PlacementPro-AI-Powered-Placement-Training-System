@@ -1,0 +1,334 @@
+[2025-12-08T02:04:04.576Z] Login Attempt: admin@example.com | Password: admin123
+[2025-12-08T02:04:04.684Z] Match Result: false
+[2025-12-08T02:04:14.465Z] Login Attempt: admin@example.com | Password: admin123
+[2025-12-08T02:04:14.554Z] Match Result: false
+[2025-12-08T02:04:45.717Z] Login Attempt: admin@example.com | Password: adminpassword
+[2025-12-08T02:04:45.799Z] Match Result: true
+[2025-12-08T02:11:00.448Z] Login Attempt: test@example.com | Password: wrong
+[2025-12-08T02:11:00.456Z] User NOT FOUND: test@example.com
+[2025-12-08T02:13:09.067Z] Login Attempt: admin@example.com | Password: adminpassword
+[2025-12-08T02:13:09.133Z] Match Result: true
+[2025-12-08T02:13:53.159Z] Login Attempt: admin@example.com | Password: adminpassword
+[2025-12-08T02:13:53.229Z] Match Result: true
+[2025-12-08T02:13:53.246Z] AI Request: Mode=coding | Prompt=Arrays Easy...
+[2025-12-08T02:14:51.082Z] Login Attempt: admin@example.com | Password: adminpassword
+[2025-12-08T02:14:51.153Z] Match Result: true
+[2025-12-08T02:14:51.169Z] AI Request: Mode=coding | Prompt=Arrays Easy...
+[2025-12-08T02:15:02.834Z] AI Request: Mode=aptitude | Prompt=Time and Work...
+[2025-12-08T02:15:11.728Z] AI Request: Mode=summary | Prompt=Generate a job description for React Developer...
+[2025-12-08T02:16:59.224Z] Login Attempt: admin@example.com | Password: admin123
+[2025-12-08T02:16:59.336Z] Match Result: false
+[2025-12-08T02:17:08.824Z] Login Attempt: admin@example.com | Password: adminpassword
+[2025-12-08T02:17:08.908Z] Match Result: true
+[2025-12-08T02:17:28.409Z] AI Request: Mode=coding | Prompt=Arrays Medium...
+[2025-12-08T02:21:57.263Z] Login Attempt: admin@example.com | Password: adminpassword
+[2025-12-08T02:21:57.361Z] Match Result: true
+[2025-12-08T02:22:10.498Z] AI Request: Mode=coding | Prompt=Arrays Medium...
+[2025-12-08T02:23:24.029Z] AI Request: Mode=coding | Prompt=Arrays Medium...
+[2025-12-08T02:24:01.330Z] AI Request: Mode=aptitude | Prompt=Generate a multiple choice question about General ...
+[2025-12-08T02:24:48.708Z] Login Attempt: admin@example.com | Password: adminpassword
+[2025-12-08T02:24:48.813Z] Match Result: true
+[2025-12-08T02:25:07.219Z] AI Request: Mode=coding | Prompt=Arrays Medium...
+[2025-12-08T02:25:32.420Z] Raw AI Response: {
+  "Title": "Minimal Adjacent Difference Subarray",
+  "Description": "You are given an array of `n`...
+[2025-12-08T02:28:48.242Z] Login Attempt: admin@example.com | Password: adminpassword
+[2025-12-08T02:28:48.354Z] Match Result: true
+[2025-12-08T02:29:00.551Z] AI Request: Mode=coding | Prompt=Arrays Medium...
+[2025-12-08T02:29:11.947Z] Raw AI Response: {
+  "title": "Product of Array Except Self and Neighbors",
+  "description": "Given an integer array ...
+[2025-12-08T02:31:24.521Z] Login Attempt: admin@example.com | Password: adminpassword
+[2025-12-08T02:31:24.627Z] Match Result: true
+[2025-12-08T02:31:31.308Z] AI Request: Mode=coding | Prompt=Arrays Medium...
+[2025-12-08T02:31:39.880Z] Raw AI Response: {
+  "title": "Product of Array Except Self",
+  "description": "Given an integer array nums, return a...
+[2025-12-08T02:32:06.829Z] AI Request: Mode=aptitude | Prompt=Time & Distance Medium...
+[2025-12-08T02:32:13.707Z] Raw AI Response: {
+  "question": "A train travels at a speed of 70 km/hr and reaches its destination 10 minutes late....
+[2025-12-08T02:32:20.005Z] AI Request: Mode=job | Prompt=Generate a job description for Software Engineer a...
+[2025-12-08T02:32:25.716Z] Raw AI Response: {
+  "role": "Software Engineer",
+  "company": "Tech Corp",
+  "location": "San Francisco, CA",
+  "typ...
+[2025-12-08T02:32:32.261Z] AI Request: Mode=aptitude | Prompt=Generate a multiple choice question about General ...
+[2025-12-08T02:32:41.878Z] Raw AI Response: {
+  "question": "A shopkeeper marks an item 20% above its cost price. He then sells it after giving ...
+[2025-12-08T02:33:10.642Z] AI Request: Mode=aptitude | Prompt=Generate a multiple choice question about javascri...
+[2025-12-08T02:33:11.636Z] Gemini API Error: 429 - {"error":{"code":429,"message":"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/usage?tab=rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-2.5-flash\nPlease retry in 59.917934757s.","status":"RESOURCE_EXHAUSTED","details":[{"@type":"type.googleapis.com/google.rpc.Help","links":[{"description":"Learn more about Gemini API quotas","url":"https://ai.google.dev/gemini-api/docs/rate-limits"}]},{"@type":"type.googleapis.com/google.rpc.QuotaFailure","violations":[{"quotaMetric":"generativelanguage.googleapis.com/generate_content_free_tier_requests","quotaId":"GenerateRequestsPerDayPerProjectPerModel-FreeTier","quotaDimensions":{"location":"global","model":"gemini-2.5-flash"},"quotaValue":"20"}]},{"@type":"type.googleapis.com/google.rpc.RetryInfo","retryDelay":"59s"}]}}
+[2025-12-08T02:33:17.290Z] AI Request: Mode=aptitude | Prompt=Generate a multiple choice question about javascri...
+[2025-12-08T02:33:18.322Z] Gemini API Error: 429 - {"error":{"code":429,"message":"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/usage?tab=rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-2.5-flash\nPlease retry in 53.216391489s.","status":"RESOURCE_EXHAUSTED","details":[{"@type":"type.googleapis.com/google.rpc.Help","links":[{"description":"Learn more about Gemini API quotas","url":"https://ai.google.dev/gemini-api/docs/rate-limits"}]},{"@type":"type.googleapis.com/google.rpc.QuotaFailure","violations":[{"quotaMetric":"generativelanguage.googleapis.com/generate_content_free_tier_requests","quotaId":"GenerateRequestsPerDayPerProjectPerModel-FreeTier","quotaDimensions":{"model":"gemini-2.5-flash","location":"global"},"quotaValue":"20"}]},{"@type":"type.googleapis.com/google.rpc.RetryInfo","retryDelay":"53s"}]}}
+[2025-12-08T02:33:27.922Z] AI Request: Mode=aptitude | Prompt=Generate a multiple choice question about General ...
+[2025-12-08T02:33:28.917Z] Gemini API Error: 429 - {"error":{"code":429,"message":"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/usage?tab=rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-2.5-flash\nPlease retry in 42.637671886s.","status":"RESOURCE_EXHAUSTED","details":[{"@type":"type.googleapis.com/google.rpc.Help","links":[{"description":"Learn more about Gemini API quotas","url":"https://ai.google.dev/gemini-api/docs/rate-limits"}]},{"@type":"type.googleapis.com/google.rpc.QuotaFailure","violations":[{"quotaMetric":"generativelanguage.googleapis.com/generate_content_free_tier_requests","quotaId":"GenerateRequestsPerDayPerProjectPerModel-FreeTier","quotaDimensions":{"location":"global","model":"gemini-2.5-flash"},"quotaValue":"20"}]},{"@type":"type.googleapis.com/google.rpc.RetryInfo","retryDelay":"42s"}]}}
+[2025-12-08T02:33:43.939Z] AI Request: Mode=aptitude | Prompt=Generate a multiple choice question about javascri...
+[2025-12-08T02:33:44.711Z] Gemini API Error: 429 - {"error":{"code":429,"message":"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/usage?tab=rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-2.5-flash\nPlease retry in 26.799967965s.","status":"RESOURCE_EXHAUSTED","details":[{"@type":"type.googleapis.com/google.rpc.Help","links":[{"description":"Learn more about Gemini API quotas","url":"https://ai.google.dev/gemini-api/docs/rate-limits"}]},{"@type":"type.googleapis.com/google.rpc.QuotaFailure","violations":[{"quotaMetric":"generativelanguage.googleapis.com/generate_content_free_tier_requests","quotaId":"GenerateRequestsPerDayPerProjectPerModel-FreeTier","quotaDimensions":{"location":"global","model":"gemini-2.5-flash"},"quotaValue":"20"}]},{"@type":"type.googleapis.com/google.rpc.RetryInfo","retryDelay":"26s"}]}}
+[2025-12-08T02:33:57.099Z] AI Request: Mode=coding | Prompt=Arrays Medium...
+[2025-12-08T02:33:57.878Z] Gemini API Error: 429 - {"error":{"code":429,"message":"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/usage?tab=rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-2.5-flash\nPlease retry in 13.683527988s.","status":"RESOURCE_EXHAUSTED","details":[{"@type":"type.googleapis.com/google.rpc.Help","links":[{"description":"Learn more about Gemini API quotas","url":"https://ai.google.dev/gemini-api/docs/rate-limits"}]},{"@type":"type.googleapis.com/google.rpc.QuotaFailure","violations":[{"quotaMetric":"generativelanguage.googleapis.com/generate_content_free_tier_requests","quotaId":"GenerateRequestsPerDayPerProjectPerModel-FreeTier","quotaDimensions":{"model":"gemini-2.5-flash","location":"global"},"quotaValue":"20"}]},{"@type":"type.googleapis.com/google.rpc.RetryInfo","retryDelay":"13s"}]}}
+[2025-12-08T02:35:32.200Z] Login Attempt: admin@example.com | Password: adminpassword
+[2025-12-08T02:35:32.275Z] Match Result: true
+[2025-12-08T02:35:32.293Z] AI Request: Mode=coding | Prompt=Arrays Easy...
+[2025-12-08T02:35:32.765Z] Gemini API Error: 429 - {"error":{"code":429,"message":"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/usage?tab=rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\nPlease retry in 38.461041266s.","status":"RESOURCE_EXHAUSTED","details":[{"@type":"type.googleapis.com/google.rpc.Help","links":[{"description":"Learn more about Gemini API quotas","url":"https://ai.google.dev/gemini-api/docs/rate-limits"}]},{"@type":"type.googleapis.com/google.rpc.QuotaFailure","violations":[{"quotaMetric":"generativelanguage.googleapis.com/generate_content_free_tier_input_token_count","quotaId":"GenerateContentInputTokensPerModelPerMinute-FreeTier","quotaDimensions":{"location":"global","model":"gemini-2.0-flash"}},{"quotaMetric":"generativelanguage.googleapis.com/generate_content_free_tier_requests","quotaId":"GenerateRequestsPerMinutePerProjectPerModel-FreeTier","quotaDimensions":{"location":"global","model":"gemini-2.0-flash"}},{"quotaMetric":"generativelanguage.googleapis.com/generate_content_free_tier_requests","quotaId":"GenerateRequestsPerDayPerProjectPerModel-FreeTier","quotaDimensions":{"model":"gemini-2.0-flash","location":"global"}}]},{"@type":"type.googleapis.com/google.rpc.RetryInfo","retryDelay":"38s"}]}}
+[2025-12-08T02:37:03.472Z] Login Attempt: admin@example.com | Password: adminpassword
+[2025-12-08T02:37:03.562Z] Match Result: true
+[2025-12-08T02:37:03.583Z] AI Request: Mode=coding | Prompt=Arrays Easy...
+[2025-12-08T02:37:04.136Z] Gemini API Error: 404 - {"error":{"code":404,"message":"models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.","status":"NOT_FOUND"}}
+[2025-12-08T02:37:30.916Z] Login Attempt: admin@example.com | Password: adminpassword
+[2025-12-08T02:37:31.011Z] Match Result: true
+[2025-12-08T02:37:31.038Z] AI Request: Mode=coding | Prompt=Arrays Easy...
+[2025-12-08T02:37:34.033Z] Raw AI Response: {
+  "title": "Find Maximum Element",
+  "description": "Given an array of integers, find and return t...
+[2025-12-08T03:56:55.955Z] Login Attempt: admin@example.com | Password: adminpassword
+[2025-12-08T03:56:56.120Z] Match Result: true
+[2025-12-08T03:57:35.767Z] AI Request: Mode=coding | Prompt=Arrays Medium...
+[2025-12-08T03:57:38.145Z] Raw AI Response: {
+  "title": "Rotate Array by K Steps",
+  "description": "Given an array of integers 'nums' and an i...
+[2025-12-08T03:58:16.556Z] AI Request: Mode=coding | Prompt=Arrays Medium...
+[2025-12-08T03:58:18.655Z] Raw AI Response: {
+  "title": "Find Missing and Repeating Number",
+  "description": "Given a read-only array of n int...
+[2025-12-08T03:58:29.218Z] AI Request: Mode=aptitude | Prompt=Generate a multiple choice question about General ...
+[2025-12-08T03:58:30.979Z] Raw AI Response: {
+  "question": "Which of the following is the largest ocean on Earth?",
+  "options": [
+    "Atlanti...
+[2025-12-08T03:59:12.445Z] Login Attempt: student@example.com | Password: studentpassword
+[2025-12-08T03:59:12.575Z] Match Result: true
+[2025-12-08T04:00:39.584Z] Login Attempt: admin@example.com | Password: adminpassword
+[2025-12-08T04:00:39.710Z] Match Result: true
+[2025-12-08T04:02:33.025Z] Login Attempt: admin@example.com | Password: adminpassword
+[2025-12-08T04:02:33.133Z] Match Result: true
+[2025-12-08T04:04:36.707Z] Login Attempt: admin@example.com | Password: adminpassword
+[2025-12-08T04:04:36.821Z] Match Result: true
+[2025-12-08T04:04:57.054Z] Login Attempt: student@example.com | Password: studentpassword
+[2025-12-08T04:04:57.169Z] Match Result: true
+[2025-12-08T04:05:31.750Z] Login Attempt: student@example.com | Password: studentpassword
+[2025-12-08T04:05:31.864Z] Match Result: true
+[2025-12-08T04:09:04.933Z] Login Attempt: student@example.com | Password: studentpassword
+[2025-12-08T04:09:05.055Z] Match Result: true
+[2025-12-08T04:17:49.151Z] Login Attempt: student@example.com | Password: studentpassword
+[2025-12-08T04:17:49.265Z] Match Result: true
+[2025-12-08T04:17:55.257Z] Login Attempt: student@example.com | Password: studentpassword
+[2025-12-08T04:17:55.365Z] Match Result: true
+[2025-12-08T04:19:45.289Z] Login Attempt: student@example.com | Password: studentpassword
+[2025-12-08T04:19:45.401Z] Match Result: true
+[2025-12-08T04:20:15.375Z] Login Attempt: student@example.com | Password: studentpassword
+[2025-12-08T04:20:15.495Z] Match Result: true
+[2025-12-08T04:21:19.730Z] Login Attempt: student@example.com | Password: studentpassword
+[2025-12-08T04:21:19.843Z] Match Result: true
+[2025-12-08T04:21:23.781Z] Login Attempt: admin@example.com | Password: adminpassword
+[2025-12-08T04:21:23.907Z] Match Result: true
+[2025-12-08T04:21:52.015Z] AI Request: Mode=coding | Prompt=Arrays Medium...
+[2025-12-08T04:21:54.259Z] Raw AI Response: {
+  "title": "Minimum Operations to Make Array Equal",
+  "description": "You have an array arr of le...
+[2025-12-08T04:22:24.747Z] AI Request: Mode=aptitude | Prompt=Time & Distance Medium...
+[2025-12-08T04:22:26.586Z] Raw AI Response: {
+  "question": "A train travels at a speed of 60 km/hr for 2 hours. After that, its speed is reduce...
+[2025-12-08T04:22:44.653Z] AI Request: Mode=aptitude | Prompt=Generate a multiple choice question about javascri...
+[2025-12-08T04:22:46.469Z] Raw AI Response: {
+  "question": "Which of the following is NOT a primitive data type in JavaScript?",
+  "options": [...
+[2025-12-08T04:23:11.305Z] Login Attempt: admin@example.com | Password: adminpassword
+[2025-12-08T04:23:11.445Z] Match Result: true
+[2025-12-08T04:23:19.548Z] Login Attempt: student@example.com | Password: studentpassword
+[2025-12-08T04:23:19.666Z] Match Result: true
+[2025-12-08T05:31:57.022Z] Login Attempt: student@example.com | Password: studentpassword
+[2025-12-08T05:31:57.173Z] Match Result: true
+[2025-12-08T05:32:26.774Z] Login Attempt: admin@example.com | Password: adminpassword
+[2025-12-08T05:32:26.887Z] Match Result: true
+[2025-12-08T05:32:35.557Z] AI Request: Mode=coding | Prompt=Arrays Medium...
+[2025-12-08T05:32:38.489Z] Raw AI Response: {
+  "title": "Maximum Subarray Sum with One Deletion",
+  "description": "Given an integer array arr,...
+[2025-12-08T05:34:06.321Z] Login Attempt: admin@example.com | Password: adminpassword
+[2025-12-08T05:34:06.446Z] Match Result: true
+[2025-12-08T05:34:55.020Z] Login Attempt: student@example.com | Password: studentpassword
+[2025-12-08T05:34:55.132Z] Match Result: true
+[2025-12-08T05:36:04.119Z] Login Attempt: admin@example.com | Password: adminpassword
+[2025-12-08T05:36:04.252Z] Match Result: true
+[2025-12-08T05:36:21.882Z] AI Request: Mode=coding | Prompt=Arrays Medium...
+[2025-12-08T05:36:24.044Z] Raw AI Response: {
+  "title": "Max Consecutive Ones III",
+  "description": "Given a binary array `nums` and an intege...
+[2025-12-08T05:39:38.619Z] AI Request: Mode=aptitude | Prompt=Generate a multiple choice question about java wit...
+[2025-12-08T05:39:40.660Z] Raw AI Response: {
+  "question": "Which of the following is NOT a valid way to declare and initialize a String in Jav...
+[2025-12-08T05:41:51.701Z] Login Attempt: admin@example.com | Password: adminpassword
+[2025-12-08T05:41:51.815Z] Match Result: true
+[2025-12-08T05:41:59.297Z] Login Attempt: student@example.com | Password: studentpassword
+[2025-12-08T05:41:59.413Z] Match Result: true
+[2025-12-08T05:43:42.425Z] Login Attempt: student@example.com | Password: studentpassword
+[2025-12-08T05:43:42.562Z] Match Result: true
+[2025-12-08T05:45:09.360Z] Login Attempt: admin@example.com | Password: adminpassword
+[2025-12-08T05:45:09.476Z] Match Result: true
+[2025-12-08T05:45:28.797Z] AI Request: Mode=coding | Prompt=Arrays Medium...
+[2025-12-08T05:45:31.162Z] Raw AI Response: {
+  "title": "Longest Subarray With Equal Number of 0s and 1s",
+  "description": "Given a binary arr...
+[2025-12-08T05:45:47.136Z] AI Request: Mode=coding | Prompt=Arrays Medium...
+[2025-12-08T05:45:49.664Z] Raw AI Response: {
+  "title": "Find Peak Element",
+  "description": "A peak element is an element that is strictly gr...
+[2025-12-08T05:45:59.866Z] AI Request: Mode=aptitude | Prompt=Time & Distance Medium...
+[2025-12-08T05:46:01.022Z] Raw AI Response: {
+  "question": "A train travels at a speed of 60 km/hr. If it completes a journey of 360 km, how mu...
+[2025-12-08T05:46:30.592Z] AI Request: Mode=aptitude | Prompt=Generate a multiple choice question about java wit...
+[2025-12-08T05:46:32.605Z] Raw AI Response: {
+  "question": "Which of the following is a valid way to declare and initialize an array in Java?",...
+[2025-12-08T05:47:08.462Z] Login Attempt: student@example.com | Password: studentpassword
+[2025-12-08T05:47:08.588Z] Match Result: true
+[2025-12-08T05:55:32.259Z] Login Attempt: student@example.com | Password: studentpassword
+[2025-12-08T05:55:32.341Z] Match Result: true
+[2025-12-08T06:08:18.764Z] Login Attempt: student@example.com | Password: studentpassword
+[2025-12-08T06:08:18.846Z] Match Result: true
+[2025-12-08T06:28:13.634Z] Login Attempt: student@example.com | Password: studentpassword
+[2025-12-08T06:28:13.725Z] Match Result: true
+[2025-12-08T06:28:46.771Z] AI Request: Mode=studyMentor | Prompt=undefined...
+[2025-12-08T06:28:47.143Z] Gemini API Error: 400 - {"error":{"code":400,"message":"* GenerateContentRequest.contents[0].parts[0].data: required oneof field 'data' must have one initialized field\n","status":"INVALID_ARGUMENT"}}
+[2025-12-08T06:28:50.491Z] AI Request: Mode=studyMentor | Prompt=undefined...
+[2025-12-08T06:28:50.654Z] Gemini API Error: 400 - {"error":{"code":400,"message":"* GenerateContentRequest.contents[0].parts[0].data: required oneof field 'data' must have one initialized field\n","status":"INVALID_ARGUMENT"}}
+[2025-12-08T06:29:06.118Z] AI Request: Mode=studyMentor | Prompt=undefined...
+[2025-12-08T06:29:06.761Z] Gemini API Error: 400 - {"error":{"code":400,"message":"* GenerateContentRequest.contents[0].parts[0].data: required oneof field 'data' must have one initialized field\n","status":"INVALID_ARGUMENT"}}
+[2025-12-08T06:37:33.067Z] AI Request: Mode=chat | Prompt=Explain Binary Search...
+[2025-12-08T06:37:41.095Z] Raw AI Response: Binary Search is a highly efficient algorithm for finding a specific element within a **sorted** lis...
+[2025-12-08T06:37:50.045Z] AI Request: Mode=performance_analysis | Prompt=Analyze my performance...
+[2025-12-08T06:37:53.256Z] Raw AI Response: I can't analyze your performance because I have no information about it. To help me, please provide ...
+[2025-12-08T06:38:03.081Z] AI Request: Mode=mentorship | Prompt=Recommend study plan...
+[2025-12-08T06:38:12.774Z] Raw AI Response: To give you the **best possible study plan**, I need a little more information! A good plan is highl...
+[2025-12-08T06:38:50.614Z] Login Attempt: student@example.com | Password: studentpassword
+[2025-12-08T06:38:50.698Z] Match Result: true
+[2025-12-08T06:45:14.448Z] Login Attempt: admin@example.com | Password: adminpassword
+[2025-12-08T06:45:14.531Z] Match Result: true
+[2025-12-08T06:54:29.492Z] Login Attempt: student@example.com | Password: studentpassword
+[2025-12-08T06:54:29.599Z] Match Result: true
+[2025-12-08T06:54:45.340Z] AI Request: Mode=chat | Prompt=Explain Binary Search...
+[2025-12-08T06:54:54.676Z] Raw AI Response: Hey there! It's great you're diving into Binary Search. It's a fundamental and super powerful algori...
+[2025-12-08T06:55:16.037Z] AI Request: Mode=performance_analysis | Prompt=Analyze my performance...
+[2025-12-08T06:55:26.472Z] Raw AI Response: Here's an analysis of your current performance and personalized advice:
+
+## Student Performance Anal...
+[2025-12-08T07:09:21.503Z] Login Attempt: student@example.com | Password: studentpassword
+[2025-12-08T07:09:21.588Z] Match Result: true
+[2025-12-08T07:15:49.525Z] Login Attempt: student@example.com | Password: studentpassword
+[2025-12-08T07:15:49.653Z] Match Result: true
+[2025-12-08T07:17:37.109Z] AI Request: Mode=performance_analysis | Prompt=Show weak topics...
+[2025-12-08T07:17:45.747Z] Raw AI Response: This student profile indicates a complete beginner with no prior experience in coding problems. This...
+[2025-12-08T11:15:43.352Z] Login Attempt: student@example.com | Password: studentpassword
+[2025-12-08T11:15:43.489Z] Match Result: true
+[2025-12-08T11:15:58.681Z] AI Request: Mode=performance_analysis | Prompt=Show weak topics...
+[2025-12-08T11:16:04.526Z] Raw AI Response: This is a fantastic opportunity to help someone build a strong foundation in coding! Based on the pr...
+[2025-12-08T11:28:25.055Z] Login Attempt: student@example.com | Password: studentpassword
+[2025-12-08T11:28:25.204Z] Match Result: true
+[2025-12-08T11:30:46.190Z] Login Attempt: admin@example.com | Password: adminpassword
+[2025-12-08T11:30:46.323Z] Match Result: true
+[2025-12-08T11:33:54.363Z] Login Attempt: student@example.com | Password: studentpassword
+[2025-12-08T11:33:54.508Z] Match Result: true
+[2025-12-08T11:44:16.777Z] Login Attempt: admin@example.com | Password: adminpassword
+[2025-12-08T11:44:16.941Z] Match Result: true
+[2025-12-08T11:45:31.240Z] Login Attempt: student@example.com | Password: studentpassword
+[2025-12-08T11:45:31.361Z] Match Result: true
+[2025-12-08T11:46:26.640Z] Login Attempt: admin@example.com | Password: adminpassword
+[2025-12-08T11:46:26.762Z] Match Result: true
+[2025-12-08T11:53:19.928Z] Login Attempt: student@example.com | Password: studentpassword
+[2025-12-08T11:53:20.082Z] Match Result: true
+[2025-12-08T11:53:29.587Z] Login Attempt: admin@example.com | Password: adminpassword
+[2025-12-08T11:53:29.717Z] Match Result: true
+[2025-12-08T12:01:47.632Z] Login Attempt: admin@example.com | Password: adminpassword
+[2025-12-08T12:01:47.813Z] Match Result: true
+[2025-12-08T12:07:46.695Z] Login Attempt: student@example.com | Password: studentpassword
+[2025-12-08T12:07:46.791Z] Match Result: true
+[2025-12-08T12:15:50.437Z] Login Attempt: student@example.com | Password: studentpassword
+[2025-12-08T12:15:50.526Z] Match Result: true
+[2025-12-08T12:21:12.547Z] Login Attempt: student@example.com | Password: studentpassword
+[2025-12-08T12:21:12.635Z] Match Result: true
+[2025-12-08T12:30:24.955Z] Login Attempt: admin@example.com | Password: adminpassword
+[2025-12-08T12:30:25.050Z] Match Result: true
+[2025-12-08T12:31:41.967Z] Login Attempt: student@example.com | Password: studentpassword
+[2025-12-08T12:31:42.053Z] Match Result: true
+[2025-12-08T12:33:05.869Z] Login Attempt: admin@example.com | Password: adminpassword
+[2025-12-08T12:33:05.967Z] Match Result: true
+[2025-12-08T14:02:11.971Z] Login Attempt: admin@example.com | Password: adminpassword
+[2025-12-08T14:02:12.089Z] Match Result: true
+[2025-12-08T14:02:20.126Z] Login Attempt: student@example.com | Password: studentpassword
+[2025-12-08T14:02:20.228Z] Match Result: true
+[2025-12-08T14:05:56.699Z] Login Attempt: student@example.com | Password: studentpassword
+[2025-12-08T14:05:56.794Z] Match Result: true
+[2025-12-08T14:11:04.607Z] Login Attempt: student@example.com | Password: studentpassword
+[2025-12-08T14:11:04.699Z] Match Result: true
+[2025-12-08T14:14:29.381Z] Login Attempt: student@example.com | Password: studentpassword
+[2025-12-08T14:14:29.470Z] Match Result: true
+[2025-12-08T14:15:02.325Z] Login Attempt: student@example.com | Password: studentpassword
+[2025-12-08T14:15:02.417Z] Match Result: true
+[2025-12-08T14:16:45.146Z] Login Attempt: admin@example.com | Password: adminpassword
+[2025-12-08T14:16:45.256Z] Match Result: true
+[2025-12-08T14:54:33.946Z] Login Attempt: admin@example.com | Password: adminpassword
+[2025-12-08T14:54:34.040Z] Match Result: true
+[2025-12-08T14:58:50.975Z] Login Attempt: admin@example.com | Password: adminpassword
+[2025-12-08T14:58:51.070Z] Match Result: true
+[2025-12-08T15:51:10.500Z] Login Attempt: ganapathigouda379@gmail.com | Password: gani@123
+[2025-12-08T15:51:10.506Z] User NOT FOUND: ganapathigouda379@gmail.com
+[2025-12-08T17:01:58.860Z] Login Attempt: admin@example.com | Password: adminpassword
+[2025-12-08T17:01:58.972Z] Match Result: true
+[2025-12-08T17:02:17.203Z] Login Attempt: student@example.com | Password: studentpassword
+[2025-12-08T17:02:17.287Z] Match Result: true
+[2025-12-08T17:07:54.393Z] Login Attempt: student@example.com | Password: studentpassword
+[2025-12-08T17:07:54.484Z] Match Result: true
+[2025-12-08T17:29:35.913Z] Login Attempt: student@demo.com | Password: password123
+[2025-12-08T17:29:35.921Z] User NOT FOUND: student@demo.com
+[2025-12-08T17:30:12.173Z] Login Attempt: test_dashboard_1765215012036@example.com | Password: password123
+[2025-12-08T17:30:12.234Z] Match Result: true
+[2025-12-08T17:31:28.321Z] Login Attempt: student@demo.com | Password: password123
+[2025-12-08T17:31:28.332Z] User NOT FOUND: student@demo.com
+[2025-12-08T17:31:29.253Z] Login Attempt: student@demo.com | Password: password123
+[2025-12-08T17:31:29.257Z] User NOT FOUND: student@demo.com
+[2025-12-08T17:31:30.104Z] Login Attempt: student@demo.com | Password: password123
+[2025-12-08T17:31:30.108Z] User NOT FOUND: student@demo.com
+[2025-12-08T17:34:22.274Z] Login Attempt: student@demo.com | Password: password123
+[2025-12-08T17:34:22.395Z] Match Result: true
+[2025-12-08T17:39:00.780Z] Login Attempt: student@demo.com | Password: password123
+[2025-12-08T17:39:00.849Z] Match Result: true
+[2025-12-08T17:44:14.616Z] Login Attempt: student@demo.com | Password: password123
+[2025-12-08T17:44:14.730Z] Match Result: true
+[2025-12-09T04:13:56.345Z] Login Attempt: student@example.com | Password: studentpassword
+[2025-12-09T04:13:56.470Z] Match Result: true
+[2025-12-09T04:14:28.784Z] AI Request: Mode=performance_analysis | Prompt=Show weak topics...
+[2025-12-09T04:14:35.568Z] Raw AI Response: Here's an analysis of your performance and personalized advice to help you improve:
+
+## Student Perf...
+[2025-12-09T04:55:29.339Z] Login Attempt: student@example.com | Password: studentpassword
+[2025-12-09T04:55:29.495Z] Match Result: true
+[2025-12-09T04:56:07.638Z] Login Attempt: student@example.com | Password: studentpassword
+[2025-12-09T04:56:07.748Z] Match Result: true
+[2025-12-09T06:12:44.489Z] Login Attempt: student@example.com | Password: studentpassword
+[2025-12-09T06:12:44.656Z] Match Result: true
+[2025-12-09T06:13:11.833Z] AI Request: Mode=performance_analysis | Prompt=Analyze my performance...
+[2025-12-09T06:13:24.535Z] Raw AI Response: This is a fantastic starting point! Let's break down your performance and create a plan to help you ...
+[2025-12-09T08:34:18.257Z] Login Attempt: student@example.com | Password: studentpassword
+[2025-12-09T08:34:18.412Z] Match Result: true
+[2025-12-09T10:16:10.290Z] Login Attempt: student@example.com | Password: studentpassword
+[2025-12-09T10:16:10.439Z] Match Result: true
+[2025-12-09T10:16:39.850Z] AI Request: Mode=chat | Prompt=Explain Binary Search...
+[2025-12-09T10:16:45.625Z] Raw AI Response: Hey there! It's great that you're diving into Binary Search – it's a fundamental and super powerful ...
+[2025-12-09T10:16:49.626Z] AI Request: Mode=performance_analysis | Prompt=Analyze my performance...
+[2025-12-09T10:17:04.422Z] Raw AI Response: Here's an analysis of your performance and personalized advice:
+
+**Student Profile & Context Analysi...
+[2025-12-09T10:18:17.348Z] Login Attempt: admin@example.com | Password: adminpassword
+[2025-12-09T10:18:17.484Z] Match Result: true
+[2025-12-09T10:19:14.173Z] AI Request: Mode=coding | Prompt=Arrays Medium...
+[2025-12-09T10:19:17.580Z] Raw AI Response: {
+  "title": "Maximum Product Subarray",
+  "description": "Given an array of integers `nums`, find a...
+[2025-12-09T10:19:33.831Z] AI Request: Mode=aptitude | Prompt=Generate a multiple choice question about java wit...
+[2025-12-09T10:19:39.455Z] Raw AI Response: {
+  "question": "Which keyword is used to define an abstract class in Java?",
+  "options": [
+    "ab...
+[2025-12-09T10:19:41.215Z] AI Request: Mode=aptitude | Prompt=Generate a multiple choice question about java wit...
+[2025-12-09T10:19:43.914Z] Raw AI Response: {
+  "question": "Which of the following statements about Java's garbage collection is true?",
+  "opt...
