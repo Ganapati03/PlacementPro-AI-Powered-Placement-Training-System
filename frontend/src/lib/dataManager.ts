@@ -1,16 +1,12 @@
 import api from './api';
 
-// default data for fallback or initial seeding
-const defaultCodingProblems = [
-  { id: 1, title: 'Two Sum', difficulty: 'Easy', topics: ['Array', 'Hash Table'], acceptance: '48%', solved: true },
-  { id: 2, title: 'Longest Substring', difficulty: 'Medium', topics: ['String'], acceptance: '35%', solved: false },
-];
+
 
 class DataManager {
   // Coding Problems
-  async getStudents() {
+  async getStudents(params?: Record<string, string>) {
       try {
-          const res = await api.get('/admin/students');
+          const res = await api.get('/admin/students', { params });
           return res.data;
       } catch (e) {
           console.error("Failed to fetch students", e);
@@ -25,7 +21,8 @@ class DataManager {
         // Backend: { _id, title, description, difficulty, topic ... }
         // Frontend expects: { id, title, difficulty, topics: [], acceptance, solved }
         // For now, simple mapping
-        if (res.data.length === 0) return defaultCodingProblems; // Fallback
+        // if (res.data.length === 0) return []; // Let it return empty array naturally if mapped
+
         
         return res.data.map((q: any) => ({
             id: q._id,
@@ -43,23 +40,136 @@ class DataManager {
         }));
     } catch (e) {
         console.error("Failed to fetch coding problems", e);
-        return defaultCodingProblems;
+        return [];
     }
   }
 
   // Aptitude
   async getAptitudeCategories() {
-      // Backend api for aptitude is /api/aptitude/questions but categories are hardcoded in model enum?
-      // Since frontend data manager returned CATEGORIES (Quantitative, Logical), not Questions,
-      // We might need to keep categories hardcoded but fetch stats (question count) from backend
-      
-      // For now, keep categories static but we could enhance later
-      return [
-        { id: 'quantitative', title: 'Quantitative Aptitude', iconName: 'PieChart', description: 'Numbers, Percentages', topics: 12, questions: 450, color: 'text-blue-500', bgColor: 'bg-blue-500/10' },
-        { id: 'logical', title: 'Logical Reasoning', iconName: 'Brain', description: 'Puzzles, Series', topics: 10, questions: 380, color: 'text-purple-500', bgColor: 'bg-purple-500/10' },
-        { id: 'verbal', title: 'Verbal Ability', iconName: 'MessageSquare', description: 'Grammar', topics: 8, questions: 320, color: 'text-green-500', bgColor: 'bg-green-500/10' },
-        { id: 'data', title: 'Data Interpretation', iconName: 'PieChart', description: 'Graphs', topics: 6, questions: 250, color: 'text-orange-500', bgColor: 'bg-orange-500/10' },
-      ];
+      try {
+          const res = await api.get('/aptitude/categories');
+          // If empty (first time), maybe return defaults or just empty
+          // But for now, if backend returns empty, we return empty.
+          // Note: Backend has 0 default.
+          return res.data; 
+      } catch (e) {
+          console.error("Failed to fetch aptitude categories", e);
+          return [];
+      }
+  }
+
+  async createAptitudeCategory(data: any) {
+      try {
+          const res = await api.post('/aptitude/categories', data);
+          return res.data;
+      } catch (e) {
+          throw e;
+      }
+  }
+
+  async deleteAptitudeCategory(id: string) {
+      try {
+          await api.delete(`/aptitude/categories/${id}`);
+      } catch (e) {
+          console.error(e);
+      }
+  }
+
+  async getAptitudeQuestions(category?: string) {
+      try {
+          const params = category ? { category } : {};
+          const res = await api.get('/aptitude/questions', { params });
+          return res.data;
+      } catch (e) {
+          console.error("Failed to fetch questions", e);
+          return [];
+      }
+  }
+
+  async getAIStudyPlan() {
+    try {
+        const response = await api.post('/ai/generate', { mode: 'study_plan' });
+        if (response.data.error) {
+            return [{ week: 'Error', topic: response.data.message, progress: 0, status: 'error' }];
+        }
+        return response.data.result?.plan || [];
+    } catch (error) {
+        console.error("Error fetching AI study plan:", error);
+        return [{ week: 'Error', topic: "AI service is currently unavailable. Please try again later.", progress: 0, status: 'error' }];
+    }
+  }
+
+  async getAIDailyTasks() {
+      try {
+          const response = await api.post('/ai/generate', { mode: 'daily_tasks' });
+          if (response.data.error) {
+              return [{ id: 0, task: response.data.message, completed: false, time: '' }];
+          }
+          return response.data.result?.tasks || [];
+      } catch (error) {
+          console.error("Error fetching AI daily tasks:", error);
+          return [{ id: 0, task: "AI service is currently unavailable. Please try again later.", completed: false, time: '' }];
+      }
+  }
+
+  async getAIResources() {
+      try {
+          const response = await api.post('/ai/generate', { mode: 'study_resources' });
+          if (response.data.error) {
+              return [{ title: response.data.message, type: 'Error', duration: '', difficulty: '' }];
+          }
+          return response.data.result?.resources || [];
+      } catch (error) {
+          console.error("Error fetching AI resources:", error);
+          return [{ title: "AI service is currently unavailable. Please try again later.", type: 'Error', duration: '', difficulty: '' }];
+      }
+  }
+
+  async chatWithMentor(message: string) {
+      try {
+          const response = await api.post('/ai/generate', { mode: 'mentorship', userPrompt: message });
+          if (response.data.error) {
+              return response.data.message;
+          }
+          return response.data.result;
+      } catch (error) {
+          console.error("Error chatting with mentor:", error);
+          return "AI service is currently unavailable. Please try again later.";
+      }
+  }
+
+  async getAIInsights() {
+      try {
+          const response = await api.post('/ai/generate', { mode: 'performance_analysis' });
+          if (response.data.error) {
+              return [response.data.message];
+          }
+          // Ensure we return an array of strings as insights
+          if (typeof response.data.result === 'string') return [response.data.result];
+          if (response.data.result?.suggestions) return response.data.result.suggestions;
+          return ["Keep practicing to see insights here!"];
+      } catch (error) {
+           console.error("Error fetching AI insights:", error);
+           return ["AI service is currently unavailable. Please try again later."];
+      }
+  }
+
+  async createAptitudeQuestion(data: any) {
+      try {
+          const res = await api.post('/aptitude/questions', data);
+          return res.data;
+      } catch (e) {
+          throw e;
+      }
+  }
+
+  async deleteAptitudeQuestion(id: string) {
+      try {
+          await api.delete(`/aptitude/questions/${id}`);
+      } catch (e) {
+          console.error("Failed to delete question", e);
+          throw e;
+      }
   }
 
   // Job Recommendations
@@ -67,14 +177,22 @@ class DataManager {
       try {
           const res = await api.get('/jobs');
           if (res.data.length === 0) {
-             // Return defaults if empty
-             return [
-                 { id: 1, role: 'Backend Developer Intern', company: 'TechCorp', location: 'Bangalore', type: 'Internship', matchScore: 92, skills: ['Java'], posted: '2 days ago', logo: 'TC', color: 'bg-blue-500', salary: '25k' }
-             ];
+             return [];
           }
           return res.data;
       } catch (e) {
           console.error(e);
+          return [];
+      }
+  }
+
+  // Companies
+  async getCompanies() {
+      try {
+          const res = await api.get('/company'); // This maps to getAllCompanies because we mounted /api/company
+          return res.data;
+      } catch (e) {
+          console.error("Failed to fetch companies", e);
           return [];
       }
   }
@@ -144,6 +262,15 @@ class DataManager {
       } catch (e) {
            console.error(e);
            throw e;
+      }
+  }
+
+  async applyJob(id: string) {
+      try {
+          const res = await api.post(`/jobs/${id}/apply`);
+          return res.data;
+      } catch (e) {
+          throw e; // throw to handle UI feedback
       }
   }
 

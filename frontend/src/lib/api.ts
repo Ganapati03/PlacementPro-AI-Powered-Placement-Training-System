@@ -11,11 +11,11 @@ const api = axios.create({
 // Add a request interceptor to attach the auth token
 api.interceptors.request.use(
   (config) => {
-    // Check if token exists in localStorage (assuming you store it there on login)
+    // Check if token exists in sessionStorage (assuming you store it there on login)
     // You might store it as 'token' or 'user' object
-    const user = localStorage.getItem('user'); 
+    const user = sessionStorage.getItem('user'); 
     // If you store pure token:
-    const token = localStorage.getItem('token'); 
+    const token = sessionStorage.getItem('token'); 
     
     // Better logic: usage in your app might be JSON.parse(user).token
     let actualToken = token;

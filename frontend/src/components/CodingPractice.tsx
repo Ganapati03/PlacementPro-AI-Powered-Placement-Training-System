@@ -139,7 +139,7 @@ export function CodingPractice({ onNavigate, onBack }: CodingPracticeProps) {
                     <h3 className="text-white">{problem.title}</h3>
                   </div>
                   <div className="flex flex-wrap gap-2 mb-2">
-                    {problem.topics.map((topic) => (
+                    {problem.topics.map((topic: string) => (
                       <Badge key={topic} variant="outline" className="border-[#30363d] text-gray-400">
                         {topic}
                       </Badge>
@@ -156,7 +156,7 @@ export function CodingPractice({ onNavigate, onBack }: CodingPracticeProps) {
                   <Button
                     variant="ghost"
                     size="icon"
-                    onClick={(e) => {
+                    onClick={(e: React.MouseEvent) => {
                       e.stopPropagation();
                     }}
                     className="text-gray-400 hover:text-[#2EC866]"

@@ -1,37 +1,51 @@
 import { ArrowLeft, TrendingUp, Target, Award, Calendar } from 'lucide-react';
+import { 
+  AreaChart, Area, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer,
+  Radar, RadarChart, PolarGrid, PolarAngleAxis, PolarRadiusAxis,
+  BarChart, Bar, Legend
+} from 'recharts';
 import { Button } from './ui/button';
 import { Card } from './ui/card';
 import { Badge } from './ui/badge';
 import { Tabs, TabsContent, TabsList, TabsTrigger } from './ui/tabs';
+import { useState, useEffect } from 'react';
+import api from '../lib/api';
 
 interface PerformanceAnalyticsProps {
   onBack: () => void;
 }
 
 export function PerformanceAnalytics({ onBack }: PerformanceAnalyticsProps) {
-  const weeklyData = [
-    { week: 'Week 1', score: 65 },
-    { week: 'Week 2', score: 70 },
-    { week: 'Week 3', score: 75 },
-    { week: 'Week 4', score: 82 },
-    { week: 'Week 5', score: 87 },
-  ];
+  const [weeklyData, setWeeklyData] = useState<{week: string, score: number}[]>([]);
+  const [loading, setLoading] = useState(true);
+  const [monthlyProgress, setMonthlyProgress] = useState<any[]>([]);
+  const [skillBreakdown, setSkillBreakdown] = useState<any[]>([]);
+  const [prsData, setPrsData] = useState<any>({ score: 0, stats: { dsa: 0, aptitude: 0, resume: 0, communication: 0 } });
+  const [metrics, setMetrics] = useState<any>({ testsTaken: 0, avgScore: 0, bestRank: 'NA', streak: '0 days' });
 
-  const monthlyProgress = [
-    { month: 'Aug', tests: 8, avg: 72 },
-    { month: 'Sep', tests: 12, avg: 78 },
-    { month: 'Oct', tests: 15, avg: 83 },
-    { month: 'Nov', tests: 18, avg: 87 },
-    { month: 'Dec', tests: 6, avg: 89 },
-  ];
+  useEffect(() => {
+    const fetchPerformance = async () => {
+        try {
+            const { data } = await api.get('/student/performance');
+            if (data.weeklyTrend) setWeeklyData(data.weeklyTrend);
+            if (data.monthlyProgress) setMonthlyProgress(data.monthlyProgress);
+            if (data.skillBreakdown) setSkillBreakdown(data.skillBreakdown);
+            
+            setPrsData({
+                score: data.prs || 0,
+                stats: data.detailedStats || { dsa: 0, aptitude: 0, resume: 0, communication: 0 }
+            });
+            
+            if (data.keyMetrics) setMetrics(data.keyMetrics);
 
-  const skillBreakdown = [
-    { skill: 'Data Structures', level: 85, color: 'bg-[#2EC866]' },
-    { skill: 'Algorithms', level: 78, color: 'bg-blue-500' },
-    { skill: 'Problem Solving', level: 90, color: 'bg-purple-500' },
-    { skill: 'Time Management', level: 72, color: 'bg-orange-500' },
-    { skill: 'Code Optimization', level: 68, color: 'bg-yellow-500' },
-  ];
+        } catch (error) {
+            console.error("Failed to fetch performance data", error);
+        } finally {
+            setLoading(false);
+        }
+    };
+    fetchPerformance();
+  }, []);
 
   return (
     <div className="min-h-screen bg-[#0d1117]">
@@ -74,19 +88,19 @@ export function PerformanceAnalytics({ onBack }: PerformanceAnalyticsProps) {
               <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
                 <div className="bg-[#0d1117]/50 p-3 rounded border border-[#30363d]">
                   <p className="text-gray-400 text-xs">DSA</p>
-                  <p className="text-[#2EC866] font-bold">85/100</p>
+                  <p className="text-[#2EC866] font-bold">{prsData.stats.dsa}/100</p>
                 </div>
                 <div className="bg-[#0d1117]/50 p-3 rounded border border-[#30363d]">
                   <p className="text-gray-400 text-xs">Aptitude</p>
-                  <p className="text-blue-500 font-bold">78/100</p>
+                  <p className="text-blue-500 font-bold">{prsData.stats.aptitude}/100</p>
                 </div>
                 <div className="bg-[#0d1117]/50 p-3 rounded border border-[#30363d]">
                   <p className="text-gray-400 text-xs">Resume</p>
-                  <p className="text-purple-500 font-bold">92/100</p>
+                  <p className="text-purple-500 font-bold">{prsData.stats.resume}/100</p>
                 </div>
                 <div className="bg-[#0d1117]/50 p-3 rounded border border-[#30363d]">
                   <p className="text-gray-400 text-xs">Communication</p>
-                  <p className="text-orange-500 font-bold">88/100</p>
+                  <p className="text-orange-500 font-bold">{prsData.stats.communication}/100</p>
                 </div>
               </div>
             </div>
@@ -103,7 +117,7 @@ export function PerformanceAnalytics({ onBack }: PerformanceAnalyticsProps) {
                   />
                   <path
                     className="text-[#2EC866]"
-                    strokeDasharray="86, 100"
+                    strokeDasharray={`${prsData.score}, 100`}
                     d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831"
                     fill="none"
                     stroke="currentColor"
@@ -111,7 +125,7 @@ export function PerformanceAnalytics({ onBack }: PerformanceAnalyticsProps) {
                   />
                 </svg>
                 <div className="absolute inset-0 flex flex-col items-center justify-center">
-                  <span className="text-4xl font-bold text-white">86</span>
+                  <span className="text-4xl font-bold text-white">{prsData.score}</span>
                   <span className="text-xs text-gray-400">OUT OF 100</span>
                 </div>
               </div>
@@ -125,7 +139,7 @@ export function PerformanceAnalytics({ onBack }: PerformanceAnalyticsProps) {
             <div className="flex items-center justify-between">
               <div>
                 <p className="text-gray-400 text-sm">Tests Taken</p>
-                <p className="text-white mt-1">59</p>
+                <p className="text-white mt-1">{metrics.testsTaken}</p>
               </div>
               <Target className="size-8 text-[#2EC866]" />
             </div>
@@ -134,7 +148,7 @@ export function PerformanceAnalytics({ onBack }: PerformanceAnalyticsProps) {
             <div className="flex items-center justify-between">
               <div>
                 <p className="text-gray-400 text-sm">Average Score</p>
-                <p className="text-white mt-1">84.5%</p>
+                <p className="text-white mt-1">{metrics.avgScore}%</p>
               </div>
               <TrendingUp className="size-8 text-[#2EC866]" />
             </div>
@@ -143,7 +157,7 @@ export function PerformanceAnalytics({ onBack }: PerformanceAnalyticsProps) {
             <div className="flex items-center justify-between">
               <div>
                 <p className="text-gray-400 text-sm">Best Rank</p>
-                <p className="text-white mt-1">#3</p>
+                <p className="text-white mt-1">{metrics.bestRank}</p>
               </div>
               <Award className="size-8 text-yellow-500" />
             </div>
@@ -152,7 +166,7 @@ export function PerformanceAnalytics({ onBack }: PerformanceAnalyticsProps) {
             <div className="flex items-center justify-between">
               <div>
                 <p className="text-gray-400 text-sm">Study Streak</p>
-                <p className="text-white mt-1">15 days</p>
+                <p className="text-white mt-1">{metrics.streak}</p>
               </div>
               <Calendar className="size-8 text-orange-500" />
             </div>
@@ -176,23 +190,37 @@ export function PerformanceAnalytics({ onBack }: PerformanceAnalyticsProps) {
             {/* Weekly Improvement */}
             <Card className="bg-[#161b22] border-[#30363d] p-6">
               <h2 className="text-white mb-4">Weekly Improvement Trend</h2>
-              <div className="flex items-end justify-between gap-2 h-64">
-                {weeklyData.map((week) => (
-                  <div key={week.week} className="flex-1 flex flex-col items-center gap-2">
-                    <span className="text-[#2EC866] text-sm">{week.score}%</span>
-                    <div className="flex-1 w-full flex items-end">
-                      <div
-                        className="w-full bg-gradient-to-t from-[#2EC866] to-[#2EC866]/50 rounded-t"
-                        style={{ height: `${week.score}%` }}
-                      />
-                    </div>
-                    <p className="text-gray-400 text-xs">{week.week}</p>
-                  </div>
-                ))}
+              <div className="h-64 w-full">
+                {weeklyData.length > 0 ? (
+                   <ResponsiveContainer width="100%" height="100%">
+                      <AreaChart data={weeklyData} margin={{ top: 10, right: 30, left: 0, bottom: 0 }}>
+                        <defs>
+                          <linearGradient id="colorScore" x1="0" y1="0" x2="0" y2="1">
+                            <stop offset="5%" stopColor="#2EC866" stopOpacity={0.8}/>
+                            <stop offset="95%" stopColor="#2EC866" stopOpacity={0}/>
+                          </linearGradient>
+                        </defs>
+                        <XAxis dataKey="week" stroke="#8b949e" />
+                        <YAxis stroke="#8b949e" />
+                        <CartesianGrid strokeDasharray="3 3" stroke="#30363d" vertical={false} />
+                        <Tooltip 
+                            contentStyle={{ backgroundColor: '#161b22', borderColor: '#30363d', color: '#fff' }}
+                            itemStyle={{ color: '#2EC866' }}
+                        />
+                        <Area type="monotone" dataKey="score" stroke="#2EC866" fillOpacity={1} fill="url(#colorScore)" />
+                      </AreaChart>
+                   </ResponsiveContainer>
+                ) : (
+                   <div className="flex items-center justify-center w-full h-full text-gray-400">
+                      {loading ? 'Loading...' : 'No performance data unavailable'}
+                   </div>
+                )}
               </div>
               <div className="mt-4 flex items-center justify-between bg-[#0d1117] border border-[#30363d] rounded p-3">
                 <span className="text-gray-300 text-sm">Overall improvement</span>
-                <Badge className="bg-[#2EC866] text-black">+22% since start</Badge>
+                <Badge className="bg-[#2EC866] text-black">
+                    {weeklyData.length > 0 ? `+${(weeklyData[weeklyData.length - 1].score - weeklyData[0].score).toFixed(0)}%` : '0%'}
+                </Badge>
               </div>
             </Card>
 
@@ -200,7 +228,7 @@ export function PerformanceAnalytics({ onBack }: PerformanceAnalyticsProps) {
             <Card className="bg-[#161b22] border-[#30363d] p-6">
               <h2 className="text-white mb-4">Monthly Activity & Average Score</h2>
               <div className="space-y-4">
-                {monthlyProgress.map((month) => (
+                {monthlyProgress.length > 0 ? monthlyProgress.map((month) => (
                   <div key={month.month}>
                     <div className="flex items-center justify-between mb-2">
                       <div className="flex items-center gap-3">
@@ -218,7 +246,9 @@ export function PerformanceAnalytics({ onBack }: PerformanceAnalyticsProps) {
                       />
                     </div>
                   </div>
-                ))}
+                )) : (
+                    <div className="text-gray-400 text-center py-4">No monthly activity yet.</div>
+                )}
               </div>
             </Card>
           </TabsContent>
@@ -242,7 +272,7 @@ export function PerformanceAnalytics({ onBack }: PerformanceAnalyticsProps) {
                     </div>
                   </div>
                 ))}
-              </div>
+            </div>
             </Card>
 
             {/* Strengths & Weaknesses Grid */}
@@ -280,43 +310,38 @@ export function PerformanceAnalytics({ onBack }: PerformanceAnalyticsProps) {
           <TabsContent value="comparison" className="space-y-6">
             <Card className="bg-[#161b22] border-[#30363d] p-6">
               <h2 className="text-white mb-4">Department Comparison</h2>
-              <div className="space-y-6">
-                <div>
-                  <div className="flex items-center justify-between mb-2">
-                    <span className="text-gray-300">You</span>
-                    <span className="text-[#2EC866]">87%</span>
-                  </div>
-                  <div className="h-8 bg-[#0d1117] rounded-full overflow-hidden">
-                    <div className="h-full bg-[#2EC866] rounded-full" style={{ width: '87%' }} />
-                  </div>
-                </div>
-
-                <div>
-                  <div className="flex items-center justify-between mb-2">
-                    <span className="text-gray-300">Department Average</span>
-                    <span className="text-blue-500">74%</span>
-                  </div>
-                  <div className="h-8 bg-[#0d1117] rounded-full overflow-hidden">
-                    <div className="h-full bg-blue-500 rounded-full" style={{ width: '74%' }} />
-                  </div>
-                </div>
-
-                <div>
-                  <div className="flex items-center justify-between mb-2">
-                    <span className="text-gray-300">College Average</span>
-                    <span className="text-gray-500">68%</span>
-                  </div>
-                  <div className="h-8 bg-[#0d1117] rounded-full overflow-hidden">
-                    <div className="h-full bg-gray-500 rounded-full" style={{ width: '68%' }} />
-                  </div>
-                </div>
+              <div className="h-80 w-full">
+                  <ResponsiveContainer width="100%" height="100%">
+                    <BarChart
+                        layout="vertical"
+                        data={[
+                            { name: 'College Avg', score: 68, fill: '#6b7280' },
+                            { name: 'Dept Avg', score: 74, fill: '#3b82f6' },
+                            { name: 'You', score: 87, fill: '#2EC866' },
+                        ]}
+                        margin={{ top: 5, right: 30, left: 40, bottom: 5 }}
+                    >
+                        <CartesianGrid strokeDasharray="3 3" stroke="#30363d" horizontal={false} />
+                        <XAxis type="number" domain={[0, 100]} stroke="#8b949e" />
+                        <YAxis dataKey="name" type="category" stroke="#8b949e" />
+                        <Tooltip 
+                            cursor={{fill: 'transparent'}}
+                            contentStyle={{ backgroundColor: '#161b22', borderColor: '#30363d', color: '#fff' }}
+                        />
+                         <Bar dataKey="score" radius={[0, 4, 4, 0]} barSize={30}>
+                            {/* Individual cell fills handled by data payload if mapped, but here hardcoded in data is easier if we used Cell. 
+                                Actually, simple data mapping:
+                            */}
+                         </Bar>
+                    </BarChart>
+                  </ResponsiveContainer>
+              </div>
 
                 <div className="bg-[#2EC866]/10 border border-[#2EC866]/30 rounded p-4 mt-4">
                   <p className="text-[#2EC866]">
                     🎉 You are performing 13% better than the department average!
                   </p>
                 </div>
-              </div>
             </Card>
           </TabsContent>
         </Tabs>

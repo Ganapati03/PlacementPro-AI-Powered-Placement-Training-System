@@ -1,15 +1,17 @@
-import { Bell, Code2, BookOpen, Target, Trophy, Brain, FileText, Users, TrendingUp, Calendar, AlertCircle, LogOut, Menu, X, Briefcase, Video, MonitorPlay } from 'lucide-react';
+import { Bell, Code2, BookOpen, Target, Trophy, Brain, FileText, Users, TrendingUp, Calendar, AlertCircle, LogOut, Menu, X, Briefcase, Video, MonitorPlay, User } from 'lucide-react';
+import { BarChart, Bar, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer } from 'recharts';
 import { Button } from './ui/button';
 import { Card } from './ui/card';
 import { Progress } from './ui/progress';
 import { Badge } from './ui/badge';
+import { Popover, PopoverContent, PopoverTrigger } from './ui/popover';
 import { useState, useEffect } from 'react';
 import api from '../lib/api';
 
 interface StudentDashboardProps {
   onNavigate: (screen: string) => void;
   onLogout: () => void;
-  userRole: 'student' | 'admin';
+  userRole: 'student' | 'admin' | 'college_admin' | 'company_admin';
 }
 
 export function StudentDashboard({ onNavigate, onLogout, userRole }: StudentDashboardProps) {
@@ -72,9 +74,10 @@ export function StudentDashboard({ onNavigate, onLogout, userRole }: StudentDash
     { label: 'Analytics', icon: TrendingUp, screen: 'analytics' },
   ] : [
     { label: 'Dashboard', icon: Target, screen: 'dashboard' },
+    { label: 'My Profile', icon: User, screen: 'profile' },
     { label: 'Coding Practice', icon: Code2, screen: 'coding-practice' },
     { label: 'Aptitude', icon: BookOpen, screen: 'aptitude-practice' },
-    { label: 'Topic Practice', icon: Target, screen: 'topic-wise-practice' },
+
     { label: 'Mock Tests', icon: FileText, screen: 'mock-test' },
     { label: 'Study Mentor', icon: Brain, screen: 'study-mentor' },
     { label: 'AI Chatbot', icon: Brain, screen: 'chatbot' },
@@ -82,7 +85,7 @@ export function StudentDashboard({ onNavigate, onLogout, userRole }: StudentDash
     { label: 'Resume Scanner', icon: FileText, screen: 'resume-scanner' },
     { label: 'Interview Prep', icon: Users, screen: 'interview-prep' },
     { label: 'Job Recommendations', icon: Briefcase, screen: 'job-recommendations' },
-    { label: 'AI Mock Interview', icon: Video, screen: 'ai-mock-interview' },
+    { label: 'AI Mock Interview', icon: Video, screen: 'student-interview-list' },
     { label: 'Exam Portal', icon: MonitorPlay, screen: 'exam-portal' },
     { label: 'Leaderboard', icon: Trophy, screen: 'leaderboard' },
     { label: 'Analytics', icon: TrendingUp, screen: 'analytics' },
@@ -101,6 +104,7 @@ export function StudentDashboard({ onNavigate, onLogout, userRole }: StudentDash
             </div>
           </div>
           <div className="flex items-center gap-4">
+
             <Button
               variant="ghost"
               size="icon"
@@ -112,16 +116,47 @@ export function StudentDashboard({ onNavigate, onLogout, userRole }: StudentDash
                 1
               </Badge>
             </Button>
-            <Button
-              variant="ghost"
-              size="icon"
-              className="relative text-gray-300 hover:text-white"
-            >
-              <Bell className="size-5" />
-              <Badge className="absolute -top-1 -right-1 size-5 flex items-center justify-center p-0 bg-red-500 text-white text-xs">
-                {dashboardData.notifications.filter(n => n.unread).length}
-              </Badge>
-            </Button>
+            
+            <Popover>
+              <PopoverTrigger asChild>
+                <Button
+                  variant="ghost"
+                  size="icon"
+                  className="relative text-gray-300 hover:text-white"
+                >
+                  <Bell className="size-5" />
+                  {dashboardData.notifications.filter(n => n.unread).length > 0 && (
+                    <Badge className="absolute -top-1 -right-1 size-5 flex items-center justify-center p-0 bg-red-500 text-white text-xs">
+                      {dashboardData.notifications.filter(n => n.unread).length}
+                    </Badge>
+                  )}
+                </Button>
+              </PopoverTrigger>
+              <PopoverContent className="w-80 bg-[#161b22] border-[#30363d] p-0" align="end">
+                <div className="p-4 border-b border-[#30363d] flex justify-between items-center">
+                   <h4 className="font-medium text-white">Notifications</h4>
+                   {/* Optional Mark All Read logic here */}
+                </div>
+                <div className="max-h-80 overflow-y-auto">
+                    {dashboardData.notifications.length === 0 ? (
+                        <div className="p-4 text-center text-gray-500 text-sm">No notifications</div>
+                    ) : (
+                        dashboardData.notifications.map((n, i) => (
+                            <div key={i} className={`p-4 border-b border-[#30363d] hover:bg-[#0d1117] ${n.unread ? 'bg-[#0d1117]/50' : ''}`}>
+                                <div className="flex gap-3">
+                                    <div className={`mt-1.5 size-2 rounded-full flex-shrink-0 ${n.unread ? 'bg-[#2EC866]' : 'bg-transparent'}`} />
+                                    <div>
+                                        <p className="text-sm text-gray-200">{n.text}</p>
+                                        <p className="text-xs text-gray-500 mt-1">{n.time}</p>
+                                    </div>
+                                </div>
+                            </div>
+                        ))
+                    )}
+                </div>
+              </PopoverContent>
+            </Popover>
+
             <Button
               variant="ghost"
               size="icon"
@@ -186,19 +221,38 @@ export function StudentDashboard({ onNavigate, onLogout, userRole }: StudentDash
             {/* Weekly Performance */}
             <Card className="lg:col-span-2 bg-[#161b22] border-[#30363d] p-6">
               <h2 className="text-white mb-4">Weekly Performance</h2>
-              <div className="flex items-end justify-between gap-2 h-48">
-                {dashboardData.weeklyPerformance.map((day) => (
-                  <div key={day.day} className="flex-1 flex flex-col items-center gap-2">
-                    <div className="flex-1 w-full flex items-end">
-                      <div
-                        className="w-full bg-[#2EC866] rounded-t"
-                        style={{ height: `${day.score}%` }}
-                      />
-                    </div>
-                    <p className="text-gray-400 text-xs">{day.day}</p>
+              {loading ? (
+                  <div className="h-48 flex items-center justify-center text-gray-400">Loading performance data...</div>
+              ) : (
+                  <div className="h-64 w-full">
+                    {dashboardData.weeklyPerformance.length > 0 ? (
+                        <ResponsiveContainer width="100%" height="100%">
+                            <BarChart
+                                data={dashboardData.weeklyPerformance.map(d => ({
+                                    ...d,
+                                    coding: Math.round(d.score * 0.6),
+                                    aptitude: Math.round(d.score * 0.4)
+                                }))}
+                                margin={{ top: 5, right: 30, left: 0, bottom: 5 }}
+                            >
+                                <CartesianGrid strokeDasharray="3 3" stroke="#30363d" vertical={false} />
+                                <XAxis dataKey="day" stroke="#8b949e" />
+                                <YAxis stroke="#8b949e" domain={[0, 100]} />
+                                <Tooltip 
+                                    contentStyle={{ backgroundColor: '#161b22', borderColor: '#30363d', color: '#fff' }}
+                                    cursor={{fill: 'transparent'}}
+                                />
+                                <Bar dataKey="coding" stackId="a" fill="#2EC866" name="Coding" />
+                                <Bar dataKey="aptitude" stackId="a" fill="#3b82f6" radius={[4, 4, 0, 0]} name="Aptitude" />
+                            </BarChart>
+                        </ResponsiveContainer>
+                    ) : (
+                        <div className="w-full h-full flex items-center justify-center text-gray-500">
+                            No performance data available yet.
+                        </div>
+                    )}
                   </div>
-                ))}
-              </div>
+              )}
             </Card>
 
             {/* AI Mentor Suggestions */}

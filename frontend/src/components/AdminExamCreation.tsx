@@ -91,6 +91,11 @@ export function AdminExamCreation({ onBack }: AdminExamCreationProps) {
               title: examTitle,
               type: examType === 'mock' ? 'Full' : 'Custom', 
               duration: parseInt(duration) || 60,
+              targetAudience: {
+                  department: department || 'all',
+                  year: year || 'all',
+                  sections: targetSections
+              },
               sections: examSections.map(s => ({
                   sectionType: s.type,
                   codingQuestions: s.type === 'Coding' ? s.questions : [], // Only sending coding questions for now
@@ -221,7 +226,7 @@ export function AdminExamCreation({ onBack }: AdminExamCreationProps) {
                                     <Label className="text-xs text-gray-500">Type</Label>
                                     <Select 
                                         value={section.type} 
-                                        onValueChange={(val) => updateSection(section.id, 'type', val)}
+                                        onValueChange={(val: string) => updateSection(section.id, 'type', val)}
                                     >
                                         <SelectTrigger className="h-9 bg-[#161b22] border-[#30363d] text-white">
                                             <SelectValue />
@@ -315,10 +320,12 @@ export function AdminExamCreation({ onBack }: AdminExamCreationProps) {
                     </SelectTrigger>
                     <SelectContent className="bg-[#161b22] border-[#30363d]">
                       <SelectItem value="all">All Departments</SelectItem>
-                      <SelectItem value="cse">Computer Science</SelectItem>
-                      <SelectItem value="ece">Electronics & Communication</SelectItem>
-                      <SelectItem value="eee">Electrical & Electronics</SelectItem>
-                      <SelectItem value="mech">Mechanical</SelectItem>
+                      <SelectItem value="CSE">Computer Science</SelectItem>
+                      <SelectItem value="ECE">Electronics & Communication</SelectItem>
+                      <SelectItem value="EEE">Electrical & Electronics</SelectItem>
+                      <SelectItem value="MECH">Mechanical</SelectItem>
+                      <SelectItem value="CIVIL">Civil</SelectItem>
+                      <SelectItem value="IT">Information Technology</SelectItem>
                     </SelectContent>
                   </Select>
                 </div>

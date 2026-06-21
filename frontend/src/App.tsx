@@ -1,10 +1,10 @@
-import { useState } from 'react';
+import { useState, useEffect } from 'react';
 import { LoginScreen } from './components/LoginScreen';
 import { StudentDashboard } from './components/StudentDashboard';
 import { CodingPractice } from './components/CodingPractice';
 import { CodeEditor } from './components/CodeEditor';
 import { AptitudePractice } from './components/AptitudePractice';
-import { TopicWisePractice } from './components/TopicWisePractice';
+
 import { AdminExamCreation } from './components/AdminExamCreation';
 import { MockTest } from './components/MockTest';
 import { ResultsPage } from './components/ResultsPage';
@@ -20,27 +20,88 @@ import { Leaderboard } from './components/Leaderboard';
 import { DailyQuiz } from './components/DailyQuiz';
 import { JobRecommendationEngine } from './components/JobRecommendationEngine';
 import { AIMockInterview } from './components/AIMockInterview';
+import { StudentInterviewList } from './components/StudentInterviewList';
 import { AdminDashboard } from './components/AdminDashboard';
 import { ExamPortal } from './components/ExamPortal';
+
+import { CompanyDashboard } from './components/CompanyDashboard';
+
+import { CompleteRegistration } from './components/CompleteRegistration';
+import { ProfileSection } from './components/ProfileSection';
 
 export default function App() {
   const [currentScreen, setCurrentScreen] = useState('login');
   const [isLoggedIn, setIsLoggedIn] = useState(false);
-  const [userRole, setUserRole] = useState<'student' | 'admin'>('student');
+  const [userRole, setUserRole] = useState<'student' | 'admin' | 'college_admin' | 'company_admin'>('student');
   const [selectedProblem, setSelectedProblem] = useState<any>(null);
 
-  const handleLogin = (role: 'student' | 'admin') => {
+  useEffect(() => {
+    const storedUser = sessionStorage.getItem('user');
+    const token = sessionStorage.getItem('token');
+
+    if (storedUser && token) {
+      try {
+        const user = JSON.parse(storedUser);
+         // Check profile completeness for students
+        if (user.role === 'student' && user.isProfileComplete === false) {
+             setIsLoggedIn(true); // Technically logged in, just incomplete
+             setUserRole(user.role);
+             setCurrentScreen('complete-registration');
+             return;
+        }
+
+        setIsLoggedIn(true);
+        setUserRole(user.role);
+        
+        // Restore screen based on role
+        if (user.role === 'admin' || user.role === 'college_admin') {
+          setCurrentScreen('admin-dashboard');
+        } else if (user.role === 'company_admin') {
+          setCurrentScreen('company-dashboard');
+        } else {
+          setCurrentScreen('dashboard');
+        }
+
+      } catch (error) {
+        console.error("Failed to parse stored user", error);
+        sessionStorage.removeItem('user');
+        sessionStorage.removeItem('token');
+      }
+    }
+  }, []);
+
+  const handleLogin = (role: 'student' | 'admin' | 'college_admin' | 'company_admin') => {
+    const storedUser = sessionStorage.getItem('user');
+    let isProfileComplete = true; // Default to true if not present
+    if (storedUser) {
+        const user = JSON.parse(storedUser);
+        if (user.isProfileComplete === false) isProfileComplete = false;
+    }
+
     setIsLoggedIn(true);
     setUserRole(role);
-    setUserRole(role);
-    if (role === 'admin') {
+    
+    if (role === 'student' && !isProfileComplete) {
+        setCurrentScreen('complete-registration');
+        return;
+    }
+
+    if (role === 'admin' || role === 'college_admin') {
       setCurrentScreen('admin-dashboard');
+    } else if (role === 'company_admin') {
+      setCurrentScreen('company-dashboard');
     } else {
       setCurrentScreen('dashboard');
     }
   };
 
+  const handleRegistrationComplete = () => {
+       setCurrentScreen('dashboard');
+  };
+
   const handleLogout = () => {
+    sessionStorage.removeItem('user');
+    sessionStorage.removeItem('token');
     setIsLoggedIn(false);
     setCurrentScreen('login');
   };
@@ -56,8 +117,16 @@ export default function App() {
     return <LoginScreen onLogin={handleLogin} />;
   }
 
+  const getUser = () => {
+      const u = sessionStorage.getItem('user');
+      return u ? JSON.parse(u) : {};
+  };
+
   return (
     <div className="min-h-screen bg-[#0d1117]">
+      {currentScreen === 'complete-registration' && (
+        <CompleteRegistration onComplete={handleRegistrationComplete} user={getUser()} />
+      )}
       {currentScreen === 'dashboard' && (
         <StudentDashboard onNavigate={navigate} onLogout={handleLogout} userRole={userRole} />
       )}
@@ -70,11 +139,9 @@ export default function App() {
       {currentScreen === 'aptitude-practice' && (
         <AptitudePractice onNavigate={navigate} onBack={() => navigate('dashboard')} />
       )}
-      {currentScreen === 'topic-wise-practice' && (
-        <TopicWisePractice onNavigate={navigate} onBack={() => navigate('dashboard')} />
-      )}
+
       {currentScreen === 'admin-exam-creation' && (
-        <AdminExamCreation onBack={() => navigate(userRole === 'admin' ? 'admin-dashboard' : 'dashboard')} />
+        <AdminExamCreation onBack={() => navigate((userRole === 'admin' || userRole === 'college_admin') ? 'admin-dashboard' : 'dashboard')} />
       )}
       {currentScreen === 'mock-test' && (
         <MockTest onNavigate={navigate} onBack={() => navigate('dashboard')} />
@@ -115,11 +182,27 @@ export default function App() {
       {currentScreen === 'job-recommendations' && (
         <JobRecommendationEngine onBack={() => navigate('dashboard')} />
       )}
+      {currentScreen === 'student-interview-list' && (
+        <StudentInterviewList onNavigate={navigate} onBack={() => navigate('dashboard')} />
+      )}
       {currentScreen === 'ai-mock-interview' && (
-        <AIMockInterview onBack={() => navigate('dashboard')} />
+        <AIMockInterview 
+            onBack={() => navigate('student-interview-list')} 
+            interviewId={selectedProblem?.interviewId}
+            interviewTitle={selectedProblem?.interviewTitle}
+        />
       )}
       {currentScreen === 'admin-dashboard' && (
         <AdminDashboard onNavigate={navigate} onLogout={handleLogout} />
+      )}
+
+      {currentScreen === 'company-dashboard' && (
+        <CompanyDashboard 
+          onLogout={handleLogout} 
+        />
+      )}
+      {currentScreen === 'profile' && (
+        <ProfileSection onBack={() => navigate('dashboard')} />
       )}
       {currentScreen === 'exam-portal' && (
         <ExamPortal onBack={() => navigate('dashboard')} />

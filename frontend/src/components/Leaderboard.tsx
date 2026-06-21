@@ -85,7 +85,10 @@ export function Leaderboard({ onBack }: LeaderboardProps) {
             </Button>
             <div className="flex items-center gap-2">
               <Trophy className="size-6 text-[#2EC866]" />
-              <h1 className="text-white">Leaderboard</h1>
+              <div>
+                <h1 className="text-white">College Leaderboard</h1>
+                <p className="text-gray-400 text-xs">Rankings within your college</p>
+              </div>
             </div>
           </div>
         </div>
@@ -158,10 +161,10 @@ export function Leaderboard({ onBack }: LeaderboardProps) {
         <Tabs defaultValue="overall" className="space-y-6">
           <TabsList className="bg-[#161b22] border border-[#30363d]">
             <TabsTrigger value="overall" className="data-[state=active]:bg-[#2EC866] data-[state=active]:text-black">
-              Overall Leaderboard
+              College-wide Rankings
             </TabsTrigger>
             <TabsTrigger value="department" className="data-[state=active]:bg-[#2EC866] data-[state=active]:text-black">
-              Department-wise
+              My Department
             </TabsTrigger>
           </TabsList>
 

@@ -12,6 +12,9 @@ export function AdminContentManager() {
   const [aptitudeCategories, setAptitudeCategories] = useState<any[]>([]);
   const [jobs, setJobs] = useState<any[]>([]);
   const [dailyQuizzes, setDailyQuizzes] = useState<any[]>([]);
+  const [companies, setCompanies] = useState<any[]>([]); // New state
+  const [selectedCategory, setSelectedCategory] = useState<any>(null); // For drill-down
+  const [categoryQuestions, setCategoryQuestions] = useState<any[]>([]); // Questions for selected cat
   const [isEditing, setIsEditing] = useState(false);
   const [editItem, setEditItem] = useState<any>(null);
   const [isGenerating, setIsGenerating] = useState(false);
@@ -27,17 +30,19 @@ export function AdminContentManager() {
     setAptitudeCategories(await dataManager.getAptitudeCategories());
     setJobs(await dataManager.getJobs());
     setDailyQuizzes(await dataManager.getDailyQuizzes());
+    setCompanies(await dataManager.getCompanies()); // Fetch companies
   };
 
   const handleGenerateCoding = async () => {
     setIsGenerating(true);
     try {
         const generated = await aiGenerator.generateCodingQuestion('Arrays', 'Medium');
-        // Map backend 'description' to frontend 'problemStatement'
+        if (!generated) throw new Error("No data returned from AI");
+        const description = (generated as any).description || (generated as any).problemStatement || '';
         const mapped = {
             ...generated,
-            problemStatement: (generated as any).description, 
-            description: (generated as any).description 
+            problemStatement: description, 
+            description: description 
         };
         setEditItem({ ...editItem, ...(mapped as any) });
     } catch (e: any) {
@@ -83,18 +88,27 @@ export function AdminContentManager() {
 
   const handleSaveCoding = async (problem: any) => {
     try {
+        const payload = {
+            ...problem,
+            topic: Array.isArray(problem.topics) ? problem.topics[0] : problem.topic,
+            // Ensure description is present (backend requires it)
+            description: problem.description || problem.problemStatement,
+            // Ensure other fields
+        };
+
         if (problem.id && !String(problem.id).startsWith('temp')) {
             // Update existing
-            await dataManager.updateCodingQuestion(problem.id, problem);
+            await dataManager.updateCodingQuestion(problem.id, payload);
         } else {
             // Create new
-            await dataManager.createCodingQuestion(problem);
+            await dataManager.createCodingQuestion(payload);
         }
         loadData(); // Reload from backend
         setIsEditing(false);
         setEditItem(null);
-    } catch (e) {
-        alert("Failed to save coding problem");
+    } catch (e: any) {
+        console.error("Save failed", e);
+        alert("Failed to save coding problem: " + (e.response?.data?.message || e.message));
     }
   };
 
@@ -124,23 +138,28 @@ export function AdminContentManager() {
     }
   };
 
-  const handleSaveAptitude = (category: any) => {
-      // Backend doesn't support Aptitude Category management yet
-      alert("Saving Aptitude Categories is not yet supported by the backend.");
-      // let newCategories;
-      // if (category.id) {
-      //     newCategories = aptitudeCategories.map(c => c.id === category.id ? category : c);
-      // } else {
-      //     newCategories = [...aptitudeCategories, { ...category, id: category.title.toLowerCase().replace(' ', '-'), topics: 5, questions: 20, color: 'text-blue-500', bgColor: 'bg-blue-500/10' }];
-      // }
-      // setAptitudeCategories(newCategories);
-      // dataManager.setAptitudeCategories(newCategories);
-      setIsEditing(false);
-      setEditItem(null);
+  const handleSaveAptitude = async (category: any) => {
+      try {
+          if (category._id || category.id) {
+             // Update logic could be added here if supported by backend
+             console.log("Update not implemented in backend controller yet, creating new one would fail with duplicate key");
+             alert("Updating categories is not fully supported defined yet. Only creating new ones.");
+          } else {
+             await dataManager.createAptitudeCategory(category);
+          }
+          loadData();
+          setIsEditing(false);
+          setEditItem(null);
+      } catch(e: any) {
+          alert("Failed to save category: " + (e.response?.data?.message || e.message));
+      }
   }
 
-  const handleDeleteAptitude = (id: string) => {
-      alert("Deleting Aptitude Categories is not yet supported by the backend.");
+  const handleDeleteAptitude = async (id: string) => {
+      if (confirm("Are you sure? This will delete the category.")) {
+        await dataManager.deleteAptitudeCategory(id);
+        loadData();
+      }
   }
 
   const handleSaveJob = async (job: any) => {
@@ -177,14 +196,14 @@ export function AdminContentManager() {
         </Button>
       </div>
       {codingProblems.map((p: any) => (
-        <Card key={p.id} className="bg-[#161b22] border-[#30363d] p-4 flex justify-between items-center">
+        <Card key={p._id || p.id} className="bg-[#161b22] border-[#30363d] p-4 flex justify-between items-center">
           <div>
             <h4 className="text-white font-medium">{p.title}</h4>
             <p className="text-sm text-gray-400">{p.difficulty} • {p.topics?.join(', ')}</p>
           </div>
           <div className="flex gap-2">
             <Button variant="ghost" size="sm" onClick={() => { setEditItem(p); setIsEditing(true); }}>Edit</Button>
-            <Button variant="ghost" size="sm" className="text-red-500 hover:text-red-400" onClick={() => handleDeleteCoding(p.id)}>
+            <Button variant="ghost" size="sm" className="text-red-500 hover:text-red-400" onClick={() => handleDeleteCoding(p._id || p.id)}>
               <Trash2 className="size-4" />
             </Button>
           </div>
@@ -202,14 +221,17 @@ export function AdminContentManager() {
         </Button>
       </div>
       {aptitudeCategories.map((c: any) => (
-        <Card key={c.id} className="bg-[#161b22] border-[#30363d] p-4 flex justify-between items-center">
+        <Card key={c._id || c.id} className="bg-[#161b22] border-[#30363d] p-4 flex justify-between items-center">
           <div>
             <h4 className="text-white font-medium">{c.title}</h4>
             <p className="text-sm text-gray-400">{c.description}</p>
           </div>
           <div className="flex gap-2">
+            <Button variant="outline" size="sm" className="border-[#2EC866] text-[#2EC866] hover:bg-[#2EC866]/10" onClick={() => handleSelectCategory(c)}>
+                Manage Questions
+            </Button>
             <Button variant="ghost" size="sm" onClick={() => { setEditItem(c); setIsEditing(true); }}>Edit</Button>
-            <Button variant="ghost" size="sm" className="text-red-500 hover:text-red-400" onClick={() => handleDeleteAptitude(c.id)}>
+            <Button variant="ghost" size="sm" className="text-red-500 hover:text-red-400" onClick={() => handleDeleteAptitude(c._id || c.id)}>
               <Trash2 className="size-4" />
             </Button>
           </div>
@@ -271,6 +293,82 @@ export function AdminContentManager() {
     </div>
   );
 
+  const handleSelectCategory = async (category: any) => {
+      setSelectedCategory(category);
+      // Fetch questions for this category
+      const questions = await dataManager.getAptitudeQuestions(category.title);
+      setCategoryQuestions(questions);
+  }
+
+  const handleDeleteAptitudeQuestion = async (id: string) => {
+      if (confirm("Delete this question?")) {
+          await dataManager.deleteAptitudeQuestion(id);
+          // Refresh
+          if (selectedCategory) {
+              const questions = await dataManager.getAptitudeQuestions(selectedCategory.title);
+              setCategoryQuestions(questions);
+          }
+      }
+  }
+
+  const handleSaveAptitudeQuestion = async (question: any) => {
+      try {
+          // Ensure category is set
+          const payload = { 
+              questionText: question.question,
+              options: question.options,
+              correctOptionIndex: Number(question.correctAnswer),
+              explanation: question.explanation,
+              difficulty: question.difficulty,
+              category: selectedCategory?.title 
+          };
+          
+          if (!payload.questionText || !payload.options || payload.correctOptionIndex === undefined) {
+              alert("Please fill all required fields");
+              return;
+          }
+
+          await dataManager.createAptitudeQuestion(payload);
+          // Refresh
+           if (selectedCategory) {
+              const questions = await dataManager.getAptitudeQuestions(selectedCategory.title);
+              setCategoryQuestions(questions);
+          }
+          setIsEditing(false);
+          setEditItem(null);
+      } catch (e: any) {
+          alert("Failed to save question: " + (e.response?.data?.message || e.message));
+      }
+  }
+
+  const renderAptitudeQuestionsList = () => (
+    <div className="space-y-4">
+        <div className="flex justify-between items-center">
+            <h3 className="text-white text-lg font-semibold">Questions for {selectedCategory?.title}</h3>
+            <Button onClick={() => { setEditItem({ category: selectedCategory?.title, options: ['', '', '', ''], correctAnswer: 0 }); setIsEditing(true); }} className="bg-[#2EC866] text-black hover:bg-[#26a356]">
+                <Plus className="size-4 mr-2" /> Add Question
+            </Button>
+        </div>
+        {categoryQuestions.length === 0 ? (
+            <div className="text-gray-500 text-center py-8">No questions in this category yet.</div>
+        ) : (
+            categoryQuestions.map((q: any) => (
+                <Card key={q._id || q.id} className="bg-[#161b22] border-[#30363d] p-4 flex justify-between items-center">
+                    <div>
+                        <h4 className="text-white font-medium mb-1">{q.questionText || q.question}</h4>
+                        <p className="text-sm text-gray-400">Difficulty: {q.difficulty}</p>
+                    </div>
+                    <div className="flex gap-2">
+                         <Button variant="ghost" size="sm" className="text-red-500 hover:text-red-400" onClick={() => handleDeleteAptitudeQuestion(q._id || q.id)}>
+                            <Trash2 className="size-4" />
+                        </Button>
+                    </div>
+                </Card>
+            ))
+        )}
+    </div>
+  );
+
   const renderEditor = () => {
     if (activeSection === 'coding') {
        return (
@@ -321,14 +419,14 @@ export function AdminContentManager() {
              />
            </div>
            
-           <div className="space-y-2">
-             <label className="text-sm text-gray-400">Problem Statement</label>
-             <textarea 
-               value={editItem.problemStatement || ''}
-               onChange={(e: React.ChangeEvent<HTMLTextAreaElement>) => setEditItem({...editItem, problemStatement: e.target.value})}
-               className="w-full bg-[#0d1117] border border-[#30363d] text-white rounded-md p-2 min-h-[100px]" 
-             />
-           </div>
+             <div className="space-y-2">
+               <label className="text-sm text-gray-400">Problem Statement</label>
+               <textarea 
+                 value={editItem.problemStatement || editItem.description || ''}
+                 onChange={(e: React.ChangeEvent<HTMLTextAreaElement>) => setEditItem({...editItem, problemStatement: e.target.value, description: e.target.value})}
+                 className="w-full bg-[#0d1117] border border-[#30363d] text-white rounded-md p-2 min-h-[100px]" 
+               />
+             </div>
 
            <div className="grid grid-cols-2 gap-4">
              <div className="space-y-2">
@@ -384,7 +482,94 @@ export function AdminContentManager() {
          </Card>
        );
     } else if (activeSection === 'aptitude') {
-        return (
+        if (selectedCategory) {
+            // Render Question Editor
+            return (
+                <Card className="bg-[#161b22] border-[#30363d] p-6 space-y-4">
+                    <div className="flex justify-between items-center">
+                        <h3 className="text-white text-lg font-semibold">New Question for {selectedCategory.title}</h3>
+                        <Button variant="outline" onClick={async () => {
+                             setIsGenerating(true);
+                             try {
+                                 const generated = await aiGenerator.generateAptitudeQuestion(selectedCategory.title, 'Medium');
+                                 const content = Array.isArray(generated) ? generated[0] : generated;
+                                 setEditItem({ ...editItem, ...content });
+                             } catch(e) { alert("AI Failed"); }
+                             setIsGenerating(false);
+                        }} disabled={isGenerating} className="border-[#2EC866] text-[#2EC866] hover:bg-[#2EC866]/10">
+                            {isGenerating ? 'Generating...' : '✨ Generate with AI'}
+                        </Button>
+                    </div>
+
+                    <div className="space-y-4">
+                        <div className="space-y-2">
+                             <label className="text-sm text-gray-400">Question Text</label>
+                             <textarea 
+                                value={editItem.question || ''}
+                                onChange={(e) => setEditItem({...editItem, question: e.target.value})}
+                                className="w-full bg-[#0d1117] border border-[#30363d] text-white rounded p-2 h-24"
+                             />
+                        </div>
+                        
+                         <div className="space-y-2">
+                            <label className="text-sm text-gray-400">Options</label>
+                            <div className="grid grid-cols-2 gap-2">
+                                {[0, 1, 2, 3].map((i) => (
+                                    <div key={i} className="flex gap-2 items-center">
+                                        <input 
+                                            type="radio"
+                                            name="correctAnswer"
+                                            checked={editItem.correctAnswer === i}
+                                            onChange={() => setEditItem({...editItem, correctAnswer: i})}
+                                            className="accent-[#2EC866]"
+                                        />
+                                        <Input 
+                                            value={editItem.options?.[i] || ''}
+                                            onChange={(e) => {
+                                                const newOptions = [...(editItem.options || ['', '', '', ''])];
+                                                newOptions[i] = e.target.value;
+                                                setEditItem({...editItem, options: newOptions});
+                                            }}
+                                            className="bg-[#0d1117] border-[#30363d] text-white"
+                                            placeholder={`Option ${i + 1}`}
+                                        />
+                                    </div>
+                                ))}
+                            </div>
+                        </div>
+
+                         <div className="space-y-2">
+                             <label className="text-sm text-gray-400">Explanation</label>
+                             <textarea 
+                                value={editItem.explanation || ''}
+                                onChange={(e) => setEditItem({...editItem, explanation: e.target.value})}
+                                className="w-full bg-[#0d1117] border border-[#30363d] text-white rounded p-2 h-20"
+                             />
+                        </div>
+
+                         <div className="space-y-2">
+                            <label className="text-sm text-gray-400">Difficulty</label>
+                            <select 
+                                className="w-full bg-[#0d1117] border border-[#30363d] text-white rounded p-2"
+                                value={editItem.difficulty || 'Medium'}
+                                onChange={(e) => setEditItem({...editItem, difficulty: e.target.value})}
+                            >
+                                <option>Easy</option>
+                                <option>Medium</option>
+                                <option>Hard</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div className="flex justify-end gap-2 mt-4">
+                        <Button variant="ghost" onClick={() => { setIsEditing(false); setEditItem(null); }}>Cancel</Button>
+                        <Button onClick={() => handleSaveAptitudeQuestion(editItem)} className="bg-[#2EC866] text-black">Save Question</Button>
+                    </div>
+                </Card>
+            );
+        } else {
+            // existing Category Editor
+            return (
           <Card className="bg-[#161b22] border-[#30363d] p-6 space-y-4">
              <div className="flex justify-between items-center">
                 <h3 className="text-white text-lg font-semibold">{editItem.id ? 'Edit Category' : 'New Category'}</h3>
@@ -408,13 +593,28 @@ export function AdminContentManager() {
                  className="bg-[#0d1117] border-[#30363d] text-white"
                />
              </div>
+             <div className="space-y-2">
+               <label className="text-sm text-gray-400">Icon</label>
+               <select 
+                   className="w-full bg-[#0d1117] border border-[#30363d] text-white rounded-md p-2"
+                   value={editItem.iconName || 'PieChart'}
+                   onChange={(e: React.ChangeEvent<HTMLSelectElement>) => setEditItem({...editItem, iconName: e.target.value})}
+               >
+                 <option value="PieChart">Chart</option>
+                 <option value="Brain">Brain</option>
+                 <option value="MessageSquare">Message</option>
+                 <option value="BookOpen">Book</option>
+                 <option value="Target">Target</option>
+               </select>
+             </div>
              <div className="flex justify-end gap-2 mt-4">
                <Button variant="ghost" onClick={() => { setIsEditing(false); setEditItem(null); }}>Cancel</Button>
                <Button onClick={() => handleSaveAptitude(editItem)} className="bg-[#2EC866] text-black">Save</Button>
              </div>
           </Card>
         );
-    } else if (activeSection === 'jobs') {
+    }
+  } else if (activeSection === 'jobs') {
         return (
          <Card className="bg-[#161b22] border-[#30363d] p-6 space-y-4">
            <div className="flex justify-between items-center">
@@ -432,12 +632,26 @@ export function AdminContentManager() {
              />
            </div>
            <div className="space-y-2">
-             <label className="text-sm text-gray-400">Company</label>
-             <Input 
-               value={editItem.company || ''} 
-               onChange={(e: React.ChangeEvent<HTMLInputElement>) => setEditItem({...editItem, company: e.target.value})}
-               className="bg-[#0d1117] border-[#30363d] text-white"
-             />
+              <label className="text-sm text-gray-400">Company</label>
+              <select
+                className="w-full bg-[#0d1117] border border-[#30363d] text-white rounded-md p-2"
+                value={editItem.companyId ? editItem.companyId : ''} 
+                onChange={(e) => {
+                    const selectedCompany = companies.find(c => c._id === e.target.value);
+                    if (selectedCompany) {
+                        setEditItem({
+                            ...editItem, 
+                            companyId: selectedCompany._id, 
+                            company: selectedCompany.name // Keep name for display 
+                        });
+                    }
+                }}
+              >
+                <option value="">Select Company</option>
+                {companies.map((c: any) => (
+                    <option key={c._id} value={c._id}>{c.name}</option>
+                ))}
+              </select>
            </div>
            <div className="space-y-2">
              <label className="text-sm text-gray-400">Location</label>
@@ -593,11 +807,21 @@ export function AdminContentManager() {
           Daily Quiz
         </Button>
       </div>
+      
+      {activeSection === 'aptitude' && selectedCategory && (
+          <div className="mb-4">
+              <Button variant="ghost" onClick={() => setSelectedCategory(null)} className="mb-2 text-gray-400 hover:text-white">
+                  ← Back to Categories
+              </Button>
+              <h3 className="text-xl font-bold text-[#2EC866] mb-4">{selectedCategory.title} Questions</h3>
+          </div>
+      )}
 
       {isEditing ? renderEditor() : (
         <>
           {activeSection === 'coding' && renderCodingList()}
-          {activeSection === 'aptitude' && renderAptitudeList()}
+          {activeSection === 'aptitude' && !selectedCategory && renderAptitudeList()}
+          {activeSection === 'aptitude' && selectedCategory && renderAptitudeQuestionsList()}
 
           {activeSection === 'jobs' && renderJobsList()}
           {activeSection === 'dailyQuiz' && renderDailyQuizList()}

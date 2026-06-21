@@ -10,7 +10,8 @@ interface JobRecommendationEngineProps {
   onBack: () => void;
 }
 
-import { dataManager } from '../lib/dataManager';
+import api from '../lib/api';
+// import { dataManager } from '../lib/dataManager';
 import { useEffect } from 'react';
 
 export function JobRecommendationEngine({ onBack }: JobRecommendationEngineProps) {
@@ -24,8 +25,33 @@ export function JobRecommendationEngine({ onBack }: JobRecommendationEngineProps
   }, []);
 
   const loadJobs = async () => {
-    const jobs = await dataManager.getJobs();
-    setRecommendedJobs(jobs);
+    try {
+        const res = await api.get('/jobs');
+        const jobs = res.data.map((job: any) => ({
+             id: job._id,
+             role: job.role,
+             company: job.company,
+             location: job.location,
+             type: job.type,
+             posted: new Date(job.posted).toLocaleDateString(),
+             skills: job.skills || [],
+             matchScore: job.matchScore || 85, // Mock if missing
+             logo: job.logo || 'C',
+             color: job.color || 'bg-blue-500'
+        }));
+        setRecommendedJobs(jobs);
+    } catch (e) {
+        console.error(e);
+    }
+  };
+
+  const handleApply = async (jobId: string) => {
+      try {
+          await api.post(`/jobs/${jobId}/apply`);
+          alert('Application Submitted Successfully!');
+      } catch (e: any) {
+          alert(e.response?.data?.message || 'Failed to apply');
+      }
   };
 
   return (
@@ -127,7 +153,7 @@ export function JobRecommendationEngine({ onBack }: JobRecommendationEngineProps
 
                   {/* Skills */}
                   <div className="flex flex-wrap gap-2 mt-4">
-                    {job.skills.map((skill) => (
+                    {job.skills.map((skill: string) => (
                       <Badge key={skill} variant="secondary" className="bg-[#0d1117] text-gray-300 hover:bg-[#202630]">
                         {skill}
                       </Badge>
@@ -137,7 +163,7 @@ export function JobRecommendationEngine({ onBack }: JobRecommendationEngineProps
 
                 {/* Action */}
                 <div className="flex flex-col justify-center gap-2 md:border-l border-[#30363d] md:pl-6">
-                  <Button className="bg-[#2EC866] hover:bg-[#26a356] text-black w-full md:w-auto">
+                  <Button onClick={() => handleApply(job.id)} className="bg-[#2EC866] hover:bg-[#26a356] text-black w-full md:w-auto">
                     Apply Now
                   </Button>
                   <Button variant="ghost" className="text-gray-400 hover:text-white w-full md:w-auto">

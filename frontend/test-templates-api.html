@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test Templates API</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 50px auto;
+            padding: 20px;
+            background: #1a1a1a;
+            color: #fff;
+        }
+        .container {
+            background: #2a2a2a;
+            padding: 20px;
+            border-radius: 8px;
+        }
+        button {
+            background: #2EC866;
+            color: #000;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: bold;
+            margin: 10px 5px;
+        }
+        button:hover {
+            background: #26a356;
+        }
+        pre {
+            background: #1a1a1a;
+            padding: 15px;
+            border-radius: 5px;
+            overflow-x: auto;
+            border: 1px solid #444;
+        }
+        .success { color: #2EC866; }
+        .error { color: #ff4444; }
+        .info { color: #44aaff; }
+        input {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            background: #1a1a1a;
+            border: 1px solid #444;
+            color: #fff;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🧪 Test Templates API</h1>
+        <p>This page helps you test if the templates API is working correctly.</p>
+        
+        <div>
+            <label>API Base URL:</label>
+            <input type="text" id="apiUrl" value="http://localhost:5000/api" placeholder="http://localhost:5000/api">
+        </div>
+        
+        <div>
+            <label>Auth Token (from localStorage):</label>
+            <input type="text" id="authToken" placeholder="Will auto-fill from localStorage" readonly>
+        </div>
+        
+        <button onclick="getToken()">Get Token from localStorage</button>
+        <button onclick="testTemplates()">Test Templates API</button>
+        <button onclick="clearResults()">Clear Results</button>
+        
+        <div id="results" style="margin-top: 20px;"></div>
+    </div>
+
+    <script>
+        function getToken() {
+            try {
+                const user = localStorage.getItem('user');
+                const token = localStorage.getItem('token');
+                
+                let actualToken = token;
+                if (user && !token) {
+                    try {
+                        const parsedUser = JSON.parse(user);
+                        if (parsedUser.token) actualToken = parsedUser.token;
+                    } catch (e) {
+                        // ignore
+                    }
+                }
+                
+                document.getElementById('authToken').value = actualToken || 'No token found';
+                
+                if (actualToken) {
+                    showResult('✅ Token found!', 'success');
+                } else {
+                    showResult('❌ No token found. Please log in first.', 'error');
+                }
+            } catch (err) {
+                showResult('❌ Error getting token: ' + err.message, 'error');
+            }
+        }
+
+        function testTemplates() {
+            const apiUrl = document.getElementById('apiUrl').value;
+            const token = document.getElementById('authToken').value;
+            
+            if (!token || token === 'No token found') {
+                showResult('❌ Please get token first or enter manually', 'error');
+                return;
+            }
+            
+            showResult('🔄 Testing templates API...', 'info');
+            
+            fetch(`${apiUrl}/templates`, {
+                method: 'GET',
+                headers: {
+                    'Authorization': `Bearer ${token}`,
+                    'Content-Type': 'application/json'
+                }
+            })
+            .then(response => {
+                console.log('Response status:', response.status);
+                console.log('Response headers:', response.headers);
+                
+                if (!response.ok) {
+                    return response.json().then(data => {
+                        throw new Error(`HTTP ${response.status}: ${data.message || response.statusText}`);
+                    });
+                }
+                return response.json();
+            })
+            .then(data => {
+                console.log('Templates data:', data);
+                
+                if (Array.isArray(data)) {
+                    if (data.length > 0) {
+                        showResult(`✅ Success! Found ${data.length} template(s):`, 'success');
+                        showResult('<pre>' + JSON.stringify(data, null, 2) + '</pre>', 'info');
+                        
+                        // Show template names
+                        const names = data.map(t => `- ${t.name} (${t._id})`).join('<br>');
+                        showResult(`<strong>Templates:</strong><br>${names}`, 'info');
+                    } else {
+                        showResult('⚠️ API returned empty array. Templates should be auto-created.', 'error');
+                    }
+                } else {
+                    showResult('❌ Invalid response format. Expected array, got: ' + typeof data, 'error');
+                    showResult('<pre>' + JSON.stringify(data, null, 2) + '</pre>', 'error');
+                }
+            })
+            .catch(error => {
+                console.error('Error:', error);
+                showResult(`❌ Error: ${error.message}`, 'error');
+                
+                if (error.message.includes('401')) {
+                    showResult('💡 Authentication failed. Check your token or log in again.', 'error');
+                } else if (error.message.includes('403')) {
+                    showResult('💡 Permission denied. Make sure you are logged in as admin or college_admin.', 'error');
+                } else if (error.message.includes('404')) {
+                    showResult('💡 Endpoint not found. Check if backend server is running and route is registered.', 'error');
+                } else if (error.message.includes('Network') || error.message.includes('Failed to fetch')) {
+                    showResult('💡 Network error. Check if backend server is running on ' + apiUrl, 'error');
+                }
+            });
+        }
+
+        function showResult(message, type) {
+            const resultsDiv = document.getElementById('results');
+            const div = document.createElement('div');
+            div.className = type;
+            div.style.marginBottom = '10px';
+            div.innerHTML = message;
+            resultsDiv.appendChild(div);
+        }
+
+        function clearResults() {
+            document.getElementById('results').innerHTML = '';
+        }
+
+        // Auto-get token on load
+        window.onload = function() {
+            getToken();
+        };
+    </script>
+</body>
+</html>
+

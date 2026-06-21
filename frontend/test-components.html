@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Component Test</title>
+    <style>
+        body { font-family: Arial, sans-serif; padding: 20px; background: #0d1117; color: white; }
+        .test-section { margin: 20px 0; padding: 20px; border: 1px solid #30363d; border-radius: 8px; }
+        .button { background: #2EC866; color: black; padding: 8px 16px; border: none; border-radius: 4px; cursor: pointer; }
+        .button:disabled { opacity: 0.5; cursor: not-allowed; }
+    </style>
+</head>
+<body>
+    <h1>Email Template Selection Feature - Component Test</h1>
+    
+    <div class="test-section">
+        <h2>✅ CollegeStudentList Component</h2>
+        <p>Should have:</p>
+        <ul>
+            <li>Checkboxes for student selection</li>
+            <li>Send Email button (disabled when no students selected)</li>
+            <li>Individual email buttons for each student</li>
+        </ul>
+        <button class="button">Send Email (0)</button> (This should be in the actual component)
+    </div>
+    
+    <div class="test-section">
+        <h2>✅ CollegeBatchManagement Component</h2>
+        <p>Should have:</p>
+        <ul>
+            <li>Department-wide email buttons (Email All CSE, Email All ECE, etc.)</li>
+            <li>Batch-specific email buttons</li>
+            <li>Error handling for empty batches</li>
+        </ul>
+        <button class="button">Email All CSE</button> (This should be in the actual component)
+        <button class="button">Email</button> (This should be in batch cards)
+    </div>
+    
+    <div class="test-section">
+        <h2>✅ EmailComposer Modal</h2>
+        <p>Should have:</p>
+        <ul>
+            <li>Template selection cards</li>
+            <li>Subject and message fields</li>
+            <li>Send button with progress tracking</li>
+        </ul>
+    </div>
+    
+    <div class="test-section">
+        <h2>🔍 Troubleshooting Steps</h2>
+        <ol>
+            <li>Open browser developer tools (F12)</li>
+            <li>Navigate to Admin Dashboard → Students & Batches</li>
+            <li>Check for JavaScript errors in Console tab</li>
+            <li>Verify buttons are visible in Elements tab</li>
+            <li>Test button functionality</li>
+        </ol>
+    </div>
+    
+    <script>
+        console.log('Email Template Selection Feature Test Page Loaded');
+        console.log('Components should be visible in the Admin Dashboard under Students & Batches section');
+    </script>
+</body>
+</html>
