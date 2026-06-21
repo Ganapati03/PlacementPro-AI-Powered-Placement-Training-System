@@ -29,6 +29,11 @@ const mockTestSchema = new mongoose.Schema({
     type: Boolean,
     default: true,
   },
+  targetAudience: {
+    department: { type: String, default: 'all' },
+    year: { type: String, default: 'all' },
+    sections: [{ type: String }]
+  },
   createdAt: {
     type: Date,
     default: Date.now,

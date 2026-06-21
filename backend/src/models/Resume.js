@@ -17,12 +17,16 @@ const resumeSchema = new mongoose.Schema({
   },
   atsScore: Number,
   analysis: {
-     missingKeywords: [String],
+     contentScore: Number,
+     formatScore: Number,
+     keywordScore: Number,
+     strengths: [String],
      improvements: [String],
-     summarySuggestion: String,
-     projectSuggestions: String,
+     missingKeywords: [String],
+     summary: String,
   },
   rawText: String // Parsed text from PDF
 });
 
 export default mongoose.model('Resume', resumeSchema);
+

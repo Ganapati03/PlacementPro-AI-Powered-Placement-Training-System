@@ -58,7 +58,7 @@ import CodingQuestion from '../models/CodingQuestion.js';
 // @desc    Create a new mock test
 // @route   POST /api/mock-tests
 const createTest = asyncHandler(async (req, res) => {
-    let { title, type, duration, sections } = req.body;
+    let { title, type, duration, sections, targetAudience } = req.body;
 
     // Process sections to create questions if they are provided as objects
     if (sections && Array.isArray(sections)) {
@@ -97,7 +97,8 @@ const createTest = asyncHandler(async (req, res) => {
         title,
         type,
         duration,
-        sections, 
+        sections,
+        targetAudience, // Saved to DB
         createdBy: req.user.id
     });
 

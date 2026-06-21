@@ -332,3 +332,1445 @@
 [2025-12-09T10:19:43.914Z] Raw AI Response: {
   "question": "Which of the following statements about Java's garbage collection is true?",
   "opt...
+[2025-12-09T12:45:39.024Z] Login Attempt: admin@example.com | Password: adminpassword
+[2025-12-09T12:45:39.118Z] Match Result: true
+[2025-12-09T12:47:56.713Z] Login Attempt: admin@example.com | Password: adminpassword
+[2025-12-09T12:47:56.800Z] Match Result: true
+[2025-12-09T12:53:06.842Z] Login Attempt: student@example.com | Password: studentpassword
+[2025-12-09T12:53:06.932Z] Match Result: true
+[2025-12-09T12:56:55.553Z] Login Attempt: gana@gmail.com | Password: 123456
+[2025-12-09T12:56:55.644Z] Match Result: true
+[2025-12-09T13:27:34.591Z] Login Attempt: gana@gmail.com | Password: 123456
+[2025-12-09T13:27:34.701Z] Match Result: true
+[2025-12-09T13:27:37.797Z] Login Attempt: gana@gmail.com | Password: 123456
+[2025-12-09T13:27:37.884Z] Match Result: true
+[2025-12-09T13:42:56.608Z] Login Attempt: gana@gmail.com | Password: 123456
+[2025-12-09T13:42:56.700Z] Match Result: true
+[2025-12-09T13:47:09.482Z] Login Attempt: gana@gmail.com | Password: 123456
+[2025-12-09T13:47:09.578Z] Match Result: true
+[2025-12-09T14:01:58.606Z] Login Attempt: gana@gmail.com | Password: 123456
+[2025-12-09T14:01:58.723Z] Match Result: true
+[2025-12-09T14:02:02.750Z] Login Attempt: gana@gmail.com | Password: 123456
+[2025-12-09T14:02:02.838Z] Match Result: true
+[2025-12-09T14:26:25.790Z] Login Attempt: gana@gmail.com | Password: 123456
+[2025-12-09T14:26:25.904Z] Match Result: true
+[2025-12-09T14:26:27.379Z] Login Attempt: gana@gmail.com | Password: 123456
+[2025-12-09T14:26:27.465Z] Match Result: true
+[2025-12-09T14:26:29.776Z] Login Attempt: gana@gmail.com | Password: 123456
+[2025-12-09T14:26:29.865Z] Match Result: true
+[2025-12-09T14:33:04.330Z] Login Attempt: gana@gmail.com | Password: 123456
+[2025-12-09T14:33:04.417Z] Match Result: true
+[2025-12-09T14:47:25.482Z] Login Attempt: gana@gmail.com | Password: 123456
+[2025-12-09T14:47:25.574Z] Match Result: true
+[2025-12-09T16:23:11.319Z] getMe called for UserID: 6938480ad088a3c1b89ccc84
+[2025-12-09T16:24:55.619Z] getMe called for UserID: 6938480ad088a3c1b89ccc84
+[2025-12-09T16:25:26.991Z] getMe called for UserID: 6938480ad088a3c1b89ccc84
+[2025-12-09T16:50:05.886Z] getMe called for UserID: 6938480ad088a3c1b89ccc84
+[2025-12-10T03:40:20.746Z] Login Attempt: gana@gmail.com | Password: 123456
+[2025-12-10T03:40:20.897Z] Match Result: true
+[2025-12-10T03:40:32.984Z] Login Attempt: gana@gmail.com | Password: 123456
+[2025-12-10T03:40:33.124Z] Match Result: true
+[2025-12-10T05:27:09.241Z] getMe called for UserID: 6938480ad088a3c1b89ccc84
+[2025-12-10T06:41:57.571Z] Login Attempt: gana@gmail.com | Password: 123456
+[2025-12-10T06:41:57.718Z] Match Result: true
+[2025-12-10T06:42:01.935Z] Login Attempt: gana@gmail.com | Password: 123456
+[2025-12-10T06:42:02.053Z] Match Result: true
+[2025-12-10T07:09:47.328Z] Login Attempt: gana@gmail.com | Password: 123456
+[2025-12-10T07:09:47.443Z] Match Result: true
+[2025-12-10T07:09:51.226Z] Login Attempt: gana@gmail.com | Password: 123456
+[2025-12-10T07:09:51.329Z] Match Result: true
+[2025-12-10T07:20:44.898Z] getMe called for UserID: 69381b737a0bb136fd328d70
+[2025-12-10T07:37:42.872Z] Login Attempt: admin@example.com | Password: adminpassword
+[2025-12-10T07:37:42.988Z] Match Result: true
+[2025-12-10T07:38:51.690Z] AI Request: Mode=coding | Prompt=Arrays Medium...
+[2025-12-10T07:38:52.388Z] Gemini API Error: 403 - {"error":{"code":403,"message":"Your API key was reported as leaked. Please use another API key.","status":"PERMISSION_DENIED"}}
+[2025-12-10T07:39:11.731Z] AI Request: Mode=coding | Prompt=Arrays Medium...
+[2025-12-10T07:39:14.172Z] Gemini API Error: 403 - {"error":{"code":403,"message":"Your API key was reported as leaked. Please use another API key.","status":"PERMISSION_DENIED"}}
+[2025-12-10T07:39:24.414Z] AI Request: Mode=coding | Prompt=Arrays Medium...
+[2025-12-10T07:39:24.903Z] Gemini API Error: 403 - {"error":{"code":403,"message":"Your API key was reported as leaked. Please use another API key.","status":"PERMISSION_DENIED"}}
+[2025-12-10T07:39:29.399Z] AI Request: Mode=coding | Prompt=Arrays Medium...
+[2025-12-10T07:39:37.793Z] Gemini API Error: 403 - {"error":{"code":403,"message":"Your API key was reported as leaked. Please use another API key.","status":"PERMISSION_DENIED"}}
+[2025-12-10T07:39:44.341Z] AI Request: Mode=coding | Prompt=Arrays Medium...
+[2025-12-10T07:39:45.091Z] Gemini API Error: 403 - {"error":{"code":403,"message":"Your API key was reported as leaked. Please use another API key.","status":"PERMISSION_DENIED"}}
+[2025-12-10T07:40:51.281Z] AI Request: Mode=aptitude | Prompt=Generate a multiple choice question about General ...
+[2025-12-10T07:40:52.295Z] Gemini API Error: 403 - {"error":{"code":403,"message":"Your API key was reported as leaked. Please use another API key.","status":"PERMISSION_DENIED"}}
+[2025-12-10T07:40:55.194Z] AI Request: Mode=aptitude | Prompt=Generate a multiple choice question about General ...
+[2025-12-10T07:40:55.574Z] Gemini API Error: 403 - {"error":{"code":403,"message":"Your API key was reported as leaked. Please use another API key.","status":"PERMISSION_DENIED"}}
+[2025-12-10T07:41:01.818Z] AI Request: Mode=aptitude | Prompt=Time & Distance Medium...
+[2025-12-10T07:41:03.848Z] Gemini API Error: 403 - {"error":{"code":403,"message":"Your API key was reported as leaked. Please use another API key.","status":"PERMISSION_DENIED"}}
+[2025-12-10T07:41:12.124Z] AI Request: Mode=coding | Prompt=Arrays Medium...
+[2025-12-10T07:41:13.363Z] Gemini API Error: 403 - {"error":{"code":403,"message":"Your API key was reported as leaked. Please use another API key.","status":"PERMISSION_DENIED"}}
+[2025-12-10T07:44:06.522Z] AI Request: Mode=chat | Prompt=Explain Binary Search...
+[2025-12-10T07:44:16.411Z] Gemini API Error: 403 - {"error":{"code":403,"message":"Your API key was reported as leaked. Please use another API key.","status":"PERMISSION_DENIED"}}
+[2025-12-10T07:44:28.910Z] AI Request: Mode=mentorship | Prompt=Recommend study plan...
+[2025-12-10T07:44:42.253Z] Gemini API Error: 403 - {"error":{"code":403,"message":"Your API key was reported as leaked. Please use another API key.","status":"PERMISSION_DENIED"}}
+[2025-12-10T07:46:36.014Z] Login Attempt: admin@example.com | Password: adminpassword
+[2025-12-10T07:46:36.108Z] Match Result: true
+[2025-12-10T07:46:54.496Z] AI Request: Mode=coding | Prompt=Arrays Medium...
+[2025-12-10T07:46:55.242Z] Gemini API Error: 403 - {"error":{"code":403,"message":"Your API key was reported as leaked. Please use another API key.","status":"PERMISSION_DENIED"}}
+[2025-12-10T07:47:24.675Z] AI Request: Mode=coding | Prompt=Arrays Medium...
+[2025-12-10T07:47:25.422Z] Gemini API Error: 403 - {"error":{"code":403,"message":"Your API key was reported as leaked. Please use another API key.","status":"PERMISSION_DENIED"}}
+[2025-12-10T07:48:28.981Z] AI Request: Mode=coding | Prompt=Arrays Medium...
+[2025-12-10T07:48:29.970Z] Gemini API Error: 403 - {"error":{"code":403,"message":"Your API key was reported as leaked. Please use another API key.","status":"PERMISSION_DENIED"}}
+[2025-12-10T10:21:45.971Z] getMe called for UserID: 6938480ad088a3c1b89ccc84
+[2025-12-10T10:21:53.616Z] getMe called for UserID: 6938480ad088a3c1b89ccc84
+[2025-12-10T10:21:59.724Z] AI Request: Mode=chat | Prompt=Explain Binary Search...
+[2025-12-10T10:22:00.022Z] Gemini API Error: 403 - {"error":{"code":403,"message":"Your API key was reported as leaked. Please use another API key.","status":"PERMISSION_DENIED"}}
+[2025-12-10T15:19:42.603Z] Login Attempt: admin@example.com | Password: adminpassword
+[2025-12-10T15:19:42.736Z] Match Result: true
+[2025-12-10T15:19:46.974Z] Login Attempt: admin@example.com | Password: adminpassword
+[2025-12-10T15:19:47.092Z] Match Result: true
+[2025-12-10T15:19:48.131Z] Login Attempt: admin@example.com | Password: adminpassword
+[2025-12-10T15:19:48.248Z] Match Result: true
+[2025-12-10T15:19:49.735Z] Login Attempt: admin@example.com | Password: adminpassword
+[2025-12-10T15:19:49.857Z] Match Result: true
+[2025-12-10T15:19:50.646Z] Login Attempt: admin@example.com | Password: adminpassword
+[2025-12-10T15:19:50.770Z] Match Result: true
+[2025-12-10T15:19:51.236Z] Login Attempt: admin@example.com | Password: adminpassword
+[2025-12-10T15:19:51.348Z] Match Result: true
+[2025-12-10T15:20:02.933Z] Login Attempt: admin@example.com | Password: adminpassword
+[2025-12-10T15:20:03.055Z] Match Result: true
+[2025-12-10T15:20:10.438Z] AI Request: Mode=coding | Prompt=Arrays Medium...
+[2025-12-10T15:20:10.819Z] Gemini API Error: 403 - {"error":{"code":403,"message":"Your API key was reported as leaked. Please use another API key.","status":"PERMISSION_DENIED"}}
+[2025-12-10T15:20:18.199Z] AI Request: Mode=coding | Prompt=Arrays Medium...
+[2025-12-10T15:20:18.901Z] Gemini API Error: 403 - {"error":{"code":403,"message":"Your API key was reported as leaked. Please use another API key.","status":"PERMISSION_DENIED"}}
+[2025-12-10T15:22:51.739Z] Login Attempt: admin@example.com | Password: adminpassword
+[2025-12-10T15:22:51.861Z] Match Result: true
+[2025-12-10T15:23:00.744Z] AI Request: Mode=coding | Prompt=Arrays Medium...
+[2025-12-10T15:23:01.476Z] Gemini API Error: 403 - {"error":{"code":403,"message":"Your API key was reported as leaked. Please use another API key.","status":"PERMISSION_DENIED"}}
+[2025-12-10T15:30:39.211Z] Login Attempt: admin@example.com | Password: adminpassword
+[2025-12-10T15:30:39.353Z] Match Result: true
+[2025-12-10T15:30:51.848Z] AI Request: Mode=coding | Prompt=Arrays Medium...
+[2025-12-10T15:30:52.983Z] Gemini API Error: 404 - {"error":{"code":404,"message":"models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.","status":"NOT_FOUND"}}
+[2025-12-10T15:32:27.756Z] AI Request: Mode=coding | Prompt=Arrays Medium...
+[2025-12-10T15:32:28.641Z] Gemini API Error: 429 - {"error":{"code":429,"message":"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/usage?tab=rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash\nPlease retry in 33.525422807s.","status":"RESOURCE_EXHAUSTED","details":[{"@type":"type.googleapis.com/google.rpc.Help","links":[{"description":"Learn more about Gemini API quotas","url":"https://ai.google.dev/gemini-api/docs/rate-limits"}]},{"@type":"type.googleapis.com/google.rpc.QuotaFailure","violations":[{"quotaMetric":"generativelanguage.googleapis.com/generate_content_free_tier_requests","quotaId":"GenerateRequestsPerDayPerProjectPerModel-FreeTier","quotaDimensions":{"location":"global","model":"gemini-2.0-flash"}},{"quotaMetric":"generativelanguage.googleapis.com/generate_content_free_tier_requests","quotaId":"GenerateRequestsPerMinutePerProjectPerModel-FreeTier","quotaDimensions":{"location":"global","model":"gemini-2.0-flash"}},{"quotaMetric":"generativelanguage.googleapis.com/generate_content_free_tier_input_token_count","quotaId":"GenerateContentInputTokensPerModelPerMinute-FreeTier","quotaDimensions":{"location":"global","model":"gemini-2.0-flash"}}]},{"@type":"type.googleapis.com/google.rpc.RetryInfo","retryDelay":"33s"}]}}
+[2025-12-10T15:32:39.226Z] Login Attempt: admin@example.com | Password: adminpassword
+[2025-12-10T15:32:39.364Z] Match Result: true
+[2025-12-10T15:32:47.635Z] AI Request: Mode=coding | Prompt=Arrays Medium...
+[2025-12-10T15:32:48.095Z] Gemini API Error: 429 - {"error":{"code":429,"message":"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/usage?tab=rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash\nPlease retry in 14.036043389s.","status":"RESOURCE_EXHAUSTED","details":[{"@type":"type.googleapis.com/google.rpc.Help","links":[{"description":"Learn more about Gemini API quotas","url":"https://ai.google.dev/gemini-api/docs/rate-limits"}]},{"@type":"type.googleapis.com/google.rpc.QuotaFailure","violations":[{"quotaMetric":"generativelanguage.googleapis.com/generate_content_free_tier_requests","quotaId":"GenerateRequestsPerDayPerProjectPerModel-FreeTier","quotaDimensions":{"location":"global","model":"gemini-2.0-flash"}},{"quotaMetric":"generativelanguage.googleapis.com/generate_content_free_tier_requests","quotaId":"GenerateRequestsPerMinutePerProjectPerModel-FreeTier","quotaDimensions":{"location":"global","model":"gemini-2.0-flash"}},{"quotaMetric":"generativelanguage.googleapis.com/generate_content_free_tier_input_token_count","quotaId":"GenerateContentInputTokensPerModelPerMinute-FreeTier","quotaDimensions":{"model":"gemini-2.0-flash","location":"global"}}]},{"@type":"type.googleapis.com/google.rpc.RetryInfo","retryDelay":"14s"}]}}
+[2025-12-10T15:33:53.384Z] Login Attempt: admin@example.com | Password: adminpassword
+[2025-12-10T15:33:53.524Z] Match Result: true
+[2025-12-10T15:34:01.148Z] Login Attempt: admin@example.com | Password: adminpassword
+[2025-12-10T15:34:01.278Z] Match Result: true
+[2025-12-10T15:34:14.215Z] AI Request: Mode=job | Prompt=Generate a job description for Software Engineer a...
+[2025-12-10T15:34:19.544Z] Raw AI Response: {
+  "role": "Software Engineer",
+  "company": "Tech Corp",
+  "location": "Seattle, WA",
+  "type": "F...
+[2025-12-10T15:34:23.721Z] AI Request: Mode=coding | Prompt=Arrays Medium...
+[2025-12-10T15:34:45.953Z] Raw AI Response: {
+  "title": "Count Subarrays with Bounded Maximum",
+  "description": "Given an array A of positive ...
+[2025-12-10T15:34:51.319Z] AI Request: Mode=aptitude | Prompt=Time & Distance Medium...
+[2025-12-10T15:35:03.323Z] Raw AI Response: {
+  "question": "A train travels a certain distance at a uniform speed. If the train were 10 km/hr f...
+[2025-12-10T15:35:15.659Z] AI Request: Mode=aptitude | Prompt=Generate a multiple choice question about java wit...
+[2025-12-10T15:35:23.664Z] Raw AI Response: {
+  "question": "Regarding `abstract` classes and `interfaces` in Java, which statement is true?",
+ ...
+[2025-12-10T15:35:42.245Z] AI Request: Mode=coding | Prompt=Arrays Medium...
+[2025-12-10T15:35:54.071Z] Raw AI Response: {
+  "title": "Product of Array Except Self",
+  "description": "Given an integer array nums, return a...
+[2025-12-10T15:37:44.896Z] AI Request: Mode=chat | Prompt=Explain Binary Search...
+[2025-12-10T15:37:51.982Z] Raw AI Response: That's a fantastic question to start with! Binary Search is a fundamental algorithm, and understandi...
+[2025-12-10T15:37:55.799Z] AI Request: Mode=mentorship | Prompt=Recommend study plan...
+[2025-12-10T15:37:56.121Z] Gemini API Error: 400 - {"error":{"code":400,"message":"API key expired. Please renew the API key.","status":"INVALID_ARGUMENT","details":[{"@type":"type.googleapis.com/google.rpc.ErrorInfo","reason":"API_KEY_INVALID","domain":"googleapis.com","metadata":{"service":"generativelanguage.googleapis.com"}},{"@type":"type.googleapis.com/google.rpc.LocalizedMessage","locale":"en-US","message":"API key expired. Please renew the API key."}]}}
+[2025-12-10T15:37:58.003Z] AI Request: Mode=performance_analysis | Prompt=Analyze my performance...
+[2025-12-10T15:38:13.016Z] Raw AI Response: It's great to see you're looking to start your coding journey! Based on your current profile, you're...
+[2025-12-10T15:38:37.477Z] AI Request: Mode=performance_analysis | Prompt=Show weak topics...
+[2025-12-10T15:38:51.783Z] Raw AI Response: It looks like you're at the very beginning of your coding journey, and that's an incredibly exciting...
+[2025-12-10T15:52:36.084Z] Login Attempt: admin@example.com | Password: adminpassword
+[2025-12-10T15:52:36.285Z] Match Result: true
+[2025-12-10T15:52:41.858Z] Login Attempt: admin@example.com | Password: adminpassword
+[2025-12-10T15:52:42.016Z] Match Result: true
+[2025-12-10T15:52:48.365Z] Login Attempt: admin@example.com | Password: adminpassword
+[2025-12-10T15:52:48.529Z] Match Result: true
+[2025-12-10T15:53:09.529Z] AI Request: Mode=coding | Prompt=Arrays Medium...
+[2025-12-10T15:53:30.148Z] Gemini API Error: 503 - {"error":{"code":503,"message":"The model is overloaded. Please try again later.","status":"UNAVAILABLE"}}
+[2025-12-10T15:53:41.144Z] AI Request: Mode=aptitude | Prompt=Generate a multiple choice question about java wit...
+[2025-12-10T15:53:42.439Z] Gemini API Error: 503 - {"error":{"code":503,"message":"The model is overloaded. Please try again later.","status":"UNAVAILABLE"}}
+[2025-12-10T15:53:59.577Z] AI Request: Mode=aptitude | Prompt=Generate a multiple choice question about java wit...
+[2025-12-10T15:54:02.694Z] Gemini API Error: 503 - {"error":{"code":503,"message":"The model is overloaded. Please try again later.","status":"UNAVAILABLE"}}
+[2025-12-10T15:55:31.083Z] AI Request: Mode=coding | Prompt=Arrays Medium...
+[2025-12-10T16:16:57.514Z] Login Attempt: admin@example.com | Password: adminpassword
+[2025-12-10T16:16:57.644Z] Match Result: true
+[2025-12-10T16:17:06.377Z] AI Request: Mode=coding | Prompt=Arrays Medium...
+[2025-12-10T16:17:09.491Z] Gemini API Error: 503 - {"error":{"code":503,"message":"The model is overloaded. Please try again later.","status":"UNAVAILABLE"}}
+[2025-12-10T16:17:38.465Z] AI Request: Mode=aptitude | Prompt=Generate a multiple choice question about java wit...
+[2025-12-10T16:17:41.008Z] Gemini API Error: 503 - {"error":{"code":503,"message":"The model is overloaded. Please try again later.","status":"UNAVAILABLE"}}
+[2025-12-10T16:23:08.965Z] Login Attempt: admin@example.com | Password: adminpassword
+[2025-12-10T16:23:09.072Z] Match Result: true
+[2025-12-10T16:23:16.844Z] AI Request: Mode=coding | Prompt=Arrays Medium...
+[2025-12-10T16:23:17.700Z] Gemini API Error: 429 - {"error":{"code":429,"message":"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/usage?tab=rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\nPlease retry in 44.527716872s.","status":"RESOURCE_EXHAUSTED","details":[{"@type":"type.googleapis.com/google.rpc.Help","links":[{"description":"Learn more about Gemini API quotas","url":"https://ai.google.dev/gemini-api/docs/rate-limits"}]},{"@type":"type.googleapis.com/google.rpc.QuotaFailure","violations":[{"quotaMetric":"generativelanguage.googleapis.com/generate_content_free_tier_input_token_count","quotaId":"GenerateContentInputTokensPerModelPerMinute-FreeTier","quotaDimensions":{"location":"global","model":"gemini-2.0-flash"}},{"quotaMetric":"generativelanguage.googleapis.com/generate_content_free_tier_requests","quotaId":"GenerateRequestsPerMinutePerProjectPerModel-FreeTier","quotaDimensions":{"model":"gemini-2.0-flash","location":"global"}},{"quotaMetric":"generativelanguage.googleapis.com/generate_content_free_tier_requests","quotaId":"GenerateRequestsPerDayPerProjectPerModel-FreeTier","quotaDimensions":{"location":"global","model":"gemini-2.0-flash"}}]},{"@type":"type.googleapis.com/google.rpc.RetryInfo","retryDelay":"44s"}]}}
+[2025-12-10T16:25:15.095Z] AI Request: Mode=coding | Prompt=Arrays Medium...
+[2025-12-10T16:25:15.848Z] Gemini API Error: 429 - {"error":{"code":429,"message":"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/usage?tab=rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash-lite\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash-lite\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash-lite\nPlease retry in 46.387559858s.","status":"RESOURCE_EXHAUSTED","details":[{"@type":"type.googleapis.com/google.rpc.Help","links":[{"description":"Learn more about Gemini API quotas","url":"https://ai.google.dev/gemini-api/docs/rate-limits"}]},{"@type":"type.googleapis.com/google.rpc.QuotaFailure","violations":[{"quotaMetric":"generativelanguage.googleapis.com/generate_content_free_tier_requests","quotaId":"GenerateRequestsPerDayPerProjectPerModel-FreeTier","quotaDimensions":{"location":"global","model":"gemini-2.0-flash-lite"}},{"quotaMetric":"generativelanguage.googleapis.com/generate_content_free_tier_requests","quotaId":"GenerateRequestsPerMinutePerProjectPerModel-FreeTier","quotaDimensions":{"location":"global","model":"gemini-2.0-flash-lite"}},{"quotaMetric":"generativelanguage.googleapis.com/generate_content_free_tier_input_token_count","quotaId":"GenerateContentInputTokensPerModelPerMinute-FreeTier","quotaDimensions":{"location":"global","model":"gemini-2.0-flash-lite"}}]},{"@type":"type.googleapis.com/google.rpc.RetryInfo","retryDelay":"46s"}]}}
+[2025-12-10T16:25:22.240Z] Login Attempt: admin@example.com | Password: adminpassword
+[2025-12-10T16:25:22.342Z] Match Result: true
+[2025-12-10T16:25:29.008Z] AI Request: Mode=coding | Prompt=Arrays Medium...
+[2025-12-10T16:25:29.818Z] Gemini API Error: 429 - {"error":{"code":429,"message":"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/usage?tab=rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash-lite\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash-lite\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash-lite\nPlease retry in 32.525516545s.","status":"RESOURCE_EXHAUSTED","details":[{"@type":"type.googleapis.com/google.rpc.Help","links":[{"description":"Learn more about Gemini API quotas","url":"https://ai.google.dev/gemini-api/docs/rate-limits"}]},{"@type":"type.googleapis.com/google.rpc.QuotaFailure","violations":[{"quotaMetric":"generativelanguage.googleapis.com/generate_content_free_tier_requests","quotaId":"GenerateRequestsPerDayPerProjectPerModel-FreeTier","quotaDimensions":{"location":"global","model":"gemini-2.0-flash-lite"}},{"quotaMetric":"generativelanguage.googleapis.com/generate_content_free_tier_requests","quotaId":"GenerateRequestsPerMinutePerProjectPerModel-FreeTier","quotaDimensions":{"model":"gemini-2.0-flash-lite","location":"global"}},{"quotaMetric":"generativelanguage.googleapis.com/generate_content_free_tier_input_token_count","quotaId":"GenerateContentInputTokensPerModelPerMinute-FreeTier","quotaDimensions":{"location":"global","model":"gemini-2.0-flash-lite"}}]},{"@type":"type.googleapis.com/google.rpc.RetryInfo","retryDelay":"32s"}]}}
+[2025-12-10T16:25:38.542Z] AI Request: Mode=aptitude | Prompt=Generate a multiple choice question about java wit...
+[2025-12-10T16:25:39.211Z] Gemini API Error: 429 - {"error":{"code":429,"message":"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/usage?tab=rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash-lite\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash-lite\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash-lite\nPlease retry in 23.018354727s.","status":"RESOURCE_EXHAUSTED","details":[{"@type":"type.googleapis.com/google.rpc.Help","links":[{"description":"Learn more about Gemini API quotas","url":"https://ai.google.dev/gemini-api/docs/rate-limits"}]},{"@type":"type.googleapis.com/google.rpc.QuotaFailure","violations":[{"quotaMetric":"generativelanguage.googleapis.com/generate_content_free_tier_requests","quotaId":"GenerateRequestsPerDayPerProjectPerModel-FreeTier","quotaDimensions":{"location":"global","model":"gemini-2.0-flash-lite"}},{"quotaMetric":"generativelanguage.googleapis.com/generate_content_free_tier_requests","quotaId":"GenerateRequestsPerMinutePerProjectPerModel-FreeTier","quotaDimensions":{"location":"global","model":"gemini-2.0-flash-lite"}},{"quotaMetric":"generativelanguage.googleapis.com/generate_content_free_tier_input_token_count","quotaId":"GenerateContentInputTokensPerModelPerMinute-FreeTier","quotaDimensions":{"location":"global","model":"gemini-2.0-flash-lite"}}]},{"@type":"type.googleapis.com/google.rpc.RetryInfo","retryDelay":"23s"}]}}
+[2025-12-10T16:25:42.047Z] AI Request: Mode=aptitude | Prompt=Generate a multiple choice question about java wit...
+[2025-12-10T16:25:42.255Z] Gemini API Error: 429 - {"error":{"code":429,"message":"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/usage?tab=rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash-lite\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash-lite\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash-lite\nPlease retry in 19.980019256s.","status":"RESOURCE_EXHAUSTED","details":[{"@type":"type.googleapis.com/google.rpc.Help","links":[{"description":"Learn more about Gemini API quotas","url":"https://ai.google.dev/gemini-api/docs/rate-limits"}]},{"@type":"type.googleapis.com/google.rpc.QuotaFailure","violations":[{"quotaMetric":"generativelanguage.googleapis.com/generate_content_free_tier_requests","quotaId":"GenerateRequestsPerDayPerProjectPerModel-FreeTier","quotaDimensions":{"location":"global","model":"gemini-2.0-flash-lite"}},{"quotaMetric":"generativelanguage.googleapis.com/generate_content_free_tier_requests","quotaId":"GenerateRequestsPerMinutePerProjectPerModel-FreeTier","quotaDimensions":{"model":"gemini-2.0-flash-lite","location":"global"}},{"quotaMetric":"generativelanguage.googleapis.com/generate_content_free_tier_input_token_count","quotaId":"GenerateContentInputTokensPerModelPerMinute-FreeTier","quotaDimensions":{"location":"global","model":"gemini-2.0-flash-lite"}}]},{"@type":"type.googleapis.com/google.rpc.RetryInfo","retryDelay":"19s"}]}}
+[2025-12-10T16:25:43.107Z] AI Request: Mode=aptitude | Prompt=Generate a multiple choice question about java wit...
+[2025-12-10T16:25:43.306Z] Gemini API Error: 429 - {"error":{"code":429,"message":"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/usage?tab=rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash-lite\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash-lite\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash-lite\nPlease retry in 18.923152859s.","status":"RESOURCE_EXHAUSTED","details":[{"@type":"type.googleapis.com/google.rpc.Help","links":[{"description":"Learn more about Gemini API quotas","url":"https://ai.google.dev/gemini-api/docs/rate-limits"}]},{"@type":"type.googleapis.com/google.rpc.QuotaFailure","violations":[{"quotaMetric":"generativelanguage.googleapis.com/generate_content_free_tier_requests","quotaId":"GenerateRequestsPerDayPerProjectPerModel-FreeTier","quotaDimensions":{"model":"gemini-2.0-flash-lite","location":"global"}},{"quotaMetric":"generativelanguage.googleapis.com/generate_content_free_tier_requests","quotaId":"GenerateRequestsPerMinutePerProjectPerModel-FreeTier","quotaDimensions":{"location":"global","model":"gemini-2.0-flash-lite"}},{"quotaMetric":"generativelanguage.googleapis.com/generate_content_free_tier_input_token_count","quotaId":"GenerateContentInputTokensPerModelPerMinute-FreeTier","quotaDimensions":{"model":"gemini-2.0-flash-lite","location":"global"}}]},{"@type":"type.googleapis.com/google.rpc.RetryInfo","retryDelay":"18s"}]}}
+[2025-12-10T16:29:33.016Z] AI Request: Mode=aptitude | Prompt=Generate a multiple choice question about java wit...
+[2025-12-10T16:29:33.989Z] Gemini API Error: 429 - {"error":{"code":429,"message":"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/usage?tab=rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash-lite\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash-lite\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash-lite\nPlease retry in 28.289183267s.","status":"RESOURCE_EXHAUSTED","details":[{"@type":"type.googleapis.com/google.rpc.Help","links":[{"description":"Learn more about Gemini API quotas","url":"https://ai.google.dev/gemini-api/docs/rate-limits"}]},{"@type":"type.googleapis.com/google.rpc.QuotaFailure","violations":[{"quotaMetric":"generativelanguage.googleapis.com/generate_content_free_tier_input_token_count","quotaId":"GenerateContentInputTokensPerModelPerMinute-FreeTier","quotaDimensions":{"location":"global","model":"gemini-2.0-flash-lite"}},{"quotaMetric":"generativelanguage.googleapis.com/generate_content_free_tier_requests","quotaId":"GenerateRequestsPerMinutePerProjectPerModel-FreeTier","quotaDimensions":{"location":"global","model":"gemini-2.0-flash-lite"}},{"quotaMetric":"generativelanguage.googleapis.com/generate_content_free_tier_requests","quotaId":"GenerateRequestsPerDayPerProjectPerModel-FreeTier","quotaDimensions":{"location":"global","model":"gemini-2.0-flash-lite"}}]},{"@type":"type.googleapis.com/google.rpc.RetryInfo","retryDelay":"28s"}]}}
+[2025-12-10T16:29:39.688Z] AI Request: Mode=aptitude | Prompt=Generate a multiple choice question about java wit...
+[2025-12-10T16:29:40.081Z] Gemini API Error: 429 - {"error":{"code":429,"message":"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/usage?tab=rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash-lite\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash-lite\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash-lite\nPlease retry in 22.128660851s.","status":"RESOURCE_EXHAUSTED","details":[{"@type":"type.googleapis.com/google.rpc.Help","links":[{"description":"Learn more about Gemini API quotas","url":"https://ai.google.dev/gemini-api/docs/rate-limits"}]},{"@type":"type.googleapis.com/google.rpc.QuotaFailure","violations":[{"quotaMetric":"generativelanguage.googleapis.com/generate_content_free_tier_input_token_count","quotaId":"GenerateContentInputTokensPerModelPerMinute-FreeTier","quotaDimensions":{"location":"global","model":"gemini-2.0-flash-lite"}},{"quotaMetric":"generativelanguage.googleapis.com/generate_content_free_tier_requests","quotaId":"GenerateRequestsPerMinutePerProjectPerModel-FreeTier","quotaDimensions":{"location":"global","model":"gemini-2.0-flash-lite"}},{"quotaMetric":"generativelanguage.googleapis.com/generate_content_free_tier_requests","quotaId":"GenerateRequestsPerDayPerProjectPerModel-FreeTier","quotaDimensions":{"location":"global","model":"gemini-2.0-flash-lite"}}]},{"@type":"type.googleapis.com/google.rpc.RetryInfo","retryDelay":"22s"}]}}
+[2025-12-10T16:29:44.950Z] AI Request: Mode=coding | Prompt=Arrays Medium...
+[2025-12-10T16:29:45.080Z] Gemini API Error: 429 - {"error":{"code":429,"message":"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/usage?tab=rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash-lite\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash-lite\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash-lite\nPlease retry in 17.124970724s.","status":"RESOURCE_EXHAUSTED","details":[{"@type":"type.googleapis.com/google.rpc.Help","links":[{"description":"Learn more about Gemini API quotas","url":"https://ai.google.dev/gemini-api/docs/rate-limits"}]},{"@type":"type.googleapis.com/google.rpc.QuotaFailure","violations":[{"quotaMetric":"generativelanguage.googleapis.com/generate_content_free_tier_input_token_count","quotaId":"GenerateContentInputTokensPerModelPerMinute-FreeTier","quotaDimensions":{"location":"global","model":"gemini-2.0-flash-lite"}},{"quotaMetric":"generativelanguage.googleapis.com/generate_content_free_tier_requests","quotaId":"GenerateRequestsPerMinutePerProjectPerModel-FreeTier","quotaDimensions":{"model":"gemini-2.0-flash-lite","location":"global"}},{"quotaMetric":"generativelanguage.googleapis.com/generate_content_free_tier_requests","quotaId":"GenerateRequestsPerDayPerProjectPerModel-FreeTier","quotaDimensions":{"location":"global","model":"gemini-2.0-flash-lite"}}]},{"@type":"type.googleapis.com/google.rpc.RetryInfo","retryDelay":"17s"}]}}
+[2025-12-11T03:45:15.331Z] Login Attempt: admin@example.com | Password: adminpassword
+[2025-12-11T03:45:15.494Z] Match Result: true
+[2025-12-11T03:45:30.332Z] AI Request: Mode=coding | Prompt=Arrays Medium...
+[2025-12-11T03:45:30.986Z] Gemini API Error: 429 - {"error":{"code":429,"message":"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/usage?tab=rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash-lite\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash-lite\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash-lite\nPlease retry in 29.071134085s.","status":"RESOURCE_EXHAUSTED","details":[{"@type":"type.googleapis.com/google.rpc.Help","links":[{"description":"Learn more about Gemini API quotas","url":"https://ai.google.dev/gemini-api/docs/rate-limits"}]},{"@type":"type.googleapis.com/google.rpc.QuotaFailure","violations":[{"quotaMetric":"generativelanguage.googleapis.com/generate_content_free_tier_requests","quotaId":"GenerateRequestsPerDayPerProjectPerModel-FreeTier","quotaDimensions":{"location":"global","model":"gemini-2.0-flash-lite"}},{"quotaMetric":"generativelanguage.googleapis.com/generate_content_free_tier_requests","quotaId":"GenerateRequestsPerMinutePerProjectPerModel-FreeTier","quotaDimensions":{"location":"global","model":"gemini-2.0-flash-lite"}},{"quotaMetric":"generativelanguage.googleapis.com/generate_content_free_tier_input_token_count","quotaId":"GenerateContentInputTokensPerModelPerMinute-FreeTier","quotaDimensions":{"location":"global","model":"gemini-2.0-flash-lite"}}]},{"@type":"type.googleapis.com/google.rpc.RetryInfo","retryDelay":"29s"}]}}
+[2025-12-11T04:23:23.942Z] Login Attempt: admin@example.com | Password: adminpassword
+[2025-12-11T04:23:24.100Z] Match Result: true
+[2025-12-11T04:23:35.373Z] AI Request: Mode=coding | Prompt=Arrays Medium...
+[2025-12-11T04:23:35.864Z] Gemini API Error: 429 - {"error":{"code":429,"message":"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/usage?tab=rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash-lite\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash-lite\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash-lite\nPlease retry in 24.28432438s.","status":"RESOURCE_EXHAUSTED","details":[{"@type":"type.googleapis.com/google.rpc.Help","links":[{"description":"Learn more about Gemini API quotas","url":"https://ai.google.dev/gemini-api/docs/rate-limits"}]},{"@type":"type.googleapis.com/google.rpc.QuotaFailure","violations":[{"quotaMetric":"generativelanguage.googleapis.com/generate_content_free_tier_requests","quotaId":"GenerateRequestsPerDayPerProjectPerModel-FreeTier","quotaDimensions":{"location":"global","model":"gemini-2.0-flash-lite"}},{"quotaMetric":"generativelanguage.googleapis.com/generate_content_free_tier_requests","quotaId":"GenerateRequestsPerMinutePerProjectPerModel-FreeTier","quotaDimensions":{"model":"gemini-2.0-flash-lite","location":"global"}},{"quotaMetric":"generativelanguage.googleapis.com/generate_content_free_tier_input_token_count","quotaId":"GenerateContentInputTokensPerModelPerMinute-FreeTier","quotaDimensions":{"location":"global","model":"gemini-2.0-flash-lite"}}]},{"@type":"type.googleapis.com/google.rpc.RetryInfo","retryDelay":"24s"}]}}
+[2025-12-11T04:23:51.051Z] AI Request: Mode=aptitude | Prompt=Generate a multiple choice question about java wit...
+[2025-12-11T04:23:51.349Z] Gemini API Error: 429 - {"error":{"code":429,"message":"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/usage?tab=rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash-lite\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash-lite\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash-lite\nPlease retry in 8.794292508s.","status":"RESOURCE_EXHAUSTED","details":[{"@type":"type.googleapis.com/google.rpc.Help","links":[{"description":"Learn more about Gemini API quotas","url":"https://ai.google.dev/gemini-api/docs/rate-limits"}]},{"@type":"type.googleapis.com/google.rpc.QuotaFailure","violations":[{"quotaMetric":"generativelanguage.googleapis.com/generate_content_free_tier_input_token_count","quotaId":"GenerateContentInputTokensPerModelPerMinute-FreeTier","quotaDimensions":{"location":"global","model":"gemini-2.0-flash-lite"}},{"quotaMetric":"generativelanguage.googleapis.com/generate_content_free_tier_requests","quotaId":"GenerateRequestsPerMinutePerProjectPerModel-FreeTier","quotaDimensions":{"location":"global","model":"gemini-2.0-flash-lite"}},{"quotaMetric":"generativelanguage.googleapis.com/generate_content_free_tier_requests","quotaId":"GenerateRequestsPerDayPerProjectPerModel-FreeTier","quotaDimensions":{"model":"gemini-2.0-flash-lite","location":"global"}}]},{"@type":"type.googleapis.com/google.rpc.RetryInfo","retryDelay":"8s"}]}}
+[2025-12-11T04:23:53.707Z] AI Request: Mode=aptitude | Prompt=Generate a multiple choice question about java wit...
+[2025-12-11T04:23:53.868Z] Gemini API Error: 429 - {"error":{"code":429,"message":"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/usage?tab=rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash-lite\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash-lite\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash-lite\nPlease retry in 6.277026394s.","status":"RESOURCE_EXHAUSTED","details":[{"@type":"type.googleapis.com/google.rpc.Help","links":[{"description":"Learn more about Gemini API quotas","url":"https://ai.google.dev/gemini-api/docs/rate-limits"}]},{"@type":"type.googleapis.com/google.rpc.QuotaFailure","violations":[{"quotaMetric":"generativelanguage.googleapis.com/generate_content_free_tier_requests","quotaId":"GenerateRequestsPerDayPerProjectPerModel-FreeTier","quotaDimensions":{"location":"global","model":"gemini-2.0-flash-lite"}},{"quotaMetric":"generativelanguage.googleapis.com/generate_content_free_tier_requests","quotaId":"GenerateRequestsPerMinutePerProjectPerModel-FreeTier","quotaDimensions":{"location":"global","model":"gemini-2.0-flash-lite"}},{"quotaMetric":"generativelanguage.googleapis.com/generate_content_free_tier_input_token_count","quotaId":"GenerateContentInputTokensPerModelPerMinute-FreeTier","quotaDimensions":{"location":"global","model":"gemini-2.0-flash-lite"}}]},{"@type":"type.googleapis.com/google.rpc.RetryInfo","retryDelay":"6s"}]}}
+[2025-12-11T04:42:55.822Z] Login Attempt: testuser1085@example.com | Password: password123
+[2025-12-11T04:42:55.947Z] Match Result: true
+[2025-12-11T04:42:55.963Z] AI Request: Mode=coding | Prompt=Arrays...
+[2025-12-11T04:43:05.511Z] Raw AI Response: {
+  "title": "Kth Largest Element in an Array",
+  "description": "Given an integer array nums and an...
+[2025-12-11T04:43:52.118Z] Login Attempt: admin@example.com | Password: adminpassword
+[2025-12-11T04:43:52.245Z] Match Result: true
+[2025-12-11T04:44:09.534Z] AI Request: Mode=aptitude | Prompt=Time & Distance Medium...
+[2025-12-11T04:44:31.512Z] Raw AI Response: {
+  "question": "A train travels from station P to station Q at a speed of 80 km/hr and returns from...
+[2025-12-11T04:46:37.286Z] AI Request: Mode=coding | Prompt=Arrays Medium...
+[2025-12-11T04:47:16.389Z] Raw AI Response: {
+  "title": "Maximum Subarray Sum with At Most One Odd",
+  "description": "You are given an integer...
+[2025-12-11T04:48:47.440Z] Login Attempt: admin@example.com | Password: adminpassword
+[2025-12-11T04:48:47.591Z] Match Result: true
+[2025-12-11T05:19:44.705Z] Login Attempt: admin@example.com | Password: adminpassword
+[2025-12-11T05:19:44.902Z] Match Result: true
+[2025-12-11T05:19:55.738Z] AI Request: Mode=coding | Prompt=Arrays Medium...
+[2025-12-11T05:20:07.295Z] Raw AI Response: {
+  "title": "Smallest Subarray With a Given Sum",
+  "description": "Given an array of positive inte...
+[2025-12-11T05:20:50.267Z] AI Request: Mode=chat | Prompt=Explain Binary Search...
+[2025-12-11T05:20:55.212Z] Raw AI Response: Hello there! It's great you're diving into core algorithms like Binary Search – that's a fantastic f...
+[2025-12-11T06:35:32.093Z] AI Request: Mode=interview_questions | Prompt=Software Developer...
+[2025-12-11T06:35:39.635Z] Raw AI Response: ```json
+[
+  "Tell me about a time you encountered a significant technical challenge in a project. Ho...
+[2025-12-11T06:35:52.809Z] AI Request: Mode=interview_feedback | Prompt=undefined...
+[2025-12-11T06:35:58.265Z] Raw AI Response: ```json
+{
+  "score": 0,
+  "strengths": [
+    "No strengths can be identified from the provided trans...
+[2025-12-11T06:36:15.752Z] AI Request: Mode=interview_questions | Prompt=Software Developer...
+[2025-12-11T06:36:25.504Z] Raw AI Response: ```json
+[
+  "Tell me about a time you encountered a significant technical challenge in a project. Ho...
+[2025-12-11T06:37:39.336Z] AI Request: Mode=interview_feedback | Prompt=undefined...
+[2025-12-11T06:37:52.648Z] Raw AI Response: ```json
+{
+  "score": 0,
+  "strengths": [
+    "No demonstrable strengths based on the provided transc...
+[2025-12-11T06:39:22.297Z] Login Attempt: admin@example.com | Password: adminpassword
+[2025-12-11T06:39:22.408Z] Match Result: true
+[2025-12-11T06:39:30.600Z] Login Attempt: gana@gmail.com | Password: 123456
+[2025-12-11T06:39:30.689Z] Match Result: true
+[2025-12-11T06:50:33.482Z] AI Request: Mode=interview_questions | Prompt=Software Developer...
+[2025-12-11T06:50:41.875Z] Raw AI Response: ```json
+[
+  "Tell me about a time you faced a significant technical challenge. How did you approach ...
+[2025-12-11T06:54:27.289Z] getMe called for UserID: 6938480ad088a3c1b89ccc84
+[2025-12-11T06:57:47.875Z] AI Request: Mode=mocktest_questions | Prompt=Full Stack Development...
+[2025-12-11T06:58:07.237Z] Raw AI Response: ```json
+{
+  "sections": [
+    {
+      "title": "Aptitude",
+      "questions": 5,
+      "duration": 1...
+[2025-12-11T06:59:32.197Z] AI Request: Mode=mocktest_questions | Prompt=Full Stack Development...
+[2025-12-11T06:59:57.904Z] Raw AI Response: ```json
+{
+  "sections": [
+    {
+      "title": "Aptitude",
+      "questions": 5,
+      "duration": 1...
+[2025-12-11T07:00:14.995Z] AI Request: Mode=mocktest_questions | Prompt=Full Stack Development...
+[2025-12-11T07:00:36.334Z] Raw AI Response: ```json
+{
+  "sections": [
+    {
+      "title": "Aptitude",
+      "questions": 5,
+      "duration": 1...
+[2025-12-11T07:01:10.638Z] Login Attempt: admin@example.com | Password: adminpassword
+[2025-12-11T07:01:10.752Z] Match Result: true
+[2025-12-11T14:08:27.416Z] Login Attempt: admin@example.com | Password: adminpassword
+[2025-12-11T14:08:27.572Z] Match Result: true
+[2025-12-11T14:20:06.777Z] Login Attempt: admin@example.com | Password: adminpassword
+[2025-12-11T14:20:06.929Z] Match Result: true
+[2025-12-11T14:32:41.074Z] Login Attempt: admin@example.com | Password: adminpassword
+[2025-12-11T14:32:41.232Z] Match Result: true
+[2025-12-11T14:34:32.091Z] Login Attempt: admin@example.com | Password: adminpassword
+[2025-12-11T14:34:32.275Z] Match Result: true
+[2025-12-11T14:37:32.093Z] Login Attempt: admin@example.com | Password: adminpassword
+[2025-12-11T14:37:32.219Z] Match Result: true
+[2025-12-11T14:38:24.976Z] Login Attempt: admin@example.com | Password: adminpassword
+[2025-12-11T14:38:25.106Z] Match Result: true
+[2025-12-11T14:42:49.754Z] Login Attempt: admin@example.com | Password: adminpassword
+[2025-12-11T14:42:49.847Z] Match Result: true
+[2025-12-11T14:42:53.188Z] Login Attempt: admin@example.com | Password: adminpassword
+[2025-12-11T14:42:53.275Z] Match Result: true
+[2025-12-12T04:05:50.860Z] Login Attempt: admin@example.com | Password: adminpassword
+[2025-12-12T04:05:51.021Z] Match Result: true
+[2025-12-12T04:06:17.868Z] Login Attempt: gana@gmail.com | Password: 123456
+[2025-12-12T04:06:18.002Z] Match Result: true
+[2025-12-12T04:06:22.735Z] Login Attempt: gana@gmail.com | Password: 123456
+[2025-12-12T04:06:22.861Z] Match Result: true
+[2025-12-12T04:06:50.355Z] Login Attempt: student@example.com | Password: studentpassword
+[2025-12-12T04:06:50.479Z] Match Result: true
+[2025-12-12T13:38:43.233Z] Login Attempt: admin@example.com | Password: adminpassword
+[2025-12-12T13:38:43.381Z] Match Result: true
+[2025-12-12T13:42:13.859Z] Login Attempt: admin@example.com | Password: adminpassword
+[2025-12-12T13:42:13.997Z] Match Result: true
+[2025-12-12T13:46:59.174Z] Login Attempt: admin@example.com | Password: adminpassword
+[2025-12-12T13:46:59.336Z] Match Result: true
+[2025-12-12T13:47:12.826Z] Login Attempt: admin@example.com | Password: adminpassword
+[2025-12-12T13:47:12.958Z] Match Result: true
+[2025-12-12T13:52:08.563Z] Login Attempt: admin@example.com | Password: adminpassword
+[2025-12-12T13:52:08.733Z] Match Result: true
+[2025-12-12T13:58:28.249Z] Login Attempt: admin@example.com | Password: adminpassword
+[2025-12-12T13:58:28.386Z] Match Result: true
+[2025-12-12T14:05:26.961Z] Login Attempt: admin@example.com | Password: adminpassword
+[2025-12-12T14:05:27.123Z] Match Result: true
+[2025-12-12T14:07:43.652Z] Login Attempt: admin@example.com | Password: adminpassword
+[2025-12-12T14:07:43.791Z] Match Result: true
+[2025-12-12T14:08:02.472Z] AI Request: Mode=job | Prompt=Generate a job description for Software Engineer a...
+[2025-12-12T14:08:05.518Z] Gemini API Error: 503 - {"error":{"code":503,"message":"The model is overloaded. Please try again later.","status":"UNAVAILABLE"}}
+[2025-12-12T14:08:23.495Z] AI Request: Mode=coding | Prompt=Arrays Medium...
+[2025-12-12T14:08:53.128Z] Raw AI Response: {
+  "title": "Count Subarrays With Bounded Maximum",
+  "description": "Given an array of integers nu...
+[2025-12-12T14:09:54.962Z] AI Request: Mode=interview_questions | Prompt=Software Developer...
+[2025-12-12T14:10:03.919Z] Raw AI Response: ```json
+[
+  "Tell me about a significant technical challenge you encountered in a past project. How ...
+[2025-12-12T14:12:06.825Z] Login Attempt: gana@gmail.com | Password: 123456
+[2025-12-12T14:12:06.956Z] Match Result: true
+[2025-12-12T14:12:29.774Z] Login Attempt: gana@gmail.com | Password: 123456
+[2025-12-12T14:12:29.907Z] Match Result: true
+[2025-12-12T14:12:46.292Z] Login Attempt: admin@example.com | Password: adminpassword
+[2025-12-12T14:12:46.435Z] Match Result: true
+[2025-12-12T14:13:47.576Z] AI Request: Mode=chat | Prompt=Explain Binary Search...
+[2025-12-12T14:13:52.858Z] Raw AI Response: Hey there! That's a fantastic question to ask – understanding algorithms like Binary Search is a key...
+[2025-12-12T14:14:06.143Z] getMe called for UserID: 6938480ad088a3c1b89ccc84
+[2025-12-12T14:19:16.711Z] AI Request: Mode=mocktest_questions | Prompt=Full Stack Development...
+[2025-12-12T14:19:44.330Z] Raw AI Response: ```json
+{
+  "sections": [
+    {
+      "title": "Aptitude",
+      "questions": 5,
+      "duration": 1...
+[2025-12-12T14:20:09.374Z] Login Attempt: admin@example.com | Password: adminpassword
+[2025-12-12T14:20:09.504Z] Match Result: true
+[2025-12-12T14:50:37.104Z] Login Attempt: admin@example.com | Password: adminpassword
+[2025-12-12T14:50:37.198Z] Match Result: true
+[2025-12-12T14:50:40.056Z] Login Attempt: admin@example.com | Password: adminpassword
+[2025-12-12T14:50:40.146Z] Match Result: true
+[2025-12-12T14:51:33.230Z] Login Attempt: mit@gmail.com | Password: 123456
+[2025-12-12T14:51:33.235Z] User NOT FOUND: mit@gmail.com
+[2025-12-12T14:53:08.993Z] Login Attempt: mir@gmail.com | Password: 123456
+[2025-12-12T14:53:08.996Z] User NOT FOUND: mir@gmail.com
+[2025-12-12T14:54:25.267Z] Login Attempt: mir@gmail.com | Password: 123456
+[2025-12-12T14:54:25.271Z] User NOT FOUND: mir@gmail.com
+[2025-12-12T14:54:26.156Z] Login Attempt: mir@gmail.com | Password: 123456
+[2025-12-12T14:54:26.160Z] User NOT FOUND: mir@gmail.com
+[2025-12-12T14:54:26.585Z] Login Attempt: mir@gmail.com | Password: 123456
+[2025-12-12T14:54:26.589Z] User NOT FOUND: mir@gmail.com
+[2025-12-12T14:54:26.758Z] Login Attempt: mir@gmail.com | Password: 123456
+[2025-12-12T14:54:26.762Z] User NOT FOUND: mir@gmail.com
+[2025-12-12T14:59:34.016Z] Login Attempt: mir@gmail.com | Password: 123456
+[2025-12-12T14:59:34.020Z] User NOT FOUND: mir@gmail.com
+[2025-12-12T14:59:34.813Z] Login Attempt: mir@gmail.com | Password: 123456
+[2025-12-12T14:59:34.816Z] User NOT FOUND: mir@gmail.com
+[2025-12-12T14:59:35.010Z] Login Attempt: mir@gmail.com | Password: 123456
+[2025-12-12T14:59:35.014Z] User NOT FOUND: mir@gmail.com
+[2025-12-12T14:59:35.203Z] Login Attempt: mir@gmail.com | Password: 123456
+[2025-12-12T14:59:35.206Z] User NOT FOUND: mir@gmail.com
+[2025-12-12T14:59:35.425Z] Login Attempt: mir@gmail.com | Password: 123456
+[2025-12-12T14:59:35.429Z] User NOT FOUND: mir@gmail.com
+[2025-12-12T15:08:22.629Z] Login Attempt: atria@example.com | Password: 123456
+[2025-12-12T15:08:22.727Z] Match Result: true
+[2025-12-12T15:12:05.761Z] Login Attempt: admin@example.com | Password: adminpassword
+[2025-12-12T15:12:05.769Z] User NOT FOUND: admin@example.com
+[2025-12-12T15:16:48.153Z] Login Attempt: ait@example.com | Password: 123456
+[2025-12-12T15:16:48.158Z] User NOT FOUND: ait@example.com
+[2025-12-12T15:16:51.843Z] Login Attempt: ait@example.com | Password: 123456
+[2025-12-12T15:16:51.846Z] User NOT FOUND: ait@example.com
+[2025-12-12T15:17:20.625Z] Login Attempt: ait@gmail.com | Password: 123456
+[2025-12-12T15:17:20.629Z] User NOT FOUND: ait@gmail.com
+[2025-12-12T15:17:21.695Z] Login Attempt: ait@gmail.com | Password: 123456
+[2025-12-12T15:17:21.699Z] User NOT FOUND: ait@gmail.com
+[2025-12-12T15:17:28.045Z] Login Attempt: ait@gmail.com | Password: 123456
+[2025-12-12T15:17:28.050Z] User NOT FOUND: ait@gmail.com
+[2025-12-12T15:18:04.886Z] Login Attempt: ait@gmail.com | Password: 123456
+[2025-12-12T15:18:04.891Z] User NOT FOUND: ait@gmail.com
+[2025-12-12T15:18:06.012Z] Login Attempt: ait@gmail.com | Password: 123456
+[2025-12-12T15:18:06.017Z] User NOT FOUND: ait@gmail.com
+[2025-12-12T15:18:06.191Z] Login Attempt: ait@gmail.com | Password: 123456
+[2025-12-12T15:18:06.194Z] User NOT FOUND: ait@gmail.com
+[2025-12-12T15:18:06.421Z] Login Attempt: ait@gmail.com | Password: 123456
+[2025-12-12T15:18:06.423Z] User NOT FOUND: ait@gmail.com
+[2025-12-12T15:18:09.712Z] Login Attempt: ait@gmail.com | Password: 123456
+[2025-12-12T15:18:09.715Z] User NOT FOUND: ait@gmail.com
+[2025-12-12T15:18:13.872Z] Login Attempt: ait@gmail.com | Password: 123456
+[2025-12-12T15:18:13.875Z] User NOT FOUND: ait@gmail.com
+[2025-12-12T15:18:14.724Z] Login Attempt: ait@gmail.com | Password: 123456
+[2025-12-12T15:18:14.728Z] User NOT FOUND: ait@gmail.com
+[2025-12-12T15:18:14.946Z] Login Attempt: ait@gmail.com | Password: 123456
+[2025-12-12T15:18:14.949Z] User NOT FOUND: ait@gmail.com
+[2025-12-12T15:18:22.321Z] Login Attempt: ait@gmail.com | Password: 123456
+[2025-12-12T15:18:22.324Z] User NOT FOUND: ait@gmail.com
+[2025-12-12T15:18:25.254Z] Login Attempt: ait@gmail.com | Password: 123456
+[2025-12-12T15:18:25.256Z] User NOT FOUND: ait@gmail.com
+[2025-12-12T15:18:31.293Z] Login Attempt: ait@gmail.com | Password: 123456
+[2025-12-12T15:18:31.295Z] User NOT FOUND: ait@gmail.com
+[2025-12-12T15:23:56.768Z] Login Attempt: admin@example.com | Password: adminpassword
+[2025-12-12T15:23:56.870Z] Match Result: false
+[2025-12-12T15:23:58.887Z] Login Attempt: admin@example.com | Password: adminpassword
+[2025-12-12T15:23:58.978Z] Match Result: false
+[2025-12-12T15:24:09.760Z] Login Attempt: admin@example.com | Password: 123456
+[2025-12-12T15:24:09.851Z] Match Result: true
+[2025-12-12T15:24:58.111Z] Login Attempt: ait@gmail.com | Password: 123456
+[2025-12-12T15:24:58.116Z] User NOT FOUND: ait@gmail.com
+[2025-12-12T15:25:00.130Z] Login Attempt: ait@gmail.com | Password: 123456
+[2025-12-12T15:25:00.133Z] User NOT FOUND: ait@gmail.com
+[2025-12-12T15:25:06.553Z] Login Attempt: ait@gmail.com | Password: 123456
+[2025-12-12T15:25:06.555Z] User NOT FOUND: ait@gmail.com
+[2025-12-12T15:26:35.863Z] Login Attempt: ait@gmail.com | Password: 123456
+[2025-12-12T15:26:35.866Z] User NOT FOUND: ait@gmail.com
+[2025-12-12T15:33:50.720Z] Login Attempt: ait@gmail.com | Password: 123456
+[2025-12-12T15:33:50.738Z] User NOT FOUND: ait@gmail.com
+[2025-12-12T15:34:24.305Z] Login Attempt: ait@gmail.com | Password: 123456
+[2025-12-12T15:34:24.310Z] User NOT FOUND: ait@gmail.com
+[2025-12-12T15:34:26.187Z] Login Attempt: ait@gmail.com | Password: 123456
+[2025-12-12T15:34:26.191Z] User NOT FOUND: ait@gmail.com
+[2025-12-12T15:34:51.945Z] Login Attempt: ait@gmail.com | Password: 123456
+[2025-12-12T15:34:51.951Z] User NOT FOUND: ait@gmail.com
+[2025-12-12T15:35:02.593Z] AI Request: Mode=chat | Prompt=Explain Binary Search...
+[2025-12-12T15:35:07.191Z] Raw AI Response: Hello there! It's great you're diving into fundamental algorithms like Binary Search – that's a fant...
+[2025-12-12T15:35:56.419Z] Login Attempt: ait@gmail.com | Password: 123456
+[2025-12-12T15:35:56.423Z] User NOT FOUND: ait@gmail.com
+[2025-12-12T15:35:57.325Z] Login Attempt: ait@gmail.com | Password: 123456
+[2025-12-12T15:35:57.329Z] User NOT FOUND: ait@gmail.com
+[2025-12-12T15:35:57.555Z] Login Attempt: ait@gmail.com | Password: 123456
+[2025-12-12T15:35:57.560Z] User NOT FOUND: ait@gmail.com
+[2025-12-12T15:37:45.632Z] Login Attempt: ait@gmail.com | Password: 123456
+[2025-12-12T15:37:45.768Z] Match Result: true
+[2025-12-14T09:29:32.144Z] Login Attempt: admin@example.com | Password: adminpassword
+[2025-12-14T09:29:32.202Z] User NOT FOUND: admin@example.com
+[2025-12-14T09:29:37.277Z] Login Attempt: admin@example.com | Password: adminpassword
+[2025-12-14T09:29:37.281Z] User NOT FOUND: admin@example.com
+[2025-12-14T09:30:47.863Z] Login Attempt: ait@gmail.com | Password: 123456
+[2025-12-14T09:30:48.008Z] Match Result: true
+[2025-12-14T09:34:05.474Z] getMe called for UserID: 693e8485bf05e40131d6396c
+[2025-12-14T09:34:33.718Z] Login Attempt: student@example.com | Password: studentpassword
+[2025-12-14T09:34:33.838Z] Match Result: false
+[2025-12-14T09:35:35.898Z] Login Attempt: atria@example.com | Password: 123456
+[2025-12-14T09:35:36.026Z] Match Result: true
+[2025-12-14T09:36:03.662Z] AI Request: Mode=coding | Prompt=Arrays Medium...
+[2025-12-14T09:36:21.598Z] Raw AI Response: {
+  "title": "Longest Subarray with Bounded Difference",
+  "description": "Given an integer array nu...
+[2025-12-14T09:42:21.402Z] Login Attempt: atria@example.com | Password: 123456
+[2025-12-14T09:42:21.532Z] Match Result: true
+[2025-12-14T09:42:40.158Z] AI Request: Mode=coding | Prompt=Arrays Medium...
+[2025-12-14T09:43:09.352Z] Raw AI Response: {
+  "title": "Maximum Subarray Sum with One Deletion",
+  "description": "Given an array of integers ...
+[2025-12-14T09:54:00.119Z] Login Attempt: atria@example.com | Password: 123456
+[2025-12-14T09:54:00.276Z] Match Result: true
+[2025-12-14T09:54:42.452Z] Login Attempt: atria@example.com | Password: 123456
+[2025-12-14T09:54:42.575Z] Match Result: true
+[2025-12-14T09:54:58.573Z] AI Request: Mode=coding | Prompt=Arrays Medium...
+[2025-12-14T09:55:04.621Z] Raw AI Response: {
+  "title": "Product of Array Except Self",
+  "description": "Given an integer array nums, return a...
+[2025-12-14T10:01:01.253Z] Login Attempt: atria@example.com | Password: 123456
+[2025-12-14T10:01:01.423Z] Match Result: true
+[2025-12-14T10:05:35.446Z] Login Attempt: atria@example.com | Password: 123456
+[2025-12-14T10:05:35.599Z] Match Result: true
+[2025-12-14T10:18:02.413Z] Login Attempt: smart@gmail.com | Password: 123456
+[2025-12-14T10:18:02.420Z] User NOT FOUND: smart@gmail.com
+[2025-12-14T10:18:13.556Z] Login Attempt: smart@gmail.com | Password: 123456
+[2025-12-14T10:18:13.560Z] User NOT FOUND: smart@gmail.com
+[2025-12-14T10:18:14.700Z] Login Attempt: smart@gmail.com | Password: 123456
+[2025-12-14T10:18:14.706Z] User NOT FOUND: smart@gmail.com
+[2025-12-14T10:18:14.922Z] Login Attempt: smart@gmail.com | Password: 123456
+[2025-12-14T10:18:14.925Z] User NOT FOUND: smart@gmail.com
+[2025-12-14T10:20:39.295Z] Login Attempt: student@example.com | Password: studentpassword
+[2025-12-14T10:20:39.427Z] Match Result: false
+[2025-12-14T10:21:25.414Z] Login Attempt: student@example.com | Password: 123456
+[2025-12-14T10:21:25.543Z] Match Result: true
+[2025-12-14T10:22:32.432Z] Login Attempt: atria@example.com | Password: 123456
+[2025-12-14T10:22:32.559Z] Match Result: true
+[2025-12-14T10:33:39.796Z] Login Attempt: zmart@gmail.com | Password: 123456
+[2025-12-14T10:33:39.932Z] Match Result: true
+[2025-12-14T10:33:41.499Z] getCompanyJobs User: 693e8f1830c4967a7f4402e3 Company: 693e8f1830c4967a7f4402e1
+[2025-12-14T10:33:41.508Z] Found 0 jobs.
+[2025-12-14T10:34:20.897Z] getCompanyJobs User: 693e8f1830c4967a7f4402e3 Company: 693e8f1830c4967a7f4402e1
+[2025-12-14T10:34:20.901Z] Found 0 jobs.
+[2025-12-14T10:43:51.473Z] Login Attempt: student@example.com | Password: 123456
+[2025-12-14T10:43:51.619Z] Match Result: true
+[2025-12-14T10:45:12.655Z] Login Attempt: zmart@gmail.com | Password: 123456
+[2025-12-14T10:45:12.782Z] Match Result: true
+[2025-12-14T10:45:16.372Z] Login Attempt: zmart@gmail.com | Password: 123456
+[2025-12-14T10:45:16.502Z] Match Result: true
+[2025-12-14T10:45:18.063Z] getCompanyJobs User: 693e8f1830c4967a7f4402e3 Company: 693e8f1830c4967a7f4402e1
+[2025-12-14T10:45:18.071Z] Found 0 jobs.
+[2025-12-14T10:45:43.929Z] Login Attempt: student@example.com | Password: 123456
+[2025-12-14T10:45:44.055Z] Match Result: true
+[2025-12-14T10:46:40.079Z] Login Attempt: atria@example.com | Password: 123456
+[2025-12-14T10:46:40.206Z] Match Result: true
+[2025-12-14T10:48:00.421Z] Login Attempt: zmart@gmail.com | Password: 123456
+[2025-12-14T10:48:00.541Z] Match Result: true
+[2025-12-14T10:48:02.081Z] getCompanyJobs User: 693e8f1830c4967a7f4402e3 Company: 693e8f1830c4967a7f4402e1
+[2025-12-14T10:48:02.085Z] Found 0 jobs.
+[2025-12-14T10:52:28.907Z] getCompanyJobs User: 693e8f1830c4967a7f4402e3 Company: 693e8f1830c4967a7f4402e1
+[2025-12-14T10:52:28.913Z] Found 0 jobs.
+[2025-12-14T10:55:44.786Z] getCompanyJobs User: 693e8f1830c4967a7f4402e3 Company: 693e8f1830c4967a7f4402e1
+[2025-12-14T10:55:44.797Z] Found 0 jobs.
+[2025-12-14T10:58:26.963Z] getCompanyJobs User: 693e8f1830c4967a7f4402e3 Company: 693e8f1830c4967a7f4402e1
+[2025-12-14T10:58:26.979Z] Found 0 jobs.
+[2025-12-14T10:58:37.738Z] getCompanyJobs User: 693e8f1830c4967a7f4402e3 Company: 693e8f1830c4967a7f4402e1
+[2025-12-14T10:58:37.744Z] Found 0 jobs.
+[2025-12-17T16:49:16.998Z] Login Attempt: student@example.com | Password: studentpassword
+[2025-12-17T16:49:17.207Z] Match Result: false
+[2025-12-17T16:49:24.533Z] Login Attempt: student@example.com | Password: 123456
+[2025-12-17T16:49:24.675Z] Match Result: true
+[2025-12-17T16:49:53.558Z] getMe called for UserID: 693e8485bf05e40131d6396c
+[2025-12-17T16:54:53.651Z] AI Request: Mode=interview_questions | Prompt=Software Developer...
+[2025-12-17T16:55:01.519Z] Raw AI Response: ```json
+[
+  "Tell me about a challenging technical problem you've encountered and how you approached...
+[2025-12-17T16:55:04.198Z] Login Attempt: zmart@gmail.com | Password: 123456
+[2025-12-17T16:55:04.320Z] Match Result: true
+[2025-12-17T16:55:16.569Z] Login Attempt: zmart@gmail.com | Password: 123456
+[2025-12-17T16:55:16.690Z] Match Result: true
+[2025-12-17T16:55:18.265Z] getCompanyJobs User: 693e8f1830c4967a7f4402e3 Company: 693e8f1830c4967a7f4402e1
+[2025-12-17T16:55:18.273Z] Found 0 jobs.
+[2025-12-17T16:56:11.264Z] Login Attempt: ait@example.com | Password: 1234567
+[2025-12-17T16:56:11.269Z] User NOT FOUND: ait@example.com
+[2025-12-17T16:56:21.650Z] Login Attempt: atria@example.com | Password: 1234567
+[2025-12-17T16:56:21.772Z] Match Result: false
+[2025-12-17T16:56:22.718Z] Login Attempt: atria@example.com | Password: 1234567
+[2025-12-17T16:56:22.851Z] Match Result: false
+[2025-12-17T16:56:29.729Z] Login Attempt: atria@example.com | Password: 123456
+[2025-12-17T16:56:29.849Z] Match Result: true
+[2025-12-17T16:56:32.670Z] Login Attempt: atria@example.com | Password: 123456
+[2025-12-17T16:56:32.790Z] Match Result: true
+[2025-12-25T05:09:32.381Z] Login Attempt: student@example.com | Password: studentpassword
+[2025-12-25T05:09:32.547Z] Match Result: false
+[2025-12-25T05:09:38.713Z] Login Attempt: zmart@gmail.com | Password: 123456
+[2025-12-25T05:09:38.842Z] Match Result: true
+[2025-12-25T05:09:40.399Z] getCompanyJobs User: 693e8f1830c4967a7f4402e3 Company: 693e8f1830c4967a7f4402e1
+[2025-12-25T05:09:40.414Z] Found 0 jobs.
+[2025-12-25T05:10:49.608Z] getCompanyJobs User: 693e8f1830c4967a7f4402e3 Company: 693e8f1830c4967a7f4402e1
+[2025-12-25T05:10:49.615Z] Found 1 jobs.
+[2025-12-25T05:11:06.043Z] getCompanyJobs User: 693e8f1830c4967a7f4402e3 Company: 693e8f1830c4967a7f4402e1
+[2025-12-25T05:11:06.050Z] Found 1 jobs.
+[2025-12-25T05:12:32.305Z] getMe called for UserID: 694cc776b7ff5d6f6cbd05e1
+[2025-12-25T05:13:11.851Z] Login Attempt: admin@example.com | Password: adminpassword
+[2025-12-25T05:13:11.854Z] User NOT FOUND: admin@example.com
+[2025-12-25T05:13:14.818Z] Login Attempt: admin@example.com | Password: adminpassword
+[2025-12-25T05:13:14.822Z] User NOT FOUND: admin@example.com
+[2025-12-25T05:13:30.758Z] Login Attempt: ait@example.com | Password: 123456
+[2025-12-25T05:13:30.763Z] User NOT FOUND: ait@example.com
+[2025-12-25T05:13:32.435Z] Login Attempt: ait@example.com | Password: 123456
+[2025-12-25T05:13:32.439Z] User NOT FOUND: ait@example.com
+[2025-12-25T05:14:39.963Z] Login Attempt: atria@example.com | Password: 123456
+[2025-12-25T05:14:40.082Z] Match Result: true
+[2025-12-25T09:18:47.316Z] Login Attempt: atria@example.com | Password: 123456
+[2025-12-25T09:18:47.456Z] Match Result: true
+[2025-12-25T09:26:44.362Z] Login Attempt: zmart@gmail.com | Password: 123456
+[2025-12-25T09:26:44.505Z] Match Result: true
+[2025-12-25T09:26:46.053Z] getCompanyJobs User: 693e8f1830c4967a7f4402e3 Company: 693e8f1830c4967a7f4402e1
+[2025-12-25T09:26:46.063Z] Found 1 jobs.
+[2025-12-25T09:27:52.651Z] getCompanyJobs User: 693e8f1830c4967a7f4402e3 Company: 693e8f1830c4967a7f4402e1
+[2025-12-25T09:27:52.662Z] Found 1 jobs.
+[2025-12-25T09:27:59.634Z] getCompanyJobs User: 693e8f1830c4967a7f4402e3 Company: 693e8f1830c4967a7f4402e1
+[2025-12-25T09:27:59.641Z] Found 1 jobs.
+[2025-12-25T09:28:10.625Z] getCompanyJobs User: 693e8f1830c4967a7f4402e3 Company: 693e8f1830c4967a7f4402e1
+[2025-12-25T09:28:10.631Z] Found 1 jobs.
+[2025-12-25T09:28:14.627Z] getCompanyJobs User: 693e8f1830c4967a7f4402e3 Company: 693e8f1830c4967a7f4402e1
+[2025-12-25T09:28:14.633Z] Found 1 jobs.
+[2025-12-25T09:28:22.629Z] getCompanyJobs User: 693e8f1830c4967a7f4402e3 Company: 693e8f1830c4967a7f4402e1
+[2025-12-25T09:28:22.634Z] Found 1 jobs.
+[2025-12-25T09:28:28.626Z] getCompanyJobs User: 693e8f1830c4967a7f4402e3 Company: 693e8f1830c4967a7f4402e1
+[2025-12-25T09:28:28.631Z] Found 1 jobs.
+[2025-12-25T09:28:42.628Z] getCompanyJobs User: 693e8f1830c4967a7f4402e3 Company: 693e8f1830c4967a7f4402e1
+[2025-12-25T09:28:42.634Z] Found 1 jobs.
+[2025-12-25T09:28:54.631Z] getCompanyJobs User: 693e8f1830c4967a7f4402e3 Company: 693e8f1830c4967a7f4402e1
+[2025-12-25T09:28:54.637Z] Found 1 jobs.
+[2025-12-25T09:29:01.621Z] getCompanyJobs User: 693e8f1830c4967a7f4402e3 Company: 693e8f1830c4967a7f4402e1
+[2025-12-25T09:29:01.626Z] Found 1 jobs.
+[2025-12-25T09:29:10.628Z] getCompanyJobs User: 693e8f1830c4967a7f4402e3 Company: 693e8f1830c4967a7f4402e1
+[2025-12-25T09:29:10.633Z] Found 1 jobs.
+[2025-12-25T09:30:59.358Z] getCompanyJobs User: 693e8f1830c4967a7f4402e3 Company: 693e8f1830c4967a7f4402e1
+[2025-12-25T09:30:59.373Z] Found 1 jobs.
+[2025-12-25T10:54:07.378Z] getCompanyJobs User: 693e8f1830c4967a7f4402e3 Company: 693e8f1830c4967a7f4402e1
+[2025-12-25T10:54:07.393Z] Found 1 jobs.
+[2025-12-25T11:12:52.717Z] Login Attempt: zmart@gmail.com | Password: 123456
+[2025-12-25T11:12:52.927Z] Match Result: true
+[2025-12-25T11:12:54.497Z] getCompanyJobs User: 693e8f1830c4967a7f4402e3 Company: 693e8f1830c4967a7f4402e1
+[2025-12-25T11:12:54.510Z] Found 1 jobs.
+[2025-12-25T11:13:51.291Z] Login Attempt: atria@example.com | Password: 123456
+[2025-12-25T11:13:51.451Z] Match Result: true
+[2025-12-26T03:21:32.615Z] Login Attempt: atria@example.com | Password: 123456
+[2025-12-26T03:21:32.779Z] Match Result: true
+[2025-12-26T03:31:27.997Z] Login Attempt: anna university | Password: password123
+[2025-12-26T03:31:28.005Z] User NOT FOUND: anna university
+[2025-12-26T03:34:44.163Z] Login Attempt: nit trichy | Password: password123
+[2025-12-26T03:34:44.169Z] User NOT FOUND: nit trichy
+[2025-12-26T03:36:04.265Z] Login Attempt: admin.iitmadras@test.com | Password: password123
+[2025-12-26T03:36:04.417Z] Match Result: true
+[2025-12-26T03:45:51.388Z] Login Attempt: karthik.r@iitm.ac.in | Password: password123
+[2025-12-26T03:45:51.521Z] Match Result: true
+[2025-12-26T03:46:05.485Z] AI Request: Mode=mocktest_questions | Prompt=Full Stack Development...
+[2025-12-26T03:46:23.312Z] Raw AI Response: ```json
+{
+  "sections": [
+    {
+      "title": "Aptitude",
+      "questions": 5,
+      "duration": 1...
+[2025-12-26T03:54:02.997Z] getMe called for UserID: 694e046fcc779c10b2879575
+[2025-12-26T04:23:19.038Z] getMe called for UserID: 694e046fcc779c10b2879575
+[2025-12-26T04:26:31.167Z] Login Attempt: karthik.r@iitm.ac.in | Password: password123
+[2025-12-26T04:26:31.322Z] Match Result: true
+[2025-12-28T12:26:18.597Z] Login Attempt: atria@example.com | Password: 123456
+[2025-12-28T12:26:18.713Z] Match Result: true
+[2025-12-28T12:28:53.696Z] Login Attempt: zmart@gmail.com | Password: 123456
+[2025-12-28T12:28:53.786Z] Match Result: true
+[2025-12-28T12:28:55.320Z] getCompanyJobs User: 693e8f1830c4967a7f4402e3 Company: 693e8f1830c4967a7f4402e1
+[2025-12-28T12:28:55.326Z] Found 1 jobs.
+[2025-12-28T12:45:17.086Z] Login Attempt: atria@example.com | Password: 123456
+[2025-12-28T12:45:17.224Z] Match Result: true
+[2025-12-28T12:45:51.426Z] getMe called for UserID: 693e8455bf05e40131d63963
+[2025-12-28T13:08:55.094Z] Login Attempt: atria@example.com | Password: 123456
+[2025-12-28T13:08:55.209Z] Match Result: true
+[2025-12-28T13:11:58.681Z] Login Attempt: student@example.com | Password: studentpassword
+[2025-12-28T13:11:58.685Z] User NOT FOUND: student@example.com
+[2025-12-28T13:16:47.176Z] Login Attempt: atria@example.com | Password: 123456
+[2025-12-28T13:16:47.267Z] Match Result: true
+[2025-12-28T13:26:53.825Z] Login Attempt: atria@example.com | Password: 123456
+[2025-12-28T13:26:53.936Z] Match Result: true
+[2025-12-28T13:33:35.448Z] Login Attempt: atria@example.com | Password: 123456
+[2025-12-28T13:33:35.537Z] Match Result: true
+[2025-12-28T13:48:13.168Z] Login Attempt: atria@example.com | Password: 123456
+[2025-12-28T13:48:13.259Z] Match Result: true
+[2025-12-29T04:39:43.595Z] Login Attempt: atria@example.com | Password: 123456
+[2025-12-29T04:39:43.767Z] Match Result: true
+[2025-12-29T05:04:29.617Z] Login Attempt: admin.iitmadras@test.com | Password: password123
+[2025-12-29T05:04:29.786Z] Match Result: true
+[2025-12-29T08:34:18.908Z] Login Attempt: atria@example.com | Password: 123456
+[2025-12-29T08:34:19.029Z] Match Result: true
+[2026-01-06T07:17:01.826Z] Login Attempt: basanagoudp329@gmail.com | Password: 123456
+[2026-01-06T07:17:01.979Z] Match Result: true
+[2026-01-06T07:17:34.227Z] Login Attempt: atria@example.com | Password: 123456
+[2026-01-06T07:17:34.384Z] Match Result: true
+[2026-01-06T07:36:53.761Z] Login Attempt: atria@example.com | Password: 123456
+[2026-01-06T07:36:53.920Z] Match Result: true
+[2026-01-06T09:29:31.000Z] getMe called for UserID: 69513178bcd6875cbbfbd58f
+[2026-01-06T09:30:53.839Z] AI Request: Mode=interview_questions | Prompt=Software Developer...
+[2026-01-06T09:31:01.326Z] Raw AI Response: ```json
+[
+  "Describe a significant technical challenge you encountered in a past project. How did y...
+[2026-01-09T16:17:52.218Z] AI Request: Mode=chat | Prompt=Explain Binary Search...
+[2026-01-09T16:17:59.302Z] Raw AI Response: That's a fantastic question! Learning about Binary Search is a super important step in understanding...
+[2026-01-09T16:18:11.477Z] AI Request: Mode=chat | Prompt=hii...
+[2026-01-09T16:18:13.615Z] Gemini API Error: 503 - {"error":{"code":503,"message":"The model is overloaded. Please try again later.","status":"UNAVAILABLE"}}
+[2026-01-09T16:20:51.155Z] Login Attempt: student@college.edu | Password: password
+[2026-01-09T16:20:51.163Z] User NOT FOUND: student@college.edu
+[2026-01-09T16:40:36.285Z] AI Request: Mode=chat | Prompt=hi...
+[2026-01-09T16:40:57.069Z] Raw AI Response: Hi there! Great to have you here.
+
+It looks like you're at the very beginning of your coding journey...
+[2026-01-09T16:41:19.938Z] AI Request: Mode=chat | Prompt=yes...
+[2026-01-09T16:41:40.174Z] Raw AI Response: Yes! That's the spirit!
+
+Let's build that foundation. Your first step is simply to tackle your very ...
+[2026-01-09T16:42:22.882Z] AI Request: Mode=chat | Prompt=from where i will start...
+[2026-01-09T16:42:30.760Z] Raw AI Response: That's an excellent question, and the best time to ask it is at the very beginning! You're at a perf...
+[2026-01-09T16:42:47.627Z] AI Request: Mode=performance_analysis | Prompt=Analyze my performance...
+[2026-01-09T16:43:00.671Z] Raw AI Response: Based on the provided student profile, it's clear you are at the very beginning of your coding journ...
+[2026-01-09T16:53:02.020Z] Login Attempt: student@college.eduteststudent@college.edu | Password: password
+[2026-01-09T16:53:02.038Z] User NOT FOUND: student@college.eduteststudent@college.edu
+[2026-01-09T17:08:17.708Z] Login Attempt: ganapathigouda379@gmail.com | Password: password123
+[2026-01-09T17:08:17.880Z] Match Result: false
+[2026-01-09T17:09:09.219Z] Login Attempt: ganapathigouda379@gmail.com | Password: password123
+[2026-01-09T17:09:09.360Z] Match Result: false
+[2026-01-09T17:09:55.701Z] Login Attempt: ganapathigouda379@gmail.com | Password: password123
+[2026-01-09T17:09:55.819Z] Match Result: false
+[2026-02-04T04:03:55.952Z] getMe called for UserID: 69513178bcd6875cbbfbd58f
+[2026-02-04T04:04:08.112Z] AI Request: Mode=mocktest_questions | Prompt=Full Stack Development...
+[2026-02-04T04:04:24.287Z] Raw AI Response: ```json
+{
+  "sections": [
+    {
+      "title": "Aptitude",
+      "questions": 5,
+      "duration": 1...
+[2026-02-04T04:06:25.820Z] getMe called for UserID: 69513178bcd6875cbbfbd58f
+[2026-02-04T04:06:31.710Z] AI Request: Mode=chat | Prompt=Explain Binary Search...
+[2026-02-04T04:06:36.708Z] Raw AI Response: That's a fantastic question to ask! Learning algorithms like Binary Search is a key step in becoming...
+[2026-02-04T04:08:24.130Z] Login Attempt: atria@example.com | Password: 123456
+[2026-02-04T04:08:24.281Z] Match Result: true
+[2026-02-04T04:43:04.875Z] AI Request: Mode=mocktest_questions | Prompt=Full Stack Development...
+[2026-02-04T04:43:22.783Z] Raw AI Response: ```json
+{
+  "sections": [
+    {
+      "title": "Aptitude",
+      "questions": 5,
+      "duration": 1...
+[2026-02-04T04:56:04.483Z] getMe called for UserID: 69513178bcd6875cbbfbd58f
+[2026-02-04T05:21:27.521Z] Login Attempt: zmart@gmail.com | Password: 123456
+[2026-02-04T05:21:27.740Z] Match Result: true
+[2026-02-04T05:21:29.304Z] getCompanyJobs User: 693e8f1830c4967a7f4402e3 Company: 693e8f1830c4967a7f4402e1
+[2026-02-04T05:21:29.317Z] Found 1 jobs.
+[2026-02-04T05:22:07.671Z] getCompanyJobs User: 693e8f1830c4967a7f4402e3 Company: 693e8f1830c4967a7f4402e1
+[2026-02-04T05:22:07.678Z] Found 1 jobs.
+[2026-02-04T05:22:22.687Z] getCompanyJobs User: 693e8f1830c4967a7f4402e3 Company: 693e8f1830c4967a7f4402e1
+[2026-02-04T05:22:22.693Z] Found 1 jobs.
+[2026-02-04T05:22:24.408Z] getCompanyJobs User: 693e8f1830c4967a7f4402e3 Company: 693e8f1830c4967a7f4402e1
+[2026-02-04T05:22:24.417Z] Found 1 jobs.
+[2026-02-04T05:23:24.794Z] AI Request: Mode=mocktest_questions | Prompt=Full Stack Development...
+[2026-02-04T05:23:43.160Z] Raw AI Response: ```json
+{
+  "sections": [
+    {
+      "title": "Aptitude",
+      "questions": 5,
+      "duration": 1...
+[2026-02-04T05:23:43.162Z] JSON Parse Error: Expected ',' or '}' after property value in JSON at position 99 (line 7 column 6)
+[2026-02-04T05:25:39.447Z] AI Request: Mode=mocktest_questions | Prompt=Full Stack Development...
+[2026-02-04T05:25:54.540Z] Raw AI Response: ```json
+{
+  "sections": [
+    {
+      "title": "Aptitude",
+      "questions": 5,
+      "duration": 1...
+[2026-02-04T05:50:57.719Z] AI Request: Mode=mocktest_questions | Prompt=Full Stack Development...
+[2026-02-04T05:51:11.930Z] Raw AI Response: ```json
+{
+  "sections": [
+    {
+      "title": "Aptitude",
+      "questions": 5,
+      "duration": 1...
+[2026-02-04T05:51:46.388Z] AI Request: Mode=mocktest_questions | Prompt=Full Stack Development...
+[2026-02-04T05:52:09.790Z] Raw AI Response: ```json
+{
+  "sections": [
+    {
+      "title": "Aptitude",
+      "questions": 5,
+      "duration": 1...
+[2026-02-04T05:53:19.757Z] Login Attempt: atria@example.com | Password: 123456
+[2026-02-04T05:53:19.929Z] Match Result: true
+[2026-02-04T05:54:51.166Z] getMe called for UserID: 693e8455bf05e40131d63963
+[2026-02-04T05:55:12.483Z] getMe called for UserID: 693e8455bf05e40131d63963
+[2026-02-04T05:58:29.501Z] getMe called for UserID: 69513178bcd6875cbbfbd58f
+[2026-02-04T06:10:40.610Z] getMe called for UserID: 69513178bcd6875cbbfbd58f
+[2026-02-04T06:17:14.149Z] Login Attempt: atria@example.com | Password: 123456
+[2026-02-04T06:17:14.364Z] Match Result: true
+[2026-02-04T06:17:49.513Z] AI Request: Mode=aptitude | Prompt=Time & Distance Medium...
+[2026-02-04T06:17:58.923Z] Raw AI Response: {
+  "question": "A person walks from his home to his office. If he walks at 4 km/h, he reaches his o...
+[2026-02-04T06:18:30.127Z] AI Request: Mode=aptitude | Prompt=Time & Distance Medium...
+[2026-02-04T06:18:37.593Z] Raw AI Response: {
+  "question": "A car travels from city P to city Q at a speed of 50 km/hr and returns from city Q ...
+[2026-02-04T06:18:58.718Z] AI Request: Mode=aptitude | Prompt=Time & Distance Medium...
+[2026-02-04T06:19:08.355Z] Raw AI Response: {
+  "question": "A man travels a certain distance. If he travels at 40 km/h, he reaches his destinat...
+[2026-02-04T06:19:47.357Z] AI Request: Mode=coding | Prompt=Arrays Medium...
+[2026-02-04T06:19:56.317Z] Raw AI Response: {
+  "title": "Product of Array Except Self",
+  "description": "Given an integer array nums, return a...
+[2026-02-04T06:19:56.319Z] JSON Parse Error: Expected double-quoted property name in JSON at position 951 (line 13 column 6)
+[2026-02-04T06:20:13.694Z] AI Request: Mode=coding | Prompt=Arrays Medium...
+[2026-02-04T06:20:52.120Z] Raw AI Response: {
+  "title": "Maximum Subarray Sum with One Deletion",
+  "description": "Given an array of integers,...
+[2026-02-04T06:32:49.351Z] AI Request: Mode=aptitude | Prompt=Time & Distance Master Medium...
+[2026-02-04T06:32:55.984Z] Raw AI Response: {
+  "question": "A man covers a certain distance at a speed of 10 km/hr and reaches his destination ...
+[2026-02-04T06:37:04.404Z] AI Request: Mode=aptitude | Prompt=maths Medium...
+[2026-02-04T06:37:11.341Z] Raw AI Response: {
+  "question": "A shopkeeper sells an item at a 10% profit. If he had bought it for 20% less and so...
+[2026-02-04T06:53:50.473Z] getMe called for UserID: 69513178bcd6875cbbfbd58f
+[2026-02-04T07:11:12.948Z] getMe called for UserID: 69513178bcd6875cbbfbd58f
+[2026-02-04T07:12:07.129Z] AI Request: Mode=mocktest_questions | Prompt=Full Stack Development...
+[2026-02-04T07:12:07.464Z] Gemini API Error: 404 - {"error":{"code":404,"message":"models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.","status":"NOT_FOUND"}}
+[2026-02-04T07:22:06.605Z] AI Request: Mode=aptitude | Prompt=maths Medium...
+[2026-02-04T07:22:11.961Z] Raw AI Response: {
+  "question": "A shopkeeper marks an item 40% above its cost price. He then offers a discount of 2...
+[2026-02-04T07:26:31.790Z] AI Request: Mode=mocktest_questions | Prompt=Full Stack Development...
+[2026-02-04T07:26:49.677Z] Raw AI Response: ```json
+{
+  "sections": [
+    {
+      "title": "Aptitude",
+      "questions": 5,
+      "duration": 1...
+[2026-02-04T07:27:58.388Z] AI Request: Mode=daily_tasks | Prompt=undefined...
+[2026-02-04T07:27:58.403Z] AI Request: Mode=study_resources | Prompt=undefined...
+[2026-02-04T07:27:58.414Z] AI Request: Mode=performance_analysis | Prompt=undefined...
+[2026-02-04T07:27:58.421Z] AI Request: Mode=study_plan | Prompt=undefined...
+[2026-02-04T07:28:01.855Z] Raw AI Response: ```json
+{
+  "tasks": [
+    {
+      "id": 1,
+      "task": "Draft outline for the Q3 project proposal...
+[2026-02-04T07:28:02.432Z] Raw AI Response: ```json
+{
+  "resources": [
+    {
+      "title": "Mastering Active Note-Taking: Strategies for Better...
+[2026-02-04T07:28:06.672Z] Raw AI Response: ```json
+{
+  "plan": [
+    {
+      "week": "Week 1",
+      "topic": "Foundations of Logical Reasoning...
+[2026-02-04T07:28:12.885Z] Raw AI Response: This is a fascinating profile, highlighting a common, yet critical, disconnect in learning to code!
+...
+[2026-02-04T07:28:37.330Z] AI Request: Mode=daily_tasks | Prompt=undefined...
+[2026-02-04T07:28:37.337Z] AI Request: Mode=study_plan | Prompt=undefined...
+[2026-02-04T07:28:37.345Z] AI Request: Mode=study_resources | Prompt=undefined...
+[2026-02-04T07:28:37.356Z] AI Request: Mode=performance_analysis | Prompt=undefined...
+[2026-02-04T07:28:37.985Z] Gemini API Error: 429 - {"error":{"code":429,"message":"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-2.5-flash\nPlease retry in 24.180459515s.","status":"RESOURCE_EXHAUSTED","details":[{"@type":"type.googleapis.com/google.rpc.Help","links":[{"description":"Learn more about Gemini API quotas","url":"https://ai.google.dev/gemini-api/docs/rate-limits"}]},{"@type":"type.googleapis.com/google.rpc.QuotaFailure","violations":[{"quotaMetric":"generativelanguage.googleapis.com/generate_content_free_tier_requests","quotaId":"GenerateRequestsPerDayPerProjectPerModel-FreeTier","quotaDimensions":{"location":"global","model":"gemini-2.5-flash"},"quotaValue":"20"}]},{"@type":"type.googleapis.com/google.rpc.RetryInfo","retryDelay":"24s"}]}}
+[2026-02-04T07:28:38.080Z] Gemini API Error: 429 - {"error":{"code":429,"message":"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-2.5-flash\nPlease retry in 24.089903513s.","status":"RESOURCE_EXHAUSTED","details":[{"@type":"type.googleapis.com/google.rpc.Help","links":[{"description":"Learn more about Gemini API quotas","url":"https://ai.google.dev/gemini-api/docs/rate-limits"}]},{"@type":"type.googleapis.com/google.rpc.QuotaFailure","violations":[{"quotaMetric":"generativelanguage.googleapis.com/generate_content_free_tier_requests","quotaId":"GenerateRequestsPerDayPerProjectPerModel-FreeTier","quotaDimensions":{"model":"gemini-2.5-flash","location":"global"},"quotaValue":"20"}]},{"@type":"type.googleapis.com/google.rpc.RetryInfo","retryDelay":"24s"}]}}
+[2026-02-04T07:28:38.147Z] Gemini API Error: 429 - {"error":{"code":429,"message":"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-2.5-flash\nPlease retry in 24.024127573s.","status":"RESOURCE_EXHAUSTED","details":[{"@type":"type.googleapis.com/google.rpc.Help","links":[{"description":"Learn more about Gemini API quotas","url":"https://ai.google.dev/gemini-api/docs/rate-limits"}]},{"@type":"type.googleapis.com/google.rpc.QuotaFailure","violations":[{"quotaMetric":"generativelanguage.googleapis.com/generate_content_free_tier_requests","quotaId":"GenerateRequestsPerDayPerProjectPerModel-FreeTier","quotaDimensions":{"location":"global","model":"gemini-2.5-flash"},"quotaValue":"20"}]},{"@type":"type.googleapis.com/google.rpc.RetryInfo","retryDelay":"24s"}]}}
+[2026-02-04T07:28:40.567Z] Raw AI Response: ```json
+{
+  "tasks": [
+    {
+      "id": 1,
+      "task": "Review daily schedule and prioritize top ...
+[2026-02-04T07:29:42.171Z] AI Request: Mode=daily_tasks | Prompt=undefined...
+[2026-02-04T07:29:42.179Z] AI Request: Mode=study_plan | Prompt=undefined...
+[2026-02-04T07:29:42.190Z] AI Request: Mode=study_resources | Prompt=undefined...
+[2026-02-04T07:29:42.198Z] AI Request: Mode=performance_analysis | Prompt=undefined...
+[2026-02-04T07:29:42.786Z] Gemini API Error: 429 - {"error":{"code":429,"message":"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-2.5-flash\nPlease retry in 19.372233513s.","status":"RESOURCE_EXHAUSTED","details":[{"@type":"type.googleapis.com/google.rpc.Help","links":[{"description":"Learn more about Gemini API quotas","url":"https://ai.google.dev/gemini-api/docs/rate-limits"}]},{"@type":"type.googleapis.com/google.rpc.QuotaFailure","violations":[{"quotaMetric":"generativelanguage.googleapis.com/generate_content_free_tier_requests","quotaId":"GenerateRequestsPerDayPerProjectPerModel-FreeTier","quotaDimensions":{"location":"global","model":"gemini-2.5-flash"},"quotaValue":"20"}]},{"@type":"type.googleapis.com/google.rpc.RetryInfo","retryDelay":"19s"}]}}
+[2026-02-04T07:29:42.799Z] Gemini API Error: 429 - {"error":{"code":429,"message":"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-2.5-flash\nPlease retry in 19.372499452s.","status":"RESOURCE_EXHAUSTED","details":[{"@type":"type.googleapis.com/google.rpc.Help","links":[{"description":"Learn more about Gemini API quotas","url":"https://ai.google.dev/gemini-api/docs/rate-limits"}]},{"@type":"type.googleapis.com/google.rpc.QuotaFailure","violations":[{"quotaMetric":"generativelanguage.googleapis.com/generate_content_free_tier_requests","quotaId":"GenerateRequestsPerDayPerProjectPerModel-FreeTier","quotaDimensions":{"location":"global","model":"gemini-2.5-flash"},"quotaValue":"20"}]},{"@type":"type.googleapis.com/google.rpc.RetryInfo","retryDelay":"19s"}]}}
+[2026-02-04T07:29:42.948Z] Gemini API Error: 429 - {"error":{"code":429,"message":"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-2.5-flash\nPlease retry in 19.216186893s.","status":"RESOURCE_EXHAUSTED","details":[{"@type":"type.googleapis.com/google.rpc.Help","links":[{"description":"Learn more about Gemini API quotas","url":"https://ai.google.dev/gemini-api/docs/rate-limits"}]},{"@type":"type.googleapis.com/google.rpc.QuotaFailure","violations":[{"quotaMetric":"generativelanguage.googleapis.com/generate_content_free_tier_requests","quotaId":"GenerateRequestsPerDayPerProjectPerModel-FreeTier","quotaDimensions":{"location":"global","model":"gemini-2.5-flash"},"quotaValue":"20"}]},{"@type":"type.googleapis.com/google.rpc.RetryInfo","retryDelay":"19s"}]}}
+[2026-02-04T07:29:42.972Z] Gemini API Error: 429 - {"error":{"code":429,"message":"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-2.5-flash\nPlease retry in 19.216128468s.","status":"RESOURCE_EXHAUSTED","details":[{"@type":"type.googleapis.com/google.rpc.Help","links":[{"description":"Learn more about Gemini API quotas","url":"https://ai.google.dev/gemini-api/docs/rate-limits"}]},{"@type":"type.googleapis.com/google.rpc.QuotaFailure","violations":[{"quotaMetric":"generativelanguage.googleapis.com/generate_content_free_tier_requests","quotaId":"GenerateRequestsPerDayPerProjectPerModel-FreeTier","quotaDimensions":{"location":"global","model":"gemini-2.5-flash"},"quotaValue":"20"}]},{"@type":"type.googleapis.com/google.rpc.RetryInfo","retryDelay":"19s"}]}}
+[2026-02-04T07:29:49.052Z] AI Request: Mode=mentorship | Prompt=gi...
+[2026-02-04T07:29:49.670Z] Gemini API Error: 429 - {"error":{"code":429,"message":"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-2.5-flash\nPlease retry in 12.618209238s.","status":"RESOURCE_EXHAUSTED","details":[{"@type":"type.googleapis.com/google.rpc.Help","links":[{"description":"Learn more about Gemini API quotas","url":"https://ai.google.dev/gemini-api/docs/rate-limits"}]},{"@type":"type.googleapis.com/google.rpc.QuotaFailure","violations":[{"quotaMetric":"generativelanguage.googleapis.com/generate_content_free_tier_requests","quotaId":"GenerateRequestsPerDayPerProjectPerModel-FreeTier","quotaDimensions":{"location":"global","model":"gemini-2.5-flash"},"quotaValue":"20"}]},{"@type":"type.googleapis.com/google.rpc.RetryInfo","retryDelay":"12s"}]}}
+[2026-02-04T08:02:11.287Z] getMe called for UserID: 69513178bcd6875cbbfbd58f
+[2026-02-04T08:03:06.987Z] Login Attempt: atria@example.com | Password: 123456
+[2026-02-04T08:03:07.168Z] Match Result: true
+[2026-02-04T08:45:38.683Z] AI Request: Mode=daily_tasks | Prompt=undefined...
+[2026-02-04T08:45:38.836Z] AI Request: Mode=study_resources | Prompt=undefined...
+[2026-02-04T08:45:38.843Z] AI Request: Mode=performance_analysis | Prompt=undefined...
+[2026-02-04T08:45:38.847Z] AI Request: Mode=study_plan | Prompt=undefined...
+[2026-02-04T08:45:41.493Z] Raw AI Response: ```json
+{
+  "tasks": [
+    {
+      "id": 1,
+      "task": "Review and respond to important emails",
+...
+[2026-02-04T08:45:43.218Z] Raw AI Response: ```json
+{
+  "resources": [
+    {
+      "title": "Mastering Public Speaking: Overcome Your Fear & Del...
+[2026-02-04T08:45:43.918Z] Raw AI Response: ```json
+{
+  "plan": [
+    {
+      "week": "Week 1",
+      "topic": "Algebraic Functions & Equation S...
+[2026-02-04T08:45:53.374Z] Raw AI Response: Okay, let's break down your performance based on the provided data.
+
+---
+
+### **Performance Analysis...
+[2026-02-04T08:51:36.063Z] AI Request: Mode=daily_tasks | Prompt=undefined...
+[2026-02-04T08:51:36.085Z] AI Request: Mode=study_plan | Prompt=undefined...
+[2026-02-04T08:51:36.091Z] AI Request: Mode=study_resources | Prompt=undefined...
+[2026-02-04T08:51:36.097Z] AI Request: Mode=performance_analysis | Prompt=undefined...
+[2026-02-04T08:51:39.653Z] Raw AI Response: Please provide your "weak topics" so I can suggest relevant learning resources.
+
+For example, if you...
+[2026-02-04T08:51:40.539Z] Raw AI Response: ```json
+{
+  "tasks": [
+    {
+      "id": 1,
+      "task": "Review and prioritize today's work tasks"...
+[2026-02-04T08:51:41.310Z] Raw AI Response: ```json
+{
+  "plan": [
+    {
+      "week": "Week 1",
+      "topic": "Critical Thinking & Logical Reas...
+[2026-02-04T08:51:50.366Z] Raw AI Response: Here's an analysis of your performance, identifying strengths and weaknesses, followed by personaliz...
+[2026-02-04T08:53:27.772Z] getMe called for UserID: 69513178bcd6875cbbfbd58f
+[2026-02-04T08:53:33.806Z] AI Request: Mode=daily_tasks | Prompt=undefined...
+[2026-02-04T08:53:33.838Z] AI Request: Mode=study_resources | Prompt=undefined...
+[2026-02-04T08:53:33.854Z] AI Request: Mode=performance_analysis | Prompt=undefined...
+[2026-02-04T08:53:33.860Z] AI Request: Mode=study_plan | Prompt=undefined...
+[2026-02-04T08:53:37.705Z] Raw AI Response: ```json
+{
+  "tasks": [
+    {
+      "id": 1,
+      "task": "Review and respond to all unread emails",...
+[2026-02-04T08:53:38.206Z] Raw AI Response: ```json
+{
+  "resources": [
+    {
+      "title": "Mastering Time Management: The Pomodoro Technique",...
+[2026-02-04T08:53:40.917Z] Raw AI Response: ```json
+{
+  "plan": [
+    {
+      "week": "Week 1",
+      "topic": "Foundation Reinforcement & Diagn...
+[2026-02-04T08:53:52.336Z] Raw AI Response: Based on your student profile, here's a personalized analysis, identification of weaknesses and stre...
+[2026-02-04T08:59:47.888Z] AI Request: Mode=daily_tasks | Prompt=undefined...
+[2026-02-04T08:59:47.913Z] AI Request: Mode=study_plan | Prompt=undefined...
+[2026-02-04T08:59:47.926Z] AI Request: Mode=study_resources | Prompt=undefined...
+[2026-02-04T08:59:47.935Z] AI Request: Mode=performance_analysis | Prompt=undefined...
+[2026-02-04T08:59:51.904Z] Raw AI Response: ```json
+{
+  "tasks": [
+    {
+      "id": 1,
+      "task": "Review and prioritize emails for tomorrow...
+[2026-02-04T08:59:52.931Z] Raw AI Response: ```json
+{
+  "resources": [
+    {
+      "title": "Understanding Linked Lists: A Visual Introduction",...
+[2026-02-04T08:59:54.209Z] Raw AI Response: ```json
+{
+  "plan": [
+    {
+      "week": "Week 1",
+      "topic": "Mastering Active Recall & Spaced...
+[2026-02-04T09:00:02.782Z] Raw AI Response: This is a fascinating profile, highlighting a common challenge: **strong theoretical understanding w...
+[2026-02-04T09:00:53.161Z] AI Request: Mode=mocktest_questions | Prompt=Full Stack Development...
+[2026-02-04T09:01:26.119Z] Gemini API Error: undefined - "Error"
+[2026-02-04T09:11:12.713Z] AI Request: Mode=mocktest_questions | Prompt=Full Stack Development...
+[2026-02-04T09:11:28.357Z] Raw AI Response: ```json
+{
+  "sections": [
+    {
+      "title": "Aptitude",
+      "questions": 5,
+      "duration": 1...
+[2026-02-04T09:11:35.768Z] Login Attempt: zmart@gmail.com | Password: 123456
+[2026-02-04T09:11:35.929Z] Match Result: true
+[2026-02-04T09:11:40.789Z] Login Attempt: zmart@gmail.com | Password: 123456
+[2026-02-04T09:11:40.980Z] Match Result: true
+[2026-02-04T09:11:42.540Z] getCompanyJobs User: 693e8f1830c4967a7f4402e3 Company: 693e8f1830c4967a7f4402e1
+[2026-02-04T09:11:42.552Z] Found 1 jobs.
+[2026-02-04T09:12:08.710Z] getCompanyJobs User: 693e8f1830c4967a7f4402e3 Company: 693e8f1830c4967a7f4402e1
+[2026-02-04T09:12:08.720Z] Found 1 jobs.
+[2026-02-04T09:28:48.524Z] Login Attempt: ait@gmail.com | Password: 123456
+[2026-02-04T09:28:48.530Z] User NOT FOUND: ait@gmail.com
+[2026-02-04T09:29:03.662Z] Login Attempt: atria@example.com | Password: 123456
+[2026-02-04T09:29:03.840Z] Match Result: true
+[2026-02-04T09:33:31.676Z] AI Request: Mode=coding | Prompt=Arrays Medium...
+[2026-02-04T09:33:57.495Z] Gemini API Error: undefined - "Error"
+[2026-02-04T09:34:04.510Z] AI Request: Mode=coding | Prompt=Arrays Medium...
+[2026-02-04T09:34:32.428Z] Raw AI Response: {
+  "title": "Maximum Sum Subarray with At Most K Distinct Elements",
+  "description": "Given an int...
+[2026-02-04T09:46:45.137Z] getCompanyJobs User: 693e8f1830c4967a7f4402e3 Company: 693e8f1830c4967a7f4402e1
+[2026-02-04T09:46:45.153Z] Found 1 jobs.
+[2026-02-04T09:56:08.234Z] getCompanyJobs User: 693e8f1830c4967a7f4402e3 Company: 693e8f1830c4967a7f4402e1
+[2026-02-04T09:56:08.258Z] Found 1 jobs.
+[2026-02-04T10:01:51.454Z] Login Attempt: zmart@gmail.com | Password: 123456
+[2026-02-04T10:01:51.645Z] Match Result: true
+[2026-02-04T10:01:57.027Z] Login Attempt: zmart@gmail.com | Password: 123456
+[2026-02-04T10:01:57.191Z] Match Result: true
+[2026-02-04T10:03:08.123Z] getCompanyJobs User: 693e8f1830c4967a7f4402e3 Company: 693e8f1830c4967a7f4402e1
+[2026-02-04T10:03:08.134Z] Found 1 jobs.
+[2026-02-04T10:05:23.172Z] getCompanyJobs User: 693e8f1830c4967a7f4402e3 Company: 693e8f1830c4967a7f4402e1
+[2026-02-04T10:05:23.183Z] Found 1 jobs.
+[2026-02-04T10:10:22.719Z] getCompanyJobs User: 693e8f1830c4967a7f4402e3 Company: 693e8f1830c4967a7f4402e1
+[2026-02-04T10:10:22.743Z] Found 1 jobs.
+[2026-02-04T11:59:21.685Z] Login Attempt: zmart@gmail.com | Password: 123456
+[2026-02-04T11:59:21.865Z] Match Result: true
+[2026-02-04T11:59:24.099Z] getCompanyJobs User: 693e8f1830c4967a7f4402e3 Company: 693e8f1830c4967a7f4402e1
+[2026-02-04T11:59:24.114Z] Found 1 jobs.
+[2026-02-04T11:59:39.711Z] Login Attempt: atria@example.com | Password: 123456
+[2026-02-04T11:59:39.884Z] Match Result: true
+[2026-02-04T12:25:25.814Z] getMe called for UserID: 69513178bcd6875cbbfbd58f
+[2026-02-04T12:26:29.864Z] getMe called for UserID: 69513178bcd6875cbbfbd58f
+[2026-02-04T12:27:28.798Z] AI Request: Mode=mocktest_questions | Prompt=Full Stack Development...
+[2026-02-04T12:27:45.020Z] Raw AI Response: ```json
+{
+  "sections": [
+    {
+      "title": "Aptitude",
+      "questions": 5,
+      "duration": 2...
+[2026-02-04T12:34:29.100Z] getCompanyJobs User: 693e8f1830c4967a7f4402e3 Company: 693e8f1830c4967a7f4402e1
+[2026-02-04T12:34:29.119Z] Found 1 jobs.
+[2026-02-04T13:06:41.366Z] getCompanyJobs User: 693e8f1830c4967a7f4402e3 Company: 693e8f1830c4967a7f4402e1
+[2026-02-04T13:06:41.379Z] Found 1 jobs.
+[2026-02-04T13:12:35.107Z] getCompanyJobs User: 693e8f1830c4967a7f4402e3 Company: 693e8f1830c4967a7f4402e1
+[2026-02-04T13:12:35.114Z] Found 1 jobs.
+[2026-02-04T13:16:11.335Z] getCompanyJobs User: 693e8f1830c4967a7f4402e3 Company: 693e8f1830c4967a7f4402e1
+[2026-02-04T13:16:11.341Z] Found 1 jobs.
+[2026-02-04T13:22:49.059Z] getCompanyJobs User: 693e8f1830c4967a7f4402e3 Company: 693e8f1830c4967a7f4402e1
+[2026-02-04T13:22:49.068Z] Found 1 jobs.
+[2026-02-04T13:32:45.267Z] getCompanyJobs User: 693e8f1830c4967a7f4402e3 Company: 693e8f1830c4967a7f4402e1
+[2026-02-04T13:32:45.274Z] Found 1 jobs.
+[2026-02-04T13:34:39.062Z] getCompanyJobs User: 693e8f1830c4967a7f4402e3 Company: 693e8f1830c4967a7f4402e1
+[2026-02-04T13:34:39.068Z] Found 1 jobs.
+[2026-02-04T13:39:57.640Z] getCompanyJobs User: 693e8f1830c4967a7f4402e3 Company: 693e8f1830c4967a7f4402e1
+[2026-02-04T13:39:57.649Z] Found 1 jobs.
+[2026-02-04T13:44:44.491Z] getCompanyJobs User: 693e8f1830c4967a7f4402e3 Company: 693e8f1830c4967a7f4402e1
+[2026-02-04T13:44:44.497Z] Found 1 jobs.
+[2026-02-04T13:45:21.275Z] getCompanyJobs User: 693e8f1830c4967a7f4402e3 Company: 693e8f1830c4967a7f4402e1
+[2026-02-04T13:45:21.284Z] Found 1 jobs.
+[2026-02-04T13:48:22.141Z] getCompanyJobs User: 693e8f1830c4967a7f4402e3 Company: 693e8f1830c4967a7f4402e1
+[2026-02-04T13:48:22.152Z] Found 1 jobs.
+[2026-02-04T13:54:13.406Z] getCompanyJobs User: 693e8f1830c4967a7f4402e3 Company: 693e8f1830c4967a7f4402e1
+[2026-02-04T13:54:13.415Z] Found 1 jobs.
+[2026-02-04T14:49:12.865Z] getCompanyJobs User: 693e8f1830c4967a7f4402e3 Company: 693e8f1830c4967a7f4402e1
+[2026-02-04T14:49:12.871Z] Found 1 jobs.
+[2026-02-04T14:50:04.750Z] Login Attempt: zmart@gmail.com | Password: 123456
+[2026-02-04T14:50:04.918Z] Match Result: true
+[2026-02-04T14:50:06.482Z] getCompanyJobs User: 693e8f1830c4967a7f4402e3 Company: 693e8f1830c4967a7f4402e1
+[2026-02-04T14:50:06.488Z] Found 1 jobs.
+[2026-02-04T14:54:49.585Z] getCompanyJobs User: 693e8f1830c4967a7f4402e3 Company: 693e8f1830c4967a7f4402e1
+[2026-02-04T14:54:49.595Z] Found 1 jobs.
+[2026-02-04T15:00:23.987Z] getCompanyJobs User: 693e8f1830c4967a7f4402e3 Company: 693e8f1830c4967a7f4402e1
+[2026-02-04T15:00:23.993Z] Found 1 jobs.
+[2026-02-04T15:01:23.904Z] getMe called for UserID: 69513178bcd6875cbbfbd58f
+[2026-02-04T15:02:25.335Z] Login Attempt: zmart@gmail.com | Password: 123456
+[2026-02-04T15:02:25.466Z] Match Result: true
+[2026-02-04T15:02:32.931Z] Login Attempt: zmart@gmail.com | Password: 123456
+[2026-02-04T15:02:33.063Z] Match Result: true
+[2026-02-04T15:02:33.964Z] Login Attempt: zmart@gmail.com | Password: 123456
+[2026-02-04T15:02:34.116Z] Match Result: true
+[2026-02-04T15:02:37.294Z] Login Attempt: zmart@gmail.com | Password: 123456
+[2026-02-04T15:02:37.435Z] Match Result: true
+[2026-02-04T15:02:38.694Z] Login Attempt: zmart@gmail.com | Password: 123456
+[2026-02-04T15:02:38.849Z] Match Result: true
+[2026-02-04T15:02:39.006Z] getCompanyJobs User: 693e8f1830c4967a7f4402e3 Company: 693e8f1830c4967a7f4402e1
+[2026-02-04T15:02:39.015Z] Found 1 jobs.
+[2026-02-04T15:05:58.337Z] getCompanyJobs User: 693e8f1830c4967a7f4402e3 Company: 693e8f1830c4967a7f4402e1
+[2026-02-04T15:05:58.347Z] Found 1 jobs.
+[2026-02-04T15:06:29.374Z] getCompanyJobs User: 693e8f1830c4967a7f4402e3 Company: 693e8f1830c4967a7f4402e1
+[2026-02-04T15:06:29.382Z] Found 1 jobs.
+[2026-02-04T15:11:54.624Z] Login Attempt: zmart@gmail.com | Password: 123456
+[2026-02-04T15:11:54.775Z] Match Result: true
+[2026-02-04T15:11:56.340Z] getCompanyJobs User: 693e8f1830c4967a7f4402e3 Company: 693e8f1830c4967a7f4402e1
+[2026-02-04T15:11:56.351Z] Found 1 jobs.
+[2026-02-04T15:12:36.660Z] Login Attempt: atria@example.com | Password: 123456
+[2026-02-04T15:12:36.780Z] Match Result: true
+[2026-02-04T15:40:46.484Z] getMe called for UserID: 69513178bcd6875cbbfbd58f
+[2026-02-04T15:40:59.160Z] getCompanyJobs User: 693e8f1830c4967a7f4402e3 Company: 693e8f1830c4967a7f4402e1
+[2026-02-04T15:40:59.173Z] Found 1 jobs.
+[2026-02-04T15:49:54.007Z] Login Attempt: zmart@gmail.com | Password: 123456
+[2026-02-04T15:49:54.254Z] Match Result: true
+[2026-02-04T15:49:55.853Z] getCompanyJobs User: 693e8f1830c4967a7f4402e3 Company: 693e8f1830c4967a7f4402e1
+[2026-02-04T15:49:55.872Z] Found 1 jobs.
+[2026-02-04T15:55:08.487Z] getCompanyJobs User: 693e8f1830c4967a7f4402e3 Company: 693e8f1830c4967a7f4402e1
+[2026-02-04T15:55:08.500Z] Found 1 jobs.
+[2026-02-04T16:00:42.272Z] getCompanyJobs User: 693e8f1830c4967a7f4402e3 Company: 693e8f1830c4967a7f4402e1
+[2026-02-04T16:00:42.284Z] Found 1 jobs.
+[2026-02-04T16:00:44.215Z] getCompanyJobs User: 693e8f1830c4967a7f4402e3 Company: 693e8f1830c4967a7f4402e1
+[2026-02-04T16:00:44.223Z] Found 1 jobs.
+[2026-02-04T16:02:25.441Z] getCompanyJobs User: 693e8f1830c4967a7f4402e3 Company: 693e8f1830c4967a7f4402e1
+[2026-02-04T16:02:25.451Z] Found 1 jobs.
+[2026-02-04T16:05:39.246Z] getCompanyJobs User: 693e8f1830c4967a7f4402e3 Company: 693e8f1830c4967a7f4402e1
+[2026-02-04T16:05:39.251Z] Found 1 jobs.
+[2026-02-04T16:07:42.193Z] getCompanyJobs User: 693e8f1830c4967a7f4402e3 Company: 693e8f1830c4967a7f4402e1
+[2026-02-04T16:07:42.201Z] Found 1 jobs.
+[2026-02-04T16:08:27.160Z] getCompanyJobs User: 693e8f1830c4967a7f4402e3 Company: 693e8f1830c4967a7f4402e1
+[2026-02-04T16:08:27.170Z] Found 1 jobs.
+[2026-02-04T16:08:42.838Z] getCompanyJobs User: 693e8f1830c4967a7f4402e3 Company: 693e8f1830c4967a7f4402e1
+[2026-02-04T16:08:42.848Z] Found 1 jobs.
+[2026-02-04T16:10:10.171Z] Login Attempt: atria@example.com | Password: 123456
+[2026-02-04T16:10:10.374Z] Match Result: true
+[2026-02-04T16:10:11.254Z] getCompanyJobs User: 693e8f1830c4967a7f4402e3 Company: 693e8f1830c4967a7f4402e1
+[2026-02-04T16:10:11.267Z] Found 1 jobs.
+[2026-02-04T16:13:58.246Z] getCompanyJobs User: 693e8f1830c4967a7f4402e3 Company: 693e8f1830c4967a7f4402e1
+[2026-02-04T16:13:58.260Z] Found 1 jobs.
+[2026-02-04T16:14:00.240Z] getCompanyJobs User: 693e8f1830c4967a7f4402e3 Company: 693e8f1830c4967a7f4402e1
+[2026-02-04T16:14:00.249Z] Found 1 jobs.
+[2026-02-04T16:14:06.217Z] getCompanyJobs User: 693e8f1830c4967a7f4402e3 Company: 693e8f1830c4967a7f4402e1
+[2026-02-04T16:14:06.225Z] Found 1 jobs.
+[2026-02-04T16:15:24.256Z] getCompanyJobs User: 693e8f1830c4967a7f4402e3 Company: 693e8f1830c4967a7f4402e1
+[2026-02-04T16:15:24.263Z] Found 1 jobs.
+[2026-02-04T16:15:42.191Z] getCompanyJobs User: 693e8f1830c4967a7f4402e3 Company: 693e8f1830c4967a7f4402e1
+[2026-02-04T16:15:42.199Z] Found 1 jobs.
+[2026-02-04T16:16:31.298Z] AI Request: Mode=mocktest_questions | Prompt=Full Stack Development...
+[2026-02-04T16:16:32.007Z] Gemini API Error: 429 - {"error":{"code":429,"message":"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-2.5-flash\nPlease retry in 28.454082759s.","status":"RESOURCE_EXHAUSTED","details":[{"@type":"type.googleapis.com/google.rpc.Help","links":[{"description":"Learn more about Gemini API quotas","url":"https://ai.google.dev/gemini-api/docs/rate-limits"}]},{"@type":"type.googleapis.com/google.rpc.QuotaFailure","violations":[{"quotaMetric":"generativelanguage.googleapis.com/generate_content_free_tier_requests","quotaId":"GenerateRequestsPerDayPerProjectPerModel-FreeTier","quotaDimensions":{"location":"global","model":"gemini-2.5-flash"},"quotaValue":"20"}]},{"@type":"type.googleapis.com/google.rpc.RetryInfo","retryDelay":"28s"}]}}
+[2026-02-04T16:17:43.108Z] getMe called for UserID: 69513178bcd6875cbbfbd58f
+[2026-02-04T16:21:33.247Z] getMe called for UserID: 69513178bcd6875cbbfbd58f
+[2026-02-04T16:23:05.829Z] getCompanyJobs User: 693e8f1830c4967a7f4402e3 Company: 693e8f1830c4967a7f4402e1
+[2026-02-04T16:23:05.837Z] Found 0 jobs.
+[2026-02-04T16:23:37.007Z] getMe called for UserID: 69513178bcd6875cbbfbd58f
+[2026-02-04T16:25:34.553Z] getMe called for UserID: 69513178bcd6875cbbfbd58f
+[2026-02-04T16:29:21.436Z] getMe called for UserID: 69513178bcd6875cbbfbd58f
+[2026-02-04T16:30:09.105Z] getMe called for UserID: 69513178bcd6875cbbfbd58f
+[2026-02-04T17:31:52.842Z] AI Request: Mode=daily_tasks | Prompt=undefined...
+[2026-02-04T17:31:52.885Z] AI Request: Mode=study_plan | Prompt=undefined...
+[2026-02-04T17:31:52.893Z] AI Request: Mode=study_resources | Prompt=undefined...
+[2026-02-04T17:31:52.900Z] AI Request: Mode=performance_analysis | Prompt=undefined...
+[2026-02-04T17:31:54.002Z] Gemini API Error: 429 - {"error":{"code":429,"message":"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-2.5-flash\nPlease retry in 6.600616273s.","status":"RESOURCE_EXHAUSTED","details":[{"@type":"type.googleapis.com/google.rpc.Help","links":[{"description":"Learn more about Gemini API quotas","url":"https://ai.google.dev/gemini-api/docs/rate-limits"}]},{"@type":"type.googleapis.com/google.rpc.QuotaFailure","violations":[{"quotaMetric":"generativelanguage.googleapis.com/generate_content_free_tier_requests","quotaId":"GenerateRequestsPerDayPerProjectPerModel-FreeTier","quotaDimensions":{"model":"gemini-2.5-flash","location":"global"},"quotaValue":"20"}]},{"@type":"type.googleapis.com/google.rpc.RetryInfo","retryDelay":"6s"}]}}
+[2026-02-04T17:31:54.014Z] Gemini API Error: 429 - {"error":{"code":429,"message":"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-2.5-flash\nPlease retry in 6.592312169s.","status":"RESOURCE_EXHAUSTED","details":[{"@type":"type.googleapis.com/google.rpc.Help","links":[{"description":"Learn more about Gemini API quotas","url":"https://ai.google.dev/gemini-api/docs/rate-limits"}]},{"@type":"type.googleapis.com/google.rpc.QuotaFailure","violations":[{"quotaMetric":"generativelanguage.googleapis.com/generate_content_free_tier_requests","quotaId":"GenerateRequestsPerDayPerProjectPerModel-FreeTier","quotaDimensions":{"location":"global","model":"gemini-2.5-flash"},"quotaValue":"20"}]},{"@type":"type.googleapis.com/google.rpc.RetryInfo","retryDelay":"6s"}]}}
+[2026-02-04T17:31:54.019Z] Gemini API Error: 429 - {"error":{"code":429,"message":"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-2.5-flash\nPlease retry in 6.584920976s.","status":"RESOURCE_EXHAUSTED","details":[{"@type":"type.googleapis.com/google.rpc.Help","links":[{"description":"Learn more about Gemini API quotas","url":"https://ai.google.dev/gemini-api/docs/rate-limits"}]},{"@type":"type.googleapis.com/google.rpc.QuotaFailure","violations":[{"quotaMetric":"generativelanguage.googleapis.com/generate_content_free_tier_requests","quotaId":"GenerateRequestsPerDayPerProjectPerModel-FreeTier","quotaDimensions":{"location":"global","model":"gemini-2.5-flash"},"quotaValue":"20"}]},{"@type":"type.googleapis.com/google.rpc.RetryInfo","retryDelay":"6s"}]}}
+[2026-02-04T17:31:57.268Z] Raw AI Response: ```json
+{
+  "plan": [
+    {
+      "week": "Week 1",
+      "topic": "Algebraic Foundations & Problem ...
+[2026-02-04T17:37:11.811Z] AI Request: Mode=mocktest_questions | Prompt=Full Stack Development...
+[2026-02-04T17:37:12.771Z] Gemini API Error: 429 - {"error":{"code":429,"message":"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-2.5-flash\nPlease retry in 47.892292051s.","status":"RESOURCE_EXHAUSTED","details":[{"@type":"type.googleapis.com/google.rpc.Help","links":[{"description":"Learn more about Gemini API quotas","url":"https://ai.google.dev/gemini-api/docs/rate-limits"}]},{"@type":"type.googleapis.com/google.rpc.QuotaFailure","violations":[{"quotaMetric":"generativelanguage.googleapis.com/generate_content_free_tier_requests","quotaId":"GenerateRequestsPerDayPerProjectPerModel-FreeTier","quotaDimensions":{"model":"gemini-2.5-flash","location":"global"},"quotaValue":"20"}]},{"@type":"type.googleapis.com/google.rpc.RetryInfo","retryDelay":"47s"}]}}
+[2026-02-04T17:43:33.163Z] getCompanyJobs User: 693e8f1830c4967a7f4402e3 Company: 693e8f1830c4967a7f4402e1
+[2026-02-04T17:43:33.176Z] Found 0 jobs.
+[2026-02-04T17:47:41.232Z] getCompanyJobs User: 693e8f1830c4967a7f4402e3 Company: 693e8f1830c4967a7f4402e1
+[2026-02-04T17:47:41.240Z] Found 0 jobs.
+[2026-02-04T17:49:15.225Z] getCompanyJobs User: 693e8f1830c4967a7f4402e3 Company: 693e8f1830c4967a7f4402e1
+[2026-02-04T17:49:15.233Z] Found 0 jobs.
+[2026-02-04T17:58:17.068Z] getCompanyJobs User: 693e8f1830c4967a7f4402e3 Company: 693e8f1830c4967a7f4402e1
+[2026-02-04T17:58:17.076Z] Found 0 jobs.
+[2026-02-04T18:00:54.131Z] getCompanyJobs User: 693e8f1830c4967a7f4402e3 Company: 693e8f1830c4967a7f4402e1
+[2026-02-04T18:00:54.146Z] Found 0 jobs.
+[2026-02-04T18:04:51.654Z] getCompanyJobs User: 693e8f1830c4967a7f4402e3 Company: 693e8f1830c4967a7f4402e1
+[2026-02-04T18:04:51.667Z] Found 0 jobs.
+[2026-02-04T18:04:56.103Z] getCompanyJobs User: 693e8f1830c4967a7f4402e3 Company: 693e8f1830c4967a7f4402e1
+[2026-02-04T18:04:56.113Z] Found 0 jobs.
+[2026-02-04T18:04:56.503Z] getCompanyJobs User: 693e8f1830c4967a7f4402e3 Company: 693e8f1830c4967a7f4402e1
+[2026-02-04T18:04:56.515Z] Found 0 jobs.
+[2026-02-04T18:04:56.967Z] getCompanyJobs User: 693e8f1830c4967a7f4402e3 Company: 693e8f1830c4967a7f4402e1
+[2026-02-04T18:04:56.978Z] Found 0 jobs.
+[2026-02-04T18:04:57.430Z] getCompanyJobs User: 693e8f1830c4967a7f4402e3 Company: 693e8f1830c4967a7f4402e1
+[2026-02-04T18:04:57.439Z] Found 0 jobs.
+[2026-02-04T18:07:02.193Z] getCompanyJobs User: 693e8f1830c4967a7f4402e3 Company: 693e8f1830c4967a7f4402e1
+[2026-02-04T18:07:02.209Z] Found 1 jobs.
+[2026-02-04T18:08:28.355Z] getCompanyJobs User: 693e8f1830c4967a7f4402e3 Company: 693e8f1830c4967a7f4402e1
+[2026-02-04T18:08:28.366Z] Found 1 jobs.
+[2026-02-04T18:15:49.862Z] getCompanyJobs User: 693e8f1830c4967a7f4402e3 Company: 693e8f1830c4967a7f4402e1
+[2026-02-04T18:15:49.881Z] Found 1 jobs.
+[2026-02-04T18:37:16.670Z] Login Attempt: zmart@gmail.com | Password: 123456
+[2026-02-04T18:37:16.872Z] Match Result: true
+[2026-02-04T18:37:18.437Z] getCompanyJobs User: 693e8f1830c4967a7f4402e3 Company: 693e8f1830c4967a7f4402e1
+[2026-02-04T18:37:18.450Z] Found 1 jobs.
+[2026-02-04T18:42:51.660Z] getCompanyJobs User: 693e8f1830c4967a7f4402e3 Company: 693e8f1830c4967a7f4402e1
+[2026-02-04T18:42:51.681Z] Found 1 jobs.
+[2026-02-04T18:50:13.934Z] Login Attempt: admin1770231013583@company.com | Password: password123
+[2026-02-04T18:50:14.087Z] Match Result: true
+[2026-02-04T18:50:14.106Z] Login Attempt: student1770231013583@test.com | Password: password123
+[2026-02-04T18:50:14.224Z] Match Result: true
+[2026-02-04T18:51:13.333Z] Login Attempt: zmart@gmail.com | Password: 123456
+[2026-02-04T18:51:13.570Z] Match Result: true
+[2026-02-04T18:51:15.171Z] getCompanyJobs User: 693e8f1830c4967a7f4402e3 Company: 693e8f1830c4967a7f4402e1
+[2026-02-04T18:51:15.189Z] Found 1 jobs.
+[2026-02-04T18:51:31.932Z] getCompanyJobs User: 693e8f1830c4967a7f4402e3 Company: 693e8f1830c4967a7f4402e1
+[2026-02-04T18:51:31.945Z] Found 1 jobs.
+[2026-02-04T18:53:45.432Z] getCompanyJobs User: 693e8f1830c4967a7f4402e3 Company: 693e8f1830c4967a7f4402e1
+[2026-02-04T18:53:45.442Z] Found 1 jobs.
+[2026-02-04T18:54:06.139Z] getCompanyJobs User: 693e8f1830c4967a7f4402e3 Company: 693e8f1830c4967a7f4402e1
+[2026-02-04T18:54:06.151Z] Found 1 jobs.
+[2026-02-04T18:55:45.705Z] getCompanyJobs User: 693e8f1830c4967a7f4402e3 Company: 693e8f1830c4967a7f4402e1
+[2026-02-04T18:55:45.715Z] Found 1 jobs.
+[2026-02-04T18:56:52.008Z] getCompanyJobs User: 693e8f1830c4967a7f4402e3 Company: 693e8f1830c4967a7f4402e1
+[2026-02-04T18:56:52.019Z] Found 1 jobs.
+[2026-02-04T18:58:08.213Z] getCompanyJobs User: 693e8f1830c4967a7f4402e3 Company: 693e8f1830c4967a7f4402e1
+[2026-02-04T18:58:08.222Z] Found 1 jobs.
+[2026-02-04T18:58:10.183Z] getCompanyJobs User: 693e8f1830c4967a7f4402e3 Company: 693e8f1830c4967a7f4402e1
+[2026-02-04T18:58:10.189Z] Found 1 jobs.
+[2026-02-04T18:58:47.106Z] getCompanyJobs User: 693e8f1830c4967a7f4402e3 Company: 693e8f1830c4967a7f4402e1
+[2026-02-04T18:58:47.117Z] Found 1 jobs.
+[2026-02-04T18:59:57.082Z] getCompanyJobs User: 693e8f1830c4967a7f4402e3 Company: 693e8f1830c4967a7f4402e1
+[2026-02-04T18:59:57.091Z] Found 1 jobs.
+[2026-02-04T18:59:59.103Z] getCompanyJobs User: 693e8f1830c4967a7f4402e3 Company: 693e8f1830c4967a7f4402e1
+[2026-02-04T18:59:59.107Z] Found 1 jobs.
+[2026-02-04T19:01:40.794Z] getCompanyJobs User: 693e8f1830c4967a7f4402e3 Company: 693e8f1830c4967a7f4402e1
+[2026-02-04T19:01:40.801Z] Found 1 jobs.
+[2026-02-04T19:02:27.094Z] getCompanyJobs User: 693e8f1830c4967a7f4402e3 Company: 693e8f1830c4967a7f4402e1
+[2026-02-04T19:02:27.120Z] Found 1 jobs.
+[2026-02-04T19:03:19.235Z] getCompanyJobs User: 693e8f1830c4967a7f4402e3 Company: 693e8f1830c4967a7f4402e1
+[2026-02-04T19:03:19.244Z] Found 1 jobs.
+[2026-02-04T19:03:23.219Z] getCompanyJobs User: 693e8f1830c4967a7f4402e3 Company: 693e8f1830c4967a7f4402e1
+[2026-02-04T19:03:23.228Z] Found 1 jobs.
+[2026-02-04T19:03:57.535Z] getCompanyJobs User: 693e8f1830c4967a7f4402e3 Company: 693e8f1830c4967a7f4402e1
+[2026-02-04T19:03:57.544Z] Found 1 jobs.
+[2026-02-04T19:03:58.971Z] getCompanyJobs User: 693e8f1830c4967a7f4402e3 Company: 693e8f1830c4967a7f4402e1
+[2026-02-04T19:03:58.980Z] Found 1 jobs.
+[2026-02-04T19:05:05.009Z] getCompanyJobs User: 693e8f1830c4967a7f4402e3 Company: 693e8f1830c4967a7f4402e1
+[2026-02-04T19:05:05.018Z] Found 1 jobs.
+[2026-02-04T19:05:29.616Z] getCompanyJobs User: 693e8f1830c4967a7f4402e3 Company: 693e8f1830c4967a7f4402e1
+[2026-02-04T19:05:29.629Z] Found 1 jobs.
+[2026-02-04T19:06:55.490Z] Login Attempt: sl_admin1770232015106@test.com | Password: password123
+[2026-02-04T19:06:55.631Z] Match Result: true
+[2026-02-04T19:07:41.333Z] getCompanyJobs User: 693e8f1830c4967a7f4402e3 Company: 693e8f1830c4967a7f4402e1
+[2026-02-04T19:07:41.356Z] Found 1 jobs.
+[2026-02-04T19:07:42.772Z] getCompanyJobs User: 693e8f1830c4967a7f4402e3 Company: 693e8f1830c4967a7f4402e1
+[2026-02-04T19:07:42.786Z] Found 1 jobs.
+[2026-02-04T19:07:44.202Z] getCompanyJobs User: 693e8f1830c4967a7f4402e3 Company: 693e8f1830c4967a7f4402e1
+[2026-02-04T19:07:44.216Z] Found 1 jobs.
+[2026-02-04T19:07:59.117Z] getCompanyJobs User: 693e8f1830c4967a7f4402e3 Company: 693e8f1830c4967a7f4402e1
+[2026-02-04T19:07:59.126Z] Found 1 jobs.
+[2026-02-04T19:08:03.236Z] getCompanyJobs User: 693e8f1830c4967a7f4402e3 Company: 693e8f1830c4967a7f4402e1
+[2026-02-04T19:08:03.244Z] Found 1 jobs.
+[2026-02-04T19:08:05.773Z] getCompanyJobs User: 693e8f1830c4967a7f4402e3 Company: 693e8f1830c4967a7f4402e1
+[2026-02-04T19:08:05.786Z] Found 1 jobs.
+[2026-02-04T19:08:23.675Z] getCompanyJobs User: 693e8f1830c4967a7f4402e3 Company: 693e8f1830c4967a7f4402e1
+[2026-02-04T19:08:23.683Z] Found 1 jobs.
+[2026-02-04T19:08:30.455Z] getCompanyJobs User: 693e8f1830c4967a7f4402e3 Company: 693e8f1830c4967a7f4402e1
+[2026-02-04T19:08:30.467Z] Found 1 jobs.
+[2026-02-04T19:12:05.237Z] AI Request: Mode=mocktest_questions | Prompt=Full Stack Development...
+[2026-02-04T19:12:23.400Z] Raw AI Response: ```json
+{
+  "sections": [
+    {
+      "title": "Aptitude",
+      "questions": 5,
+      "duration": 1...
+[2026-02-04T19:17:15.471Z] Login Attempt: atria@example.com | Password: 123456
+[2026-02-04T19:17:15.687Z] Match Result: true
+[2026-02-04T19:28:45.344Z] Gemini API Error: 429 - {"error":{"code":429,"message":"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-2.5-flash\nPlease retry in 15.546155796s.","status":"RESOURCE_EXHAUSTED","details":[{"@type":"type.googleapis.com/google.rpc.Help","links":[{"description":"Learn more about Gemini API quotas","url":"https://ai.google.dev/gemini-api/docs/rate-limits"}]},{"@type":"type.googleapis.com/google.rpc.QuotaFailure","violations":[{"quotaMetric":"generativelanguage.googleapis.com/generate_content_free_tier_requests","quotaId":"GenerateRequestsPerDayPerProjectPerModel-FreeTier","quotaDimensions":{"location":"global","model":"gemini-2.5-flash"},"quotaValue":"20"}]},{"@type":"type.googleapis.com/google.rpc.RetryInfo","retryDelay":"15s"}]}}
+[2026-02-04T19:32:12.943Z] Gemini API Error: payload is not defined
+[2026-02-04T19:33:05.955Z] Gemini API Error: AI Error: models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+[2026-02-04T19:37:10.210Z] Gemini API Error: AI Error: models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+[2026-02-04T19:40:04.890Z] Gemini API Error: AI Error: models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+[2026-02-04T19:43:05.715Z] Gemini API Error: AI Rate Limit Exceeded on ALL available models.
+[2026-02-04T19:45:33.062Z] Gemini API Error: AI Error: models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+[2026-02-04T19:46:26.983Z] AI Request: Mode=daily_tasks | Prompt=undefined...
+[2026-02-04T19:46:27.011Z] AI Request: Mode=study_plan | Prompt=undefined...
+[2026-02-04T19:46:27.022Z] AI Request: Mode=study_resources | Prompt=undefined...
+[2026-02-04T19:46:27.032Z] AI Request: Mode=performance_analysis | Prompt=undefined...
+[2026-02-04T19:46:28.067Z] Gemini API Error: AI Error: models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+[2026-02-04T19:46:28.124Z] Gemini API Error: AI Error: models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+[2026-02-04T19:46:28.136Z] Gemini API Error: AI Error: models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+[2026-02-04T19:46:28.146Z] Gemini API Error: AI Error: API key expired. Please renew the API key.
+[2026-02-04T19:46:45.178Z] AI Request: Mode=daily_tasks | Prompt=undefined...
+[2026-02-04T19:46:45.200Z] AI Request: Mode=study_plan | Prompt=undefined...
+[2026-02-04T19:46:45.208Z] AI Request: Mode=study_resources | Prompt=undefined...
+[2026-02-04T19:46:45.218Z] AI Request: Mode=performance_analysis | Prompt=undefined...
+[2026-02-04T19:46:45.904Z] Gemini API Error: AI Error: models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+[2026-02-04T19:46:46.014Z] Gemini API Error: AI Error: models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+[2026-02-04T19:46:46.021Z] Gemini API Error: AI Error: models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+[2026-02-04T19:46:46.195Z] Gemini API Error: AI Error: models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+[2026-02-04T19:46:49.109Z] AI Request: Mode=mentorship | Prompt=hi...
+[2026-02-04T19:46:50.001Z] Gemini API Error: AI Error: models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+[2026-02-04T19:47:27.548Z] AI Request: Mode=daily_tasks | Prompt=undefined...
+[2026-02-04T19:47:27.582Z] AI Request: Mode=study_plan | Prompt=undefined...
+[2026-02-04T19:47:27.592Z] AI Request: Mode=study_resources | Prompt=undefined...
+[2026-02-04T19:47:27.598Z] AI Request: Mode=performance_analysis | Prompt=undefined...
+[2026-02-04T19:47:28.233Z] Gemini API Error: AI Rate Limit Exceeded on ALL available models.
+[2026-02-04T19:47:28.238Z] Gemini API Error: AI Rate Limit Exceeded on ALL available models.
+[2026-02-04T19:47:28.260Z] Gemini API Error: AI Rate Limit Exceeded on ALL available models.
+[2026-02-04T19:47:28.386Z] Gemini API Error: AI Rate Limit Exceeded on ALL available models.
+[2026-02-04T19:48:22.555Z] AI Request: Mode=daily_tasks | Prompt=undefined...
+[2026-02-04T19:48:22.588Z] AI Request: Mode=study_plan | Prompt=undefined...
+[2026-02-04T19:48:22.599Z] AI Request: Mode=performance_analysis | Prompt=undefined...
+[2026-02-04T19:48:22.606Z] AI Request: Mode=study_resources | Prompt=undefined...
+[2026-02-04T19:48:23.181Z] Gemini API Error: AI Rate Limit Exceeded on ALL available models.
+[2026-02-04T19:48:23.195Z] Gemini API Error: AI Rate Limit Exceeded on ALL available models.
+[2026-02-04T19:48:23.249Z] Gemini API Error: AI Rate Limit Exceeded on ALL available models.
+[2026-02-04T19:48:23.388Z] Gemini API Error: AI Rate Limit Exceeded on ALL available models.
+[2026-02-04T19:48:28.796Z] AI Request: Mode=chat | Prompt=Explain Binary Search...
+[2026-02-04T19:48:29.356Z] Gemini API Error: AI Rate Limit Exceeded on ALL available models.
+[2026-02-04T19:50:06.325Z] Gemini API Error: Error
+[2026-02-04T19:54:53.146Z] AI Request: Mode=daily_tasks | Prompt=undefined...
+[2026-02-04T19:54:53.178Z] AI Request: Mode=study_plan | Prompt=undefined...
+[2026-02-04T19:54:53.189Z] AI Request: Mode=performance_analysis | Prompt=undefined...
+[2026-02-04T19:54:53.196Z] AI Request: Mode=study_resources | Prompt=undefined...
+[2026-02-04T19:54:54.930Z] Raw AI Response: ```json
+{
+  "tasks": [
+    {
+      "id": 1,
+      "task": "Respond to all pending emails in inbox.",...
+[2026-02-04T19:54:55.157Z] Raw AI Response: ```json
+{
+  "plan": [
+    {
+      "week": "Week 1",
+      "topic": "Advanced Algebra: Quadratic Ineq...
+[2026-02-04T19:54:55.390Z] Raw AI Response: ```json
+{
+  "resources": [
+    {
+      "title": "Introduction to Trigonometric Identities",
+      "t...
+[2026-02-04T19:55:00.213Z] Raw AI Response: Let's break down your performance and create a plan to get you on the path to coding success!
+
+## St...
+[2026-02-04T19:57:12.984Z] Login Attempt: atria@example.com | Password: 123456
+[2026-02-04T19:57:13.185Z] Match Result: true
+[2026-02-04T20:10:48.350Z] Gemini API Error: AI Rate Limit Exceeded on ALL available models.
+[2026-02-04T20:11:24.204Z] Gemini API Error: AI Rate Limit Exceeded on ALL available models.
+[2026-02-04T20:12:30.126Z] Gemini API Error: AI Error: models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+[2026-02-04T20:14:45.080Z] Gemini API Error: AI Error: models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+[2026-02-04T20:15:55.193Z] Gemini API Error: AI Error: models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+[2026-02-04T20:16:51.753Z] Gemini API Error: AI Error: models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+[2026-02-05T03:01:03.524Z] Login Attempt: zmart@gmail.com | Password: 123456
+[2026-02-05T03:01:03.690Z] Match Result: true
+[2026-02-05T03:01:06.501Z] Login Attempt: zmart@gmail.com | Password: 123456
+[2026-02-05T03:01:06.625Z] Match Result: true
+[2026-02-05T03:01:08.199Z] getCompanyJobs User: 693e8f1830c4967a7f4402e3 Company: 693e8f1830c4967a7f4402e1
+[2026-02-05T03:01:08.211Z] Found 1 jobs.
+[2026-02-05T03:02:38.418Z] Login Attempt: atria@example.com | Password: 123456
+[2026-02-05T03:02:38.543Z] Match Result: true
+[2026-02-05T03:03:16.072Z] AI Request: Mode=coding | Prompt=Arrays Medium...
+[2026-02-05T03:03:45.423Z] Raw AI Response: {
+  "title": "Maximum Subarray Sum with One Deletion",
+  "description": "Given an array of integers,...
+[2026-02-05T04:16:55.913Z] Login Attempt: atria@example.com | Password: 123456
+[2026-02-05T04:16:56.066Z] Match Result: true
+[2026-02-05T04:18:02.551Z] Login Attempt: zmart@gmail.com | Password: 123456
+[2026-02-05T04:18:02.682Z] Match Result: true
+[2026-02-05T04:18:07.152Z] Login Attempt: zmart@gmail.com | Password: 123456
+[2026-02-05T04:18:07.286Z] Match Result: true
+[2026-02-05T04:18:08.843Z] getCompanyJobs User: 693e8f1830c4967a7f4402e3 Company: 693e8f1830c4967a7f4402e1
+[2026-02-05T04:18:08.853Z] Found 1 jobs.
+[2026-02-05T04:20:33.960Z] getCompanyJobs User: 693e8f1830c4967a7f4402e3 Company: 693e8f1830c4967a7f4402e1
+[2026-02-05T04:20:33.968Z] Found 1 jobs.
+[2026-02-05T04:22:31.794Z] getCompanyJobs User: 693e8f1830c4967a7f4402e3 Company: 693e8f1830c4967a7f4402e1
+[2026-02-05T04:22:31.805Z] Found 2 jobs.
+[2026-02-05T04:30:42.019Z] Login Attempt: atria@example.com | Password: 123456
+[2026-02-05T04:30:42.170Z] Match Result: true
+[2026-05-14T07:53:05.628Z] AI Request: Mode=daily_tasks | Prompt=undefined...
+[2026-05-14T07:53:05.650Z] AI Request: Mode=performance_analysis | Prompt=undefined...
+[2026-05-14T07:53:05.656Z] AI Request: Mode=study_resources | Prompt=undefined...
+[2026-05-14T07:53:05.669Z] AI Request: Mode=study_plan | Prompt=undefined...
+[2026-05-14T07:53:10.382Z] Raw AI Response: ```json
+{
+  "tasks": [
+    {
+      "id": 1,
+      "task": "Prepare presentation slides for tomorrow'...
+[2026-05-14T07:53:11.198Z] Raw AI Response: ```json
+{
+  "plan": [
+    {
+      "week": "Week 1",
+      "topic": "Advanced Algebra & Problem Solvi...
+[2026-05-14T07:53:11.978Z] Raw AI Response: ```json
+{
+  "resources": [
+    {
+      "title": "Linked Lists: Introduction and Implementation",
+   ...
+[2026-05-14T07:53:17.366Z] Raw AI Response: This is a very interesting profile! Let's break it down.
+
+**Analysis of Performance:**
+
+**Strengths:...
+[2026-05-14T07:53:29.826Z] AI Request: Mode=daily_tasks | Prompt=undefined...
+[2026-05-14T07:53:29.844Z] AI Request: Mode=study_plan | Prompt=undefined...
+[2026-05-14T07:53:29.855Z] AI Request: Mode=study_resources | Prompt=undefined...
+[2026-05-14T07:53:29.866Z] AI Request: Mode=performance_analysis | Prompt=undefined...
+[2026-05-14T07:53:32.805Z] Raw AI Response: ```json
+{
+  "resources": [
+    {
+      "title": "Introduction to Recursion in Python",
+      "type":...
+[2026-05-14T07:53:34.300Z] Raw AI Response: ```json
+{
+  "tasks": [
+    {
+      "id": 1,
+      "task": "Respond to all outstanding emails.",
+    ...
+[2026-05-14T07:53:36.453Z] Raw AI Response: ```json
+{
+  "plan": [
+    {
+      "week": "Week 1",
+      "topic": "Identifying & Shoring Up Foundat...
+[2026-05-14T07:53:42.596Z] Raw AI Response: Here's an analysis of your performance, identifying key areas for improvement and providing actionab...
+[2026-05-14T09:52:08.153Z] getMe called for UserID: 69513178bcd6875cbbfbd58f
+[2026-05-14T09:53:03.816Z] AI Request: Mode=mocktest_questions | Prompt=Full Stack Development...
+[2026-05-14T09:53:14.482Z] Raw AI Response: ```json
+{
+  "sections": [
+    {
+      "title": "Aptitude",
+      "questions": 5,
+      "duration": 1...
+[2026-05-14T09:53:14.485Z] JSON Parse Error: Expected ',' or ']' after array element in JSON at position 183 (line 12 column 6) | Input: ```json
+{
+  "sections": [
+    {
+      "title": "Aptitude",
+      "questions": 5,
+      "duration": 15
+    },
+    {
+      "title": "Technical",
+      "questions": 5,
+      "duration": 15
+    },
+    {
+ ...
+[2026-05-14T09:53:37.570Z] Login Attempt: zmart@gmail.com | Password: 123456
+[2026-05-14T09:53:37.687Z] Match Result: true
+[2026-05-14T09:53:39.223Z] getCompanyJobs User: 693e8f1830c4967a7f4402e3 Company: 693e8f1830c4967a7f4402e1
+[2026-05-14T09:53:39.236Z] Found 2 jobs.
+[2026-05-18T11:56:44.206Z] getMe called for UserID: 69513178bcd6875cbbfbd58f
+[2026-05-18T11:57:11.053Z] Login Attempt: zmart@gmail.com | Password: 123456
+[2026-05-18T11:57:11.193Z] Match Result: true
+[2026-05-18T11:57:12.813Z] getCompanyJobs User: 693e8f1830c4967a7f4402e3 Company: 693e8f1830c4967a7f4402e1
+[2026-05-18T11:57:12.842Z] Found 2 jobs.
+[2026-05-18T11:57:56.670Z] Login Attempt: zmart@gmail.com | Password: 123456
+[2026-05-18T11:57:56.796Z] Match Result: true
+[2026-05-18T11:57:58.395Z] getCompanyJobs User: 693e8f1830c4967a7f4402e3 Company: 693e8f1830c4967a7f4402e1
+[2026-05-18T11:57:58.409Z] Found 2 jobs.
+[2026-05-18T11:59:42.839Z] Login Attempt: atria institute of technology | Password: 123456
+[2026-05-18T11:59:42.843Z] User NOT FOUND: atria institute of technology
+[2026-05-18T11:59:44.608Z] Login Attempt: atria institute of technology | Password: 123456
+[2026-05-18T11:59:44.611Z] User NOT FOUND: atria institute of technology
+[2026-05-18T11:59:45.988Z] Login Attempt: atria institute of technology | Password: 123456
+[2026-05-18T11:59:45.992Z] User NOT FOUND: atria institute of technology
+[2026-05-18T11:59:46.211Z] Login Attempt: atria institute of technology | Password: 123456
+[2026-05-18T11:59:46.214Z] User NOT FOUND: atria institute of technology
+[2026-05-18T11:59:47.783Z] Login Attempt: atria institute of technology | Password: 123456
+[2026-05-18T11:59:47.787Z] User NOT FOUND: atria institute of technology
+[2026-05-18T12:00:15.146Z] Login Attempt: atria institute of technology | Password: 123456
+[2026-05-18T12:00:15.149Z] User NOT FOUND: atria institute of technology
+[2026-05-18T12:00:58.445Z] Login Attempt: atria institute of technology | Password: 123456
+[2026-05-18T12:00:58.448Z] User NOT FOUND: atria institute of technology
+[2026-05-18T12:01:04.030Z] Login Attempt: atria institute of technology | Password: 12345
+[2026-05-18T12:01:04.033Z] User NOT FOUND: atria institute of technology
+[2026-05-18T12:01:05.320Z] Login Attempt: atria institute of technology | Password: 12345
+[2026-05-18T12:01:05.323Z] User NOT FOUND: atria institute of technology
+[2026-05-18T12:01:05.550Z] Login Attempt: atria institute of technology | Password: 12345
+[2026-05-18T12:01:05.553Z] User NOT FOUND: atria institute of technology
+[2026-05-21T12:27:37.122Z] getMe called for UserID: 69513178bcd6875cbbfbd58f
+[2026-05-21T12:30:11.773Z] Login Attempt: zmart@gmail.com | Password: 123456
+[2026-05-21T12:30:11.977Z] Match Result: true
+[2026-05-21T12:30:13.535Z] getCompanyJobs User: 693e8f1830c4967a7f4402e3 Company: 693e8f1830c4967a7f4402e1
+[2026-05-21T12:30:13.558Z] Found 2 jobs.
+[2026-06-21T10:17:27.848Z] getMe called for UserID: 69513178bcd6875cbbfbd58f

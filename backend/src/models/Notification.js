@@ -4,7 +4,12 @@ const notificationSchema = new mongoose.Schema({
   userId: {
     type: mongoose.Schema.Types.ObjectId,
     ref: 'User',
-    required: false // If null, it's a global notification for all students
+    ref: 'User',
+    required: false // If null, it's a global notification (or filtered by collegeId)
+  },
+  collegeId: {
+    type: mongoose.Schema.Types.ObjectId,
+    ref: 'College'
   },
   title: {
     type: String,

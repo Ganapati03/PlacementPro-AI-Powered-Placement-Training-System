@@ -20,6 +20,12 @@ const codingQuestionSchema = new mongoose.Schema({
   topic: String, // e.g., Arrays, DP, Graphs
   sampleInput: String,
   sampleOutput: String,
+  testCases: [
+    {
+      input: String,
+      output: String,
+    }
+  ],
   hiddenTestCases: [
     {
       input: String,

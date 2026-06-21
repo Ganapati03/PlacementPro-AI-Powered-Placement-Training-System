@@ -57,9 +57,8 @@ const runTests = async () => {
     // 3. Test AI Generation (Coding Question)
     try {
         const aiRes = await axios.post(`${API_URL}/ai/generate`, {
-            type: 'coding',
-            topic: 'Arrays',
-            difficulty: 'Easy'
+            mode: 'coding',
+            userPrompt: 'Arrays'
         }, config);
         logResult('AI Generate Coding Question', true, aiRes.data);
     } catch (e) {

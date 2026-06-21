@@ -20,6 +20,15 @@ import dashboardRoutes from './src/routes/dashboardRoutes.js';
 import { errorHandler } from './src/middleware/errorMiddleware.js';
 
 // Load env vars
+import collegeRoutes from './src/routes/collegeRoutes.js';
+import companyRoutes from './src/routes/companyRoutes.js';
+import pistonRunnerRoutes from './src/routes/pistonRunner.js';
+import emailRoutes from './src/routes/emailRoutes.js';
+import templateRoutes from './src/routes/templateRoutes.js';
+import mockInterviewRoutes from './src/routes/mockInterviewRoutes.js';
+import analyticsRoutes from './src/routes/analyticsRoutes.js';
+import uploadRoutes from './src/routes/uploadRoutes.js';
+
 dotenv.config();
 
 // Connect to database
@@ -59,12 +68,31 @@ app.use('/api/mock-tests', mockTestRoutes);
 app.use('/api/ai', aiRoutes);
 app.use('/api/resume', resumeRoutes);
 app.use('/api/proctor', proctorRoutes);
+app.use('/api/college', collegeRoutes);
+app.use('/api/company', companyRoutes);
 app.use('/api/admin', adminRoutes);
 app.use('/api/materials', materialRoutes);
 app.use('/api/aptitude', aptitudeRoutes);
 app.use('/api/jobs', jobRoutes);
 app.use('/api/daily-quiz', dailyQuizRoutes);
 app.use('/api/dashboard', dashboardRoutes);
+app.use('/api/piston', pistonRunnerRoutes);
+app.use('/api/notify', emailRoutes);
+
+
+app.use('/api/templates', templateRoutes);
+app.use('/api/mock-interviews', mockInterviewRoutes);
+app.use('/api/student/performance', (req, res, next) => {
+  // Reroute specific frontend call to the new route
+  // Actually, better to just mount it at /api/analytics and update frontend
+  req.url = '/student'; // Rewriting url for sub-router
+  next();
+}, analyticsRoutes);
+import notificationRoutes from './src/routes/notificationRoutes.js';
+
+app.use('/api/analytics', analyticsRoutes);
+app.use('/api/upload', uploadRoutes);
+app.use('/api/notifications', notificationRoutes);
 
 // Serve uploads
 app.use('/uploads', express.static('uploads'));

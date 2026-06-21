@@ -1,0 +1,45 @@
+[dotenv@17.2.3] injecting env (8) from .env -- tip: ≡ƒöÉ prevent building .env in docker: https://dotenvx.com/prebuild
+MongoDB Connected
+Γ£à AIT Bangalore College already exists
+Γ£à Mock Test already exists
+
+≡ƒÄë === AIT Leaderboard Seeding Completed Successfully ===
+
+≡ƒôï Login Credentials:
+ΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöü
+1. Ganapathi Gouda
+   Email: ganapathigouda379@gmail.com
+   Password: password123
+   Position: #1 | Score: 98 | Tests: 5
+
+2. Rajesh Kumar
+   Email: rajesh.kumar@ait.edu.in
+   Password: password123
+   Position: #2 | Score: 95 | Tests: 4
+
+3. Priya Sharma
+   Email: priya.sharma@ait.edu.in
+   Password: password123
+   Position: #3 | Score: 92 | Tests: 4
+
+4. Amit Patel
+   Email: amit.patel@ait.edu.in
+   Password: password123
+   Position: #4 | Score: 88 | Tests: 3
+
+5. Sneha Reddy
+   Email: sneha.reddy@ait.edu.in
+   Password: password123
+   Position: #5 | Score: 85 | Tests: 3
+
+6. Vikram Singh
+   Email: vikram.singh@ait.edu.in
+   Password: password123
+   Position: #6 | Score: 82 | Tests: 3
+
+ΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöü
+
+≡ƒÅå Podium Positions:
+   ≡ƒÑç 1st: Ganapathi Gouda (98 points)
+   ≡ƒÑê 2nd: Rajesh Kumar (95 points)
+   ≡ƒÑë 3rd: Priya Sharma (92 points)

@@ -1,0 +1,23 @@
+[dotenv@17.2.3] injecting env (8) from .env -- tip: ⚙️  suppress all logs with { quiet: true }
+--- Colleges ---
+ID: 693c3111a7a752bcddb39e43, Name: AIT, Domain: undefined
+ID: 693c36af8b6e174cecb8fe57, Name: Aditya Institute of Technology, Domain: undefined
+ID: 694e00a341827a6b21f2be88, Name: IIT Madras, Domain: iitm.ac.in
+ID: 694e00a341827a6b21f2be8c, Name: NIT Trichy, Domain: nitt.edu
+ID: 694e00a341827a6b21f2be8f, Name: Anna University, Domain: annauniv.edu
+
+--- Users (Admins) ---
+Name: Atria, Email: atria@example.com, Role: college_admin, CollegeID: 693c3111a7a752bcddb39e43, CollegeName: AIT
+Name: IIT Madras Admin, Email: admin.iitmadras@test.com, Role: college_admin, CollegeID: 694e00a341827a6b21f2be88, CollegeName: IIT Madras
+Name: NIT Trichy Admin, Email: admin.nittrichy@test.com, Role: college_admin, CollegeID: 694e00a341827a6b21f2be8c, CollegeName: NIT Trichy
+Name: Anna University Admin, Email: admin.annauniversity@test.com, Role: college_admin, CollegeID: 694e00a341827a6b21f2be8f, CollegeName: Anna University
+
+--- Users (Students) ---
+Name: Aditi Rao, Email: aditi.rao@iitm.ac.in, Dept: CSE, CollegeID: 694e00a341827a6b21f2be88, CollegeName: IIT Madras
+Name: Rahul Verma, Email: rahul.v@nitt.edu, Dept: CSE, CollegeID: 694e00a341827a6b21f2be8c, CollegeName: NIT Trichy
+Name: Sneha Gupta, Email: sneha.g@annauniv.edu, Dept: CSE, CollegeID: 694e00a341827a6b21f2be8f, CollegeName: Anna University
+Name: Vikram Singh, Email: vikram.s@iitm.ac.in, Dept: CSE, CollegeID: 694e00a341827a6b21f2be88, CollegeName: IIT Madras
+Name: Priya Sharma, Email: priya.s@nitt.edu, Dept: CSE, CollegeID: 694e00a341827a6b21f2be8c, CollegeName: NIT Trichy
+Name: Amit Patel, Email: amit.p@annauniv.edu, Dept: CSE, CollegeID: 694e00a341827a6b21f2be8f, CollegeName: Anna University
+Name: Karthik Raja, Email: karthik.r@iitm.ac.in, Dept: CSE, CollegeID: 694e00a341827a6b21f2be88, CollegeName: IIT Madras
+Name: GANAPATI GOUDA, Email: ganapathigouda379@gmail.com, Dept: Unknown, CollegeID: undefined, CollegeName: undefined

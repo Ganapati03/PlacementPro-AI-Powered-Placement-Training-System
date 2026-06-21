@@ -16,7 +16,6 @@ const aptitudeQuestionSchema = new mongoose.Schema({
   explanation: String,
   category: {
     type: String, 
-    enum: ['Logical', 'Verbal', 'Quantitative'],
     required: true
   },
   difficulty: {

@@ -23,8 +23,19 @@ const userSchema = new mongoose.Schema({
   },
   role: {
     type: String,
-    enum: ['student', 'admin', 'teacher'],
+    enum: ['student', 'admin', 'teacher', 'college_admin', 'company_admin'],
     default: 'student',
+  },
+  college: {
+    type: mongoose.Schema.Types.ObjectId,
+    ref: 'College'
+  },
+  department: String,
+  year: String, // e.g. 1, 2, 3, 4
+  section: String,
+  company: {
+    type: mongoose.Schema.Types.ObjectId,
+    ref: 'Company'
   },
   batch: {
     type: String,
@@ -34,6 +45,48 @@ const userSchema = new mongoose.Schema({
     type: Date,
     default: Date.now,
   },
+  // Profile Fields
+  profilePicture: {
+    type: String, // URL or Base64
+    default: '',
+  },
+  resume: {
+    type: String, // URL to Cloudinary
+    default: ''
+  },
+  bio: {
+    type: String,
+    default: '',
+  },
+  phone: {
+      type: String,
+      default: ''
+  },
+  skills: [{
+      type: String
+  }],
+  githubLink: {
+      type: String,
+      default: ''
+  },
+  linkedinLink: {
+      type: String,
+      default: ''
+  },
+  placementStatus: {
+      type: String,
+      enum: ['not_applied', 'applied', 'shortlisted', 'interview_scheduled', 'selected', 'rejected', 'placed'],
+      default: 'not_applied'
+  },
+  isVerified: {
+      type: Boolean,
+      default: false
+  },
+  // Analytics Cache
+  prsScore: {
+      type: Number,
+      default: 0
+  }
 });
 
 // Encrypt password using bcrypt
